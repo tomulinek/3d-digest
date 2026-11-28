@@ -53,6 +53,172 @@
     "region": "VE"
   },
   {
+    "title": "Paanduv přidává do AM PravaH v3.0 analýzu v měřítku celého dílu a simulaci WAAM",
+    "summary": "Indian engineering simulation software developer Paanduv Applications has released AM PravaH v3.0, introducing part-scale thermo-mechanical analysis, Wire Arc Additive Manufacturing (WAAM) simulation, and new scan-pattern generation tools for metal 3D printing. Named “Enchanting Eagle,” the latest version expands the software&#8217;s existing melt-pool dynamics and microstructure simulation capabilities to include predictions of thermal and mechanical behavior&#8230;",
+    "image": "https://3dprintingindustry.com/wp-content/uploads/2026/11/image-150x100.jpeg",
+    "source": "3D Printing Industry",
+    "published": "2026-11-28T11:04:02+00:00",
+    "url": "https://3dprintingindustry.com/news/paanduv-adds-part-scale-analysis-and-waam-simulation-to-am-pravah-v3-0-257497/?utm_source=rss&utm_medium=rss&utm_campaign=paanduv-adds-part-scale-analysis-and-waam-simulation-to-am-pravah-v3-0",
+    "forced_tags": [],
+    "title_en": "Paanduv adds part-scale analysis and WAAM simulation to AM PravaH v3.0",
+    "summary_bullets_en": [
+      "Indian software developer Paanduv Applications has released AM PravaH v3.0, named Enchanting Eagle.",
+      "The update introduces part-scale thermo-mechanical analysis and Wire Arc Additive Manufacturing (WAAM) simulation for metal 3D printing.",
+      "It also adds new scan-pattern generation tools alongside existing melt-pool dynamics and microstructure simulation.",
+      "The new capabilities enable predictions of thermal and mechanical behavior."
+    ],
+    "summary_bullets_cs": [
+      "Indický vývojář softwaru Paanduv Applications vydal verzi AM PravaH v3.0 s kódovým označením Enchanting Eagle.",
+      "Aktualizace přináší termomechanickou analýzu v měřítku celého dílu a simulaci technologie WAAM pro 3D tisk kovů.",
+      "Přidává také nové nástroje pro generování vzorů skenování vedle stávajících simulací dynamiky tavné lázně a mikrostruktury.",
+      "Nové funkce umožňují předpovídat tepelné a mechanické chování."
+    ],
+    "tags": [
+      "Software",
+      "Paanduv Applications",
+      "AM PravaH",
+      "WAAM"
+    ],
+    "region": "IN"
+  },
+  {
+    "title": "Oprava lopatky turbíny místo její výměny: Fives AddUp a ADAXIS ukazují opravu pomocí DED",
+    "summary": "Fives AddUp and French software developer ADAXIS have formed a strategic partnership that makes ADAXIS&#8217; AdaOne software compatible with AddUp&#8217;s BeAM 400 and BeAM 800 laser powder directed energy deposition (DED-LB/P) machines. Users of either machine can now prepare jobs, generate complex multi-axis toolpaths, simulate machine motion and create programs within AdaOne. The companies announced&#8230;",
+    "image": "https://3dprintingindustry.com/wp-content/uploads/2026/11/AddUp_BeAM-400-BeAM-800-2048x682-1-150x100.jpg",
+    "source": "3D Printing Industry",
+    "published": "2026-11-28T10:59:20+00:00",
+    "url": "https://3dprintingindustry.com/news/fixing-a-turbine-blade-instead-of-replacing-it-fives-addup-and-adaxis-show-ded-repair-257531/?utm_source=rss&utm_medium=rss&utm_campaign=fixing-a-turbine-blade-instead-of-replacing-it-fives-addup-and-adaxis-show-ded-repair",
+    "forced_tags": [],
+    "title_en": "Fixing a Turbine Blade Instead of Replacing It: Fives AddUp and ADAXIS Show DED Repair",
+    "summary_bullets_en": [
+      "Fives AddUp and French software developer ADAXIS have formed a strategic partnership.",
+      "ADAXIS’ AdaOne software is now compatible with AddUp’s BeAM 400 and BeAM 800 laser powder directed energy deposition (DED-LB/P) machines.",
+      "Users of either machine can now prepare jobs, generate complex multi-axis toolpaths, simulate machine motion, and create programs within AdaOne."
+    ],
+    "summary_bullets_cs": [
+      "Společnosti Fives AddUp a francouzský vývojář softwaru ADAXIS uzavřely strategické partnerství.",
+      "Software AdaOne od ADAXIS je nyní kompatibilní se stroji AddUp BeAM 400 a BeAM 800 pro laserovou depozici kovového prášku (DED-LB/P).",
+      "Uživatelé těchto strojů mohou v programu AdaOne připravovat úlohy, generovat složité víceosé dráhy nástroje, simulovat pohyb stroje a vytvářet programy."
+    ],
+    "tags": [
+      "Software",
+      "Hardware",
+      "Fives AddUp",
+      "ADAXIS",
+      "DED"
+    ],
+    "region": "FR"
+  },
+  {
+    "title": "3D tištěné materiály z MIT rozkládají poškození o 37 % rovnoměrněji a brání zhroucení",
+    "summary": "Researchers at MIT and Northeastern University have created a new class of 3D printed &#8220;scale-rich metamaterials&#8221; that replace a repeating unit cell with a disordered network of beams in many sizes. In compression and drop-weight tests, the polymer samples absorbed impacts and resisted crushing better than conventional lattice and honeycomb metamaterials. Their stiffness could also&#8230;",
+    "image": "https://3dprintingindustry.com/wp-content/uploads/2026/11/MIT-MultiMeta-01-Press_0-150x100.jpg",
+    "source": "3D Printing Industry",
+    "published": "2026-11-28T10:48:04+00:00",
+    "url": "https://3dprintingindustry.com/news/mits-3d-printed-materials-keep-damage-37-more-spread-out-mitigating-collapse-257507/?utm_source=rss&utm_medium=rss&utm_campaign=mits-3d-printed-materials-keep-damage-37-more-spread-out-mitigating-collapse",
+    "forced_tags": [],
+    "title_en": "MIT’s 3D Printed Materials Keep Damage 37% More Spread Out, Mitigating Collapse",
+    "summary_bullets_en": [
+      "Researchers at MIT and Northeastern University developed a new class of 3D printed scale-rich metamaterials.",
+      "The materials replace repeating unit cells with a disordered network of beams in various sizes.",
+      "In compression and drop-weight tests, the polymer samples absorbed impacts and resisted crushing better than conventional lattice and honeycomb metamaterials."
+    ],
+    "summary_bullets_cs": [
+      "Vědci z MIT a Northeastern University vytvořili novou třídu 3D tištěných metamateriálů bohatých na měřítka.",
+      "Tyto materiály nahrazují opakující se základní buňky neuspořádanou sítí nosníků různých velikostí.",
+      "Při tlakových a rázových zkouškách polymerní vzorky lépe tlumily nárazy a odolávaly rozdrcení než běžné mřížkové struktury a voštinové metamateriály."
+    ],
+    "tags": [
+      "Material",
+      "MIT",
+      "Northeastern University"
+    ],
+    "region": "US"
+  },
+  {
+    "title": "Bambu Lab vstupuje do oblasti 3D skenování se skenerem S1 za 1 699 USD a bezplatnými nástroji pro úpravy",
+    "summary": "Bambu Lab has launched the S1, its first 3D scanner, priced at $1,699 for a single unit. The wireless handheld device comes with Bambu Scan, a free application whose full editing and inspection toolset requires no separate license. The S1 pairs a blue laser with infrared structured light. Bambu Lab rates its accuracy at up&#8230;",
+    "image": "https://3dprintingindustry.com/wp-content/uploads/2026/11/S1-003-150x100.jpg",
+    "source": "3D Printing Industry",
+    "published": "2026-11-28T10:28:08+00:00",
+    "url": "https://3dprintingindustry.com/news/bambu-lab-enters-3d-scanning-with-1699-s1-and-free-pro-editing-tools-257522/?utm_source=rss&utm_medium=rss&utm_campaign=bambu-lab-enters-3d-scanning-with-1699-s1-and-free-pro-editing-tools",
+    "forced_tags": [],
+    "title_en": "Bambu Lab Enters 3D Scanning With $1,699 S1 and Free Pro Editing Tools",
+    "summary_bullets_en": [
+      "Bambu Lab has launched the S1, its first 3D scanner, priced at $1,699 for a single unit.",
+      "The wireless handheld device comes with the free Bambu Scan application.",
+      "The software offers a full editing and inspection toolset without requiring a separate license.",
+      "The S1 combines a blue laser with infrared structured light."
+    ],
+    "summary_bullets_cs": [
+      "Společnost Bambu Lab uvedla na trh svůj první 3D skener S1 za cenu 1 699 USD za kus.",
+      "Bezdrátové ruční zařízení je dodáváno s bezplatnou aplikací Bambu Scan.",
+      "Software nabízí kompletní sadu nástrojů pro úpravy a kontrolu bez nutnosti samostatné licence.",
+      "Skener S1 kombinuje modrý laser s infračerveným strukturovaným světlem."
+    ],
+    "tags": [
+      "Hardware",
+      "Software",
+      "Bambu Lab"
+    ],
+    "region": "WORLD"
+  },
+  {
+    "title": "Sinto odchází ze společnosti 3DCERAM, zaměstnanci přebírají firmu pro keramickou aditivní výrobu formou manažerského odkupu",
+    "summary": "Four employees of 3DCERAM, the ceramic additive manufacturing (AM) company based in Bonnac-la-Côte, France, have proposed buying the business through a management buyout. Its current shareholders back the plan: the Sintokogio Group (Sinto) and founders Christophe Chaput and Richard Gaignon. If the deal goes through, ownership moves to staff while the departing majority shareholder and&#8230;",
+    "image": "https://3dprintingindustry.com/wp-content/uploads/2026/11/1795598814023-150x100.jpeg",
+    "source": "3D Printing Industry",
+    "published": "2026-11-28T10:14:29+00:00",
+    "url": "https://3dprintingindustry.com/news/sinto-exits-3dceram-as-employees-take-over-ceramic-am-firm-in-management-buyout-257460/?utm_source=rss&utm_medium=rss&utm_campaign=sinto-exits-3dceram-as-employees-take-over-ceramic-am-firm-in-management-buyout",
+    "forced_tags": [],
+    "title_en": "Sinto Exits 3DCERAM as Employees Take Over Ceramic AM Firm in Management Buyout",
+    "summary_bullets_en": [
+      "Four employees of France-based ceramic additive manufacturing company 3DCERAM have proposed acquiring the business via a management buyout.",
+      "The proposal is backed by current shareholders, including the Sintokogio Group (Sinto) and founders Christophe Chaput and Richard Gaignon.",
+      "If the deal is finalized, ownership will transfer to the staff while departing majority shareholder Sinto exits the company."
+    ],
+    "summary_bullets_cs": [
+      "Čtyři zaměstnanci francouzské společnosti 3DCERAM, která se zabývá keramickou aditivní výrobou, navrhli odkup firmy prostřednictvím manažerského odkupu.",
+      "Plán podporují současní akcionáři, mezi něž patří skupina Sintokogio Group (Sinto) a zakladatelé Christophe Chaput a Richard Gaignon.",
+      "Pokud bude transakce dokončena, přejde vlastnictví na zaměstnance a dosavadní většinový akcionář Sinto ze společnosti odejde."
+    ],
+    "tags": [
+      "Hardware",
+      "Services",
+      "3DCERAM",
+      "Sinto",
+      "Sintokogio Group"
+    ],
+    "region": "FR"
+  },
+  {
+    "title": "JEOL uvádí kovovou 3D tiskárnu s elektronovým paprskem pro 3D tisk wolframu: technické specifikace a cena",
+    "summary": "JEOL Ltd. launched the JAM-5200EBMPlus, an electron beam metal 3D printer. The system offers four build units for different metals and build scales and introduces a scanning mode called Multi-Dot Scanning. An optional backscattered electron (BSE) monitoring system images every layer so defects can be flagged before a job finishes. The bigger trend behind the&#8230;",
+    "image": "https://3dprintingindustry.com/wp-content/uploads/2026/11/img_jam5200ebm_main_20260212-150x100.jpg",
+    "source": "3D Printing Industry",
+    "published": "2026-11-28T09:48:07+00:00",
+    "url": "https://3dprintingindustry.com/news/jeol-launches-electron-beam-metal-3d-printer-for-tungsten-3d-printing-technical-specifications-and-pricing-257439/?utm_source=rss&utm_medium=rss&utm_campaign=jeol-launches-electron-beam-metal-3d-printer-for-tungsten-3d-printing-technical-specifications-and-pricing",
+    "forced_tags": [],
+    "title_en": "JEOL Launches Electron Beam Metal 3D Printer for Tungsten 3D Printing: Technical Specifications and Pricing",
+    "summary_bullets_en": [
+      "JEOL Ltd. launched the JAM-5200EBMPlus, an electron beam metal 3D printer.",
+      "The system offers four build units for different metals and build scales.",
+      "It introduces a scanning mode called Multi-Dot Scanning.",
+      "An optional backscattered electron (BSE) monitoring system images every layer to flag defects before a job finishes."
+    ],
+    "summary_bullets_cs": [
+      "Společnost JEOL Ltd. uvedla na trh kovovou 3D tiskárnu s elektronovým paprskem JAM-5200EBMPlus.",
+      "Systém nabízí čtyři tiskové jednotky pro různé kovy a velikosti tisku.",
+      "Představuje nový režim skenování nazvaný Multi-Dot Scanning.",
+      "Volitelný monitorovací systém odražených elektronů (BSE) snímá každou vrstvu a umožňuje odhalit vady ještě před dokončením úlohy."
+    ],
+    "tags": [
+      "Hardware",
+      "JEOL"
+    ],
+    "region": "JP"
+  },
+  {
     "title": "Proč společnost Stratasys upustila od akvizice Markforged",
     "summary": "<a href=\"https://feeds.fabbaloo.com/~/974242256/0/fabbaloo/default~Why-Stratasys-Abandoned-Its-Acquisition-Of-Markforged\" rel=\"nofollow\" title=\"Why Stratasys Abandoned Its Acquisition Of Markforged\"><img alt=\"\" class=\"webfeedsFeaturedVisual wp-post-image\" src=\"https://www.fabbaloo.com/wp-content/uploads/2026/11/nano-stratasys-markforged-cover.jpg\" style=\"height: auto !important; width: 100%; float: left; margin-right: 5px;\" width=\"750\" /></a><p>The proposed acquisition of Markforged by Stratasys has fallen apart, and I suspect there's something quite important going on here.</p>\n<p>The post <a href=\"https://feeds.fabbaloo.com/~/974242256/0/fabbaloo/default~Why-Stratasys-Abandoned-Its-Acquisition-Of-Markforged\" rel=\"nofollow\">Why Stratasys Abandoned Its Acquisition Of Markforged</a> appeared on <a href=\"https://www.fabbaloo.com\" rel=\"nofollow\">Fabbaloo</a>.</p>",
     "image": "https://www.fabbaloo.com/wp-content/uploads/2026/11/nano-stratasys-markforged-cover.jpg",
