@@ -1,5 +1,55 @@
 [
   {
+    "title": "3D tisk v galerii Tate Modern hraje na jinou notu",
+    "summary": "At London’s Tate Modern, visitors can now experience 3D printing in a slightly different way: through sound. Giant horns made with bamboo-based materials hang inside the museum’s famous Turbine Hall,...",
+    "image": "https://3dprint.com/wp-content/uploads/2026/11/Translucent_3D-Printed_Horn_Forms-45.webp",
+    "source": "3DPrint.com | Additive Manufacturing Business",
+    "published": "2026-11-29T13:00:37+00:00",
+    "url": "https://3dprint.com/337719/3d-printing-hits-a-different-note-at-tate-modern/",
+    "forced_tags": [],
+    "title_en": "3D Printing Hits a Different Note at Tate Modern",
+    "summary_bullets_en": [
+      "Visitors at London’s Tate Modern can now experience 3D printing through sound.",
+      "Giant horns are hanging inside the museum’s famous Turbine Hall.",
+      "The horns are made using bamboo-based materials."
+    ],
+    "summary_bullets_cs": [
+      "Návštěvníci londýnské galerie Tate Modern mohou nyní zažít 3D tisk netradičním způsobem prostřednictvím zvuku.",
+      "Ve slavné hale Turbine Hall jsou zavěšeny obří rohy.",
+      "Tyto instalace jsou vyrobeny z materiálů na bázi bambusu."
+    ],
+    "tags": [
+      "Material",
+      "Tate Modern"
+    ],
+    "region": "GB"
+  },
+  {
+    "title": "Kdo je největší v 3D tisku, 29. listopadu 2026",
+    "summary": "<a href=\"https://feeds.fabbaloo.com/~/974652164/0/fabbaloo/default~Whos-The-Biggest-In-D-Printing-November\" rel=\"nofollow\" title=\"Who&#8217;s The Biggest In 3D Printing, November 29, 2026\"><img alt=\"\" class=\"webfeedsFeaturedVisual wp-post-image\" src=\"https://www.fabbaloo.com/wp-content/uploads/2026/02/biggest-cover.jpg\" style=\"height: auto !important; width: 100%; float: left; margin-right: 5px;\" width=\"750\" /></a><p>Once again we take a look at the valuations of the major 3D printing companies over the past week.</p>\n<p>The post <a href=\"https://feeds.fabbaloo.com/~/974652164/0/fabbaloo/default~Whos-The-Biggest-In-D-Printing-November\" rel=\"nofollow\">Who&#8217;s The Biggest In 3D Printing, November 29, 2026</a> appeared on <a href=\"https://www.fabbaloo.com\" rel=\"nofollow\">Fabbaloo</a>.</p>",
+    "image": "https://www.fabbaloo.com/wp-content/uploads/2026/02/biggest-cover.jpg",
+    "source": "Fabbaloo",
+    "published": "2026-11-29T12:14:00+00:00",
+    "url": "https://feeds.fabbaloo.com/~/974652164/0/fabbaloo/default~Whos-The-Biggest-In-D-Printing-November",
+    "forced_tags": [],
+    "title_en": "Who’s The Biggest In 3D Printing, November 29, 2026",
+    "summary_bullets_en": [
+      "The regular weekly overview examines the valuations of major 3D printing companies.",
+      "The article tracks the performance of these companies over the past week.",
+      "The post was published on Fabbaloo."
+    ],
+    "summary_bullets_cs": [
+      "Pravidelný týdenní přehled se zaměřuje na tržní ocenění hlavních společností v oblasti 3D tisku.",
+      "Článek sleduje vývoj hodnot těchto firem za uplynulý týden.",
+      "Přehled byl publikován na odborném portálu Fabbaloo."
+    ],
+    "tags": [
+      "Market",
+      "3D Printing"
+    ],
+    "region": "WORLD"
+  },
+  {
     "title": "Společnost TNB Remaco reverzně zkonstruovala a 3D vytiskla oběžné kolo pomocí technologie Meltio jako alternativu k dvouměsíční konvenční výrobě",
     "summary": "TNB Remaco, which supports power generation and oil and gas plants, has reverse engineered and 3D printed an open impeller for pumps and compressors using wire-laser metal deposition from Spanish manufacturer Meltio. The roughly 11 kg part was deposited in SS316L stainless steel and CNC machined to its final geometry. Meltio says it is the&#8230;",
     "image": "https://3dprintingindustry.com/wp-content/uploads/2026/11/tnb_remaco_training-150x100.jpg",
