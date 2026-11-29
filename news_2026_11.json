@@ -1,5 +1,89 @@
 [
   {
+    "title": "Společnost TNB Remaco reverzně zkonstruovala a 3D vytiskla oběžné kolo pomocí technologie Meltio jako alternativu k dvouměsíční konvenční výrobě",
+    "summary": "TNB Remaco, which supports power generation and oil and gas plants, has reverse engineered and 3D printed an open impeller for pumps and compressors using wire-laser metal deposition from Spanish manufacturer Meltio. The roughly 11 kg part was deposited in SS316L stainless steel and CNC machined to its final geometry. Meltio says it is the&#8230;",
+    "image": "https://3dprintingindustry.com/wp-content/uploads/2026/11/tnb_remaco_training-150x100.jpg",
+    "source": "3D Printing Industry",
+    "published": "2026-11-29T07:59:36+00:00",
+    "url": "https://3dprintingindustry.com/news/tnb-remaco-reverse-engineers-and-3d-prints-impeller-with-meltio-as-alternative-to-two-month-conventional-route-257392/?utm_source=rss&utm_medium=rss&utm_campaign=tnb-remaco-reverse-engineers-and-3d-prints-impeller-with-meltio-as-alternative-to-two-month-conventional-route",
+    "forced_tags": [],
+    "title_en": "TNB Remaco Reverse Engineers and 3D Prints Impeller with Meltio as Alternative to Two-Month Conventional Route",
+    "summary_bullets_en": [
+      "TNB Remaco, which supports power generation and oil and gas plants, reverse engineered and 3D printed an open impeller for pumps and compressors.",
+      "The part was produced using wire-laser metal deposition technology from Spanish manufacturer Meltio.",
+      "The roughly 11 kg component was deposited in SS316L stainless steel and CNC machined to its final geometry.",
+      "The additive manufacturing approach serves as an alternative to a two-month conventional route."
+    ],
+    "summary_bullets_cs": [
+      "Společnost TNB Remaco, která podporuje elektrárny a ropný a plynárenský průmysl, reverzně zkonstruovala a 3D vytiskla otevřené oběžné kolo pro čerpadla a kompresory.",
+      "Díl byl vyroben pomocí technologie laserového nanášení kovu z drátu od španělského výrobce Meltio.",
+      "Přibližně 11kg součástka byla vytištěna z nerezové oceli SS316L a následně obrobena na CNC do finální geometrie.",
+      "Aditivní výroba slouží jako alternativa k běžnému dvouměsíčnímu výrobnímu procesu."
+    ],
+    "tags": [
+      "Hardware",
+      "Material",
+      "Meltio",
+      "TNB Remaco"
+    ],
+    "region": "ES"
+  },
+  {
+    "title": "Pratt & Whitney vyvíjí motory Valox pro drony a munici pomocí 3D tisku, který dokáže vyrobit díly za méně než týden",
+    "summary": "RTX business Pratt &#38; Whitney is developing Valox, a family of lightweight engines for small munitions and uncrewed aircraft, using metal additive manufacturing (AM) and a suite of digital engineering tools. According to the company, the engines will produce 500 to 1,800 pounds of thrust, fit a variety of airframes, and go from a clean-sheet&#8230;",
+    "image": "https://3dprintingindustry.com/wp-content/uploads/2026/11/Valox_1920x1080-150x100.jpg",
+    "source": "3D Printing Industry",
+    "published": "2026-11-29T07:47:11+00:00",
+    "url": "https://3dprintingindustry.com/news/pratt-whitney-develops-valox-drone-and-munitions-engines-using-3d-printing-that-can-make-parts-in-under-a-week-257386/?utm_source=rss&utm_medium=rss&utm_campaign=pratt-whitney-develops-valox-drone-and-munitions-engines-using-3d-printing-that-can-make-parts-in-under-a-week",
+    "forced_tags": [],
+    "title_en": "Pratt & Whitney Develops Valox Drone and Munitions Engines Using 3D Printing That Can Make Parts in Under a Week",
+    "summary_bullets_en": [
+      "RTX business Pratt & Whitney is developing Valox, a family of lightweight engines for small munitions and uncrewed aircraft.",
+      "The company uses metal additive manufacturing and a suite of digital engineering tools for the development.",
+      "The 3D printing process enables the production of parts in under a week.",
+      "The engines will produce 500 to 1,800 pounds of thrust and fit a variety of airframes."
+    ],
+    "summary_bullets_cs": [
+      "Společnost Pratt & Whitney ze skupiny RTX vyvíjí řadu lehkých motorů Valox pro malou munici a bezpilotní letouny.",
+      "Při vývoji využívá kovovou aditivní výrobu a sadu nástrojů pro digitální inženýrství.",
+      "Použitý 3D tisk umožňuje výrobu dílů za méně než týden.",
+      "Motory budou mít tah 500 až 1 800 liber a budou vhodné pro různé draky letadel."
+    ],
+    "tags": [
+      "Pratt & Whitney",
+      "RTX",
+      "Valox",
+      "Metal AM"
+    ],
+    "region": "US"
+  },
+  {
+    "title": "Geely využívá 3D skenování k měření deformací při nárazech a podpoře simulačních kontrol",
+    "summary": "Automaker Geely is using the FreeScan Trak Pro Series, an optical tracking 3D scanning system from SHINING 3D Metrology, to analyze how vehicle bodies deform in crash tests. The system is installed in the Precision Measurement Test Lab at the Geely Safety Centre, the automaker&#8217;s facility for automotive safety testing. SHINING 3D described the setup&#8230;",
+    "image": "https://3dprintingindustry.com/wp-content/uploads/2026/11/Engineer-using-SHINING-3D-Metrology-FreeScan-Trak-Pro-Series-to-scan-a-vehicle-in-Geelys-Precision-Measurement-Test-Lab-150x100.jpg",
+    "source": "3D Printing Industry",
+    "published": "2026-11-29T07:24:45+00:00",
+    "url": "https://3dprintingindustry.com/news/geely-uses-3d-scanning-to-measure-crash-deformation-and-support-simulation-checks-257375/?utm_source=rss&utm_medium=rss&utm_campaign=geely-uses-3d-scanning-to-measure-crash-deformation-and-support-simulation-checks",
+    "forced_tags": [],
+    "title_en": "Geely Uses 3D Scanning to Measure Crash Deformation and Support Simulation Checks",
+    "summary_bullets_en": [
+      "Automaker Geely uses the FreeScan Trak Pro Series optical tracking 3D scanning system from SHINING 3D Metrology.",
+      "The system analyzes how vehicle bodies deform during crash tests.",
+      "It is installed in the Precision Measurement Test Lab at the Geely Safety Centre."
+    ],
+    "summary_bullets_cs": [
+      "Automobilka Geely využívá optický 3D skenovací systém FreeScan Trak Pro Series od společnosti SHINING 3D Metrology.",
+      "Systém slouží k analýze deformací karoserií vozidel během nárazových testů.",
+      "Zařízení je instalováno v laboratoři Precision Measurement Test Lab v bezpečnostním centru Geely Safety Centre."
+    ],
+    "tags": [
+      "Hardware",
+      "Geely",
+      "SHINING 3D Metrology"
+    ],
+    "region": "CN"
+  },
+  {
     "title": "Novinky ze světa 3D tisku, 28. listopadu 2026: Komerční výstavba, montáž elektroniky a další",
     "summary": "In this weekend&#8217;s 3D Printing News, we&#8217;ll start with additive construction from ICON, and then moving on to a software and LPBF collaboration between Oqton and Eplus3D. We&#8217;ll end with...",
     "image": "https://3dprint.com/wp-content/uploads/2026/11/ASCO-ICON-Job-Site-1024x684.jpg",
