@@ -1,5 +1,196 @@
 [
   {
+    "title": "EOS HELIOR vyrábí díly pro drony o 40 % rychleji pro světelné roje společnosti Shapeways",
+    "summary": "Dutch manufacturer Shapeways is producing PA12 nylon drone components on EOS&#8216;s new HELIOR selective laser sintering system before the machine&#8217;s official market launch. The company reports 40% higher productivity than the EOS system the HELIOR replaces. Build time per part fell from 8 minutes 45 seconds to just over six minutes. The parts go into&#8230;",
+    "image": "https://3dprintingindustry.com/wp-content/uploads/2026/11/2026_PioneerShapeways_9-media-92aa2fb2-query@2x.a3265182-150x100.webp",
+    "source": "3D Printing Industry",
+    "published": "2026-11-30T16:52:18+00:00",
+    "url": "https://3dprintingindustry.com/news/eos-helior-makes-drone-parts-40-faster-for-shapeways-light-show-swarms-257425/?utm_source=rss&utm_medium=rss&utm_campaign=eos-helior-makes-drone-parts-40-faster-for-shapeways-light-show-swarms",
+    "forced_tags": [],
+    "title_en": "EOS HELIOR Makes Drone Parts 40% Faster for Shapeways’ Light-Show Swarms",
+    "summary_bullets_en": [
+      "Dutch manufacturer Shapeways is producing PA12 nylon drone components on EOS's new HELIOR selective laser sintering (SLS) system ahead of its official market launch.",
+      "The company reports 40% higher productivity compared to the previous EOS system that HELIOR replaces.",
+      "Build time per part decreased from 8 minutes 45 seconds to just over six minutes."
+    ],
+    "summary_bullets_cs": [
+      "Nizozemský výrobce Shapeways vyrábí nylonové díly z PA12 pro drony na novém systému selektivního laserového spékání (SLS) EOS HELIOR ještě před jeho oficiálním uvedením na trh.",
+      "Společnost uvádí o 40 % vyšší produktivitu oproti předchozímu systému EOS, který stroj HELIOR nahrazuje.",
+      "Doba tisku jednoho dílu klesla z 8 minut a 45 sekund na něco málo přes šest minut."
+    ],
+    "tags": [
+      "Hardware",
+      "Material",
+      "Services",
+      "EOS",
+      "Shapeways",
+      "SLS"
+    ],
+    "region": "NL"
+  },
+  {
+    "title": "Australská muniční továrna zavede 3D tisk keramiky díky grantu 10 milionů USD z Queenslandu",
+    "summary": "Australian-owned NIOA has been awarded AU$15 million (US$10 million) by the Queensland Government to set up metal and ceramic additive manufacturing (AM) at the Rheinmetall NIOA Munitions facility in Maryborough, Queensland. The grant comes from the state&#8217;s AU$180.6 million (US$120.4 million) Sovereign Industry Development Fund and covers part of a AU$29.85 million (US$19.9 million) project&#8230;",
+    "image": "https://3dprintingindustry.com/wp-content/uploads/2026/11/NIOA_RNM_SIDF_pic_paemx9-1-150x100.jpg",
+    "source": "3D Printing Industry",
+    "published": "2026-11-30T16:51:18+00:00",
+    "url": "https://3dprintingindustry.com/news/australian-munitions-plant-to-bring-in-ceramic-3d-printing-with-us10m-queensland-grant-257551/?utm_source=rss&utm_medium=rss&utm_campaign=australian-munitions-plant-to-bring-in-ceramic-3d-printing-with-us10m-queensland-grant",
+    "forced_tags": [],
+    "title_en": "Australian Munitions Plant to Bring In Ceramic 3D Printing with US$10M Queensland Grant",
+    "summary_bullets_en": [
+      "Australian-owned NIOA received an AU$15 million (US$10 million) grant from the Queensland Government.",
+      "The funding will be used to establish metal and ceramic additive manufacturing at the Rheinmetall NIOA Munitions facility in Maryborough, Queensland.",
+      "The grant is part of Queensland's AU$180.6 million (US$120.4 million) Sovereign Industry Development Fund.",
+      "It covers a portion of a larger AU$29.85 million (US$19.9 million) project."
+    ],
+    "summary_bullets_cs": [
+      "Australská společnost NIOA získala od vlády Queenslandu grant ve výši 15 milionů AUD (10 milionů USD).",
+      "Finance poslouží k zavedení aditivní výroby kovů a keramiky v závodě Rheinmetall NIOA Munitions v Maryborough.",
+      "Grant pochází ze státního fondu Sovereign Industry Development Fund s rozpočtem 180,6 milionu AUD (120,4 milionu USD).",
+      "Dotace pokrývá část projektu v celkové hodnotě 29,85 milionu AUD (19,9 milionu USD)."
+    ],
+    "tags": [
+      "Material",
+      "NIOA",
+      "Rheinmetall NIOA Munitions"
+    ],
+    "region": "AU"
+  },
+  {
+    "title": "One Click Metal umožňuje uživatelům PROline tisknout díly vysoké až 300 mm pomocí dodatečné úpravy",
+    "summary": "German metal additive manufacturing supplier One Click Metal has introduced the EXTENDEDpro Module, a new build module that raises the maximum build height of its PROline system to 300 mm. The achievable height depends on material and part geometry. Existing PROline owners can retrofit the upgrade, and the company showed the module with 300 mm&#8230;",
+    "image": "https://3dprintingindustry.com/wp-content/uploads/2026/11/1794989537516-150x100.jpeg",
+    "source": "3D Printing Industry",
+    "published": "2026-11-30T16:49:55+00:00",
+    "url": "https://3dprintingindustry.com/news/one-click-metal-lets-proline-users-print-parts-up-to-300-mm-tall-with-a-retrofit-257430/?utm_source=rss&utm_medium=rss&utm_campaign=one-click-metal-lets-proline-users-print-parts-up-to-300-mm-tall-with-a-retrofit",
+    "forced_tags": [],
+    "title_en": "One Click Metal Lets PROline Users Print Parts Up to 300 mm Tall With a Retrofit",
+    "summary_bullets_en": [
+      "German metal additive manufacturing supplier One Click Metal has introduced the new EXTENDEDpro Module.",
+      "The module increases the maximum build height of the PROline system to 300 mm, depending on material and part geometry.",
+      "Existing PROline owners can retrofit the upgrade to their systems."
+    ],
+    "summary_bullets_cs": [
+      "Německý dodavatel aditivní výroby kovů One Click Metal představil nový tiskový modul EXTENDEDpro Module.",
+      "Modul zvyšuje maximální výšku tisku systému PROline až na 300 mm v závislosti na materiálu a geometrii dílu.",
+      "Stávající majitelé systému PROline mohou toto vylepšení nainstalovat dodatečně."
+    ],
+    "tags": [
+      "Hardware",
+      "One Click Metal"
+    ],
+    "region": "DE"
+  },
+  {
+    "title": "Fraunhofer ILT opravuje přistávací podvozky bez jejich výměny",
+    "summary": "The Fraunhofer Institute for Laser Technology ILT has developed a process that deposits metal on damaged landing gear components and mechanically finishes it in the same pass. Called SCaRB, for Simultaneous Coating and Roller Burnishing, it pairs extreme high-speed laser material deposition (EHLA) with a burnishing roller that works the new layer while it is&#8230;",
+    "image": "https://3dprintingindustry.com/wp-content/uploads/2026/11/fa-legato-bild-2-150x100.jpg",
+    "source": "3D Printing Industry",
+    "published": "2026-11-30T16:48:28+00:00",
+    "url": "https://3dprintingindustry.com/news/fraunhofer-ilt-repairs-landing-gear-without-replacing-it-257526/?utm_source=rss&utm_medium=rss&utm_campaign=fraunhofer-ilt-repairs-landing-gear-without-replacing-it",
+    "forced_tags": [],
+    "title_en": "Fraunhofer ILT Repairs Landing Gear Without Replacing It",
+    "summary_bullets_en": [
+      "The Fraunhofer Institute for Laser Technology ILT developed a process to repair damaged landing gear components.",
+      "Called SCaRB (Simultaneous Coating and Roller Burnishing), it deposits metal and mechanically finishes it in the same pass.",
+      "It pairs extreme high-speed laser material deposition (EHLA) with a burnishing roller that works the new layer."
+    ],
+    "summary_bullets_cs": [
+      "Institut Fraunhofer ILT vyvinul nový proces pro opravy poškozených částí přistávacích podvozků.",
+      "Metoda nazvaná SCaRB (Simultaneous Coating and Roller Burnishing) nanáší kov a mechanicky jej opracovává v jediném kroku.",
+      "Proces kombinuje extrémně vysokorychlostní laserové nanášení materiálu (EHLA) s válečkovým hlazením nové vrstvy."
+    ],
+    "tags": [
+      "Services",
+      "Fraunhofer ILT"
+    ],
+    "region": "DE"
+  },
+  {
+    "title": "Projekt ADAPT vyvíjí nastavení laseru podle geometrie pro 3D tištěné titanové ortopedické implantáty",
+    "summary": "The ADAPT research project, which works on the digital manufacturing of customized orthopedic implants, has reported its first-year progress on laser powder bed fusion (PBF-LB) of titanium. The process is also known as selective laser melting (SLM). ISQ coordinates the project, and a large share of the experimental work is being done with industrial partner&#8230;",
+    "image": "https://3dprintingindustry.com/wp-content/uploads/2026/11/Bild1-150x100.jpg",
+    "source": "3D Printing Industry",
+    "published": "2026-11-30T16:47:21+00:00",
+    "url": "https://3dprintingindustry.com/news/adapt-develops-geometry-based-laser-settings-for-3d-printed-titanium-orthopedic-implants-257557/?utm_source=rss&utm_medium=rss&utm_campaign=adapt-develops-geometry-based-laser-settings-for-3d-printed-titanium-orthopedic-implants",
+    "forced_tags": [],
+    "title_en": "ADAPT Develops Geometry-Based Laser Settings for 3D Printed Titanium Orthopedic Implants",
+    "summary_bullets_en": [
+      "The ADAPT research project focuses on the digital manufacturing of customized orthopedic implants.",
+      "The project reported its first-year progress on laser powder bed fusion (PBF-LB) of titanium, also known as selective laser melting (SLM).",
+      "ISQ coordinates the project, with a large share of the experimental work being conducted with an industrial partner."
+    ],
+    "summary_bullets_cs": [
+      "Výzkumný projekt ADAPT se zaměřuje na digitální výrobu zakázkových ortopedických implantátů.",
+      "Projekt oznámil pokrok za první rok v oblasti laserového 3D tisku z kovového prášku (PBF-LB) z titanu, známého také jako SLM.",
+      "Koordinátorem projektu je organizace ISQ a velká část experimentální práce probíhá ve spolupráci s průmyslovým partnerem."
+    ],
+    "tags": [
+      "Material",
+      "Hardware",
+      "ISQ",
+      "ADAPT"
+    ],
+    "region": "EUROPE"
+  },
+  {
+    "title": "Rosebank vede projekt AMCRC pro certifikaci laserových oprav dílů vojenských letadel",
+    "summary": "Rosebank Engineering, RMIT Centre for Additive Manufacturing and Swinburne University of Technology are developing a Laser Directed Energy Deposition (L-DED) repair process for military aircraft components. The process is meant to be certified to aerospace standards without post-process heat treatment. The Additive Manufacturing Cooperative Research Centre (AMCRC) is backing the two-year project. The team aims&#8230;",
+    "image": "https://3dprintingindustry.com/wp-content/uploads/2026/11/Rosebank_AU_Aircaft-150x100.jpg",
+    "source": "3D Printing Industry",
+    "published": "2026-11-30T16:46:04+00:00",
+    "url": "https://3dprintingindustry.com/news/rosebank-leads-amcrc-project-to-certify-laser-repair-of-military-aircraft-parts-256275/?utm_source=rss&utm_medium=rss&utm_campaign=rosebank-leads-amcrc-project-to-certify-laser-repair-of-military-aircraft-parts",
+    "forced_tags": [],
+    "title_en": "Rosebank leads AMCRC project to certify laser repair of military aircraft parts",
+    "summary_bullets_en": [
+      "Rosebank Engineering, RMIT Centre for Additive Manufacturing, and Swinburne University of Technology are developing an L-DED repair process for military aircraft components.",
+      "The process aims to meet aerospace certification standards without requiring post-process heat treatment.",
+      "The two-year project is backed by the Additive Manufacturing Cooperative Research Centre (AMCRC)."
+    ],
+    "summary_bullets_cs": [
+      "Společnost Rosebank Engineering, centrum RMIT Centre for Additive Manufacturing a Swinburne University of Technology vyvíjejí opravárenský proces pomocí L-DED pro díly vojenských letadel.",
+      "Proces má splnit letecké certifikační standardy bez nutnosti tepelného zpracování v rámci dokončovacích prací.",
+      "Dvouletý projekt podporuje výzkumné centrum Additive Manufacturing Cooperative Research Centre (AMCRC)."
+    ],
+    "tags": [
+      "Services",
+      "Aerospace",
+      "Defense",
+      "DED",
+      "Rosebank Engineering",
+      "AMCRC",
+      "RMIT",
+      "Swinburne University of Technology"
+    ],
+    "region": "AU"
+  },
+  {
+    "title": "Bambu Lab vstupuje na trh 3D skenování s modelem S1",
+    "summary": "<a href=\"https://feeds.fabbaloo.com/~/974986112/0/fabbaloo/default~Bambu-Lab-Enters-The-D-Scanning-Market-With-The-S\" rel=\"nofollow\" title=\"Bambu Lab Enters The 3D Scanning Market With The S1\"><img alt=\"\" class=\"webfeedsFeaturedVisual wp-post-image\" src=\"https://www.fabbaloo.com/wp-content/uploads/2026/11/bambulab-s1-cover.jpg\" style=\"height: auto !important; width: 100%; float: left; margin-right: 5px;\" width=\"750\" /></a><p>Bambu Lab has launched its first 3D scanner, and it’s surprisingly capable.</p>\n<p>The post <a href=\"https://feeds.fabbaloo.com/~/974986112/0/fabbaloo/default~Bambu-Lab-Enters-The-D-Scanning-Market-With-The-S\" rel=\"nofollow\">Bambu Lab Enters The 3D Scanning Market With The S1</a> appeared on <a href=\"https://www.fabbaloo.com\" rel=\"nofollow\">Fabbaloo</a>.</p>",
+    "image": "https://www.fabbaloo.com/wp-content/uploads/2026/11/bambulab-s1-cover.jpg",
+    "source": "Fabbaloo",
+    "published": "2026-11-30T16:40:00+00:00",
+    "url": "https://feeds.fabbaloo.com/~/974986112/0/fabbaloo/default~Bambu-Lab-Enters-The-D-Scanning-Market-With-The-S",
+    "forced_tags": [],
+    "title_en": "Bambu Lab Enters The 3D Scanning Market With The S1",
+    "summary_bullets_en": [
+      "Bambu Lab has launched its first 3D scanner, named the S1.",
+      "With this release, the company is entering the 3D scanning market.",
+      "According to the report, the new scanner is surprisingly capable."
+    ],
+    "summary_bullets_cs": [
+      "Společnost Bambu Lab uvedla na trh svůj první 3D skener s označením S1.",
+      "Firma tímto krokem rozšiřuje své působení a vstupuje na trh 3D skenování.",
+      "Podle dostupných informací je nový skener překvapivě schopný."
+    ],
+    "tags": [
+      "Hardware",
+      "3D Scanning",
+      "Bambu Lab"
+    ],
+    "region": "WORLD"
+  },
+  {
     "title": "Oqton uvádí MOS 2.0 pro propojenou aditivní výrobu",
     "summary": "Additive manufacturing software developer Oqton has launched MOS 2.0, a new generation of its manufacturing execution system (MES), introducing on-premises deployment alongside its existing cloud option. Announced at Formnext 2026 on November 17, the software combines manufacturing execution, order management and a digital warehouse in a single platform. Oqton is targeting serial additive manufacturing in&#8230;",
     "image": "https://3dprintingindustry.com/wp-content/uploads/2026/11/oqton-launches-mos-2-0-the-mes-150x100.jpeg",
