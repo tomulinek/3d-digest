@@ -1,5 +1,515 @@
 [
   {
+    "title": "Oqton uvádí MOS 2.0 pro propojenou aditivní výrobu",
+    "summary": "Additive manufacturing software developer Oqton has launched MOS 2.0, a new generation of its manufacturing execution system (MES), introducing on-premises deployment alongside its existing cloud option. Announced at Formnext 2026 on November 17, the software combines manufacturing execution, order management and a digital warehouse in a single platform. Oqton is targeting serial additive manufacturing in&#8230;",
+    "image": "https://3dprintingindustry.com/wp-content/uploads/2026/11/oqton-launches-mos-2-0-the-mes-150x100.jpeg",
+    "source": "3D Printing Industry",
+    "published": "2026-11-30T15:20:11+00:00",
+    "url": "https://3dprintingindustry.com/news/oqton-launches-mos-2-0-for-connected-additive-manufacturing-production-257593/?utm_source=rss&utm_medium=rss&utm_campaign=oqton-launches-mos-2-0-for-connected-additive-manufacturing-production",
+    "forced_tags": [],
+    "title_en": "Oqton launches MOS 2.0 for connected additive manufacturing production",
+    "summary_bullets_en": [
+      "Oqton has launched MOS 2.0, a new generation of its manufacturing execution system (MES) for additive manufacturing.",
+      "The software introduces on-premises deployment alongside its existing cloud option.",
+      "Announced at Formnext 2026 on November 17, it combines manufacturing execution, order management, and a digital warehouse in a single platform.",
+      "The solution is targeted at serial additive manufacturing."
+    ],
+    "summary_bullets_cs": [
+      "Společnost Oqton uvedla MOS 2.0, novou generaci svého systému pro řízení výroby (MES) v oblasti aditivní výroby.",
+      "Software nově přináší možnost lokálního nasazení (on-premises) vedle stávající cloudové varianty.",
+      "Platforma představená 17. listopadu na veletrhu Formnext 2026 spojuje řízení výroby, správu zakázek a digitální sklad.",
+      "Řešení cílí na sériovou aditivní výrobu."
+    ],
+    "tags": [
+      "Software",
+      "Oqton"
+    ],
+    "region": "DE"
+  },
+  {
+    "title": "Reinforce3D cílí na výrobu kompozitů se systémem Delta Factory",
+    "summary": "Spanish technology developer Reinforce3D has introduced Delta Factory, an automated system designed to scale its Continuous Fiber Injection Process (CFIP) for series production. With a redesigned injection head, Delta Factory can inject continuous fibers up to ten times faster than Reinforce3D’s previous equipment, according to the company. Presented at Formnext 2026, the system also incorporates&#8230;",
+    "image": "https://3dprintingindustry.com/wp-content/uploads/2025/03/02_Plano082_v01_0094-150x100.jpg",
+    "source": "3D Printing Industry",
+    "published": "2026-11-30T15:18:47+00:00",
+    "url": "https://3dprintingindustry.com/news/reinforce3d-target-composite-production-with-delta-factory-257601/?utm_source=rss&utm_medium=rss&utm_campaign=reinforce3d-target-composite-production-with-delta-factory",
+    "forced_tags": [],
+    "title_en": "Reinforce3D target composite production with Delta Factory",
+    "summary_bullets_en": [
+      "Spanish technology developer Reinforce3D has introduced Delta Factory, an automated system for series production.",
+      "The system is designed to scale the company's Continuous Fiber Injection Process (CFIP).",
+      "With a redesigned injection head, it can inject continuous fibers up to ten times faster than previous equipment.",
+      "Delta Factory was presented at Formnext 2026."
+    ],
+    "summary_bullets_cs": [
+      "Španělská technologická společnost Reinforce3D představila automatizovaný systém Delta Factory pro sériovou výrobu.",
+      "Systém je navržen pro škálování jejího procesu vstřikování spojitého vlákna (CFIP).",
+      "Díky přepracované vstřikovací hlavě dokáže vstřikovat spojité vlákno až desetkrát rychleji než předchozí zařízení.",
+      "Novinka byla představena na veletrhu Formnext 2026."
+    ],
+    "tags": [
+      "Hardware",
+      "Reinforce3D",
+      "Formnext"
+    ],
+    "region": "ES"
+  },
+  {
+    "title": "AML3D získala od Northrop Grumman objednávku na systém ARCEMY X za 2,2 milionu AUD",
+    "summary": "Australian metal additive manufacturing company AML3D has secured an approximately AU$2.2 million (US$1.55 million) order from Northrop Grumman Marine Systems for a large-scale ARCEMY X system to support manufacturing for the US Navy’s submarine industrial base. Announced on 26 October, the contract marks AML3D’s first direct order from Northrop Grumman and includes a two-year maintenance&#8230;",
+    "image": "https://3dprintingindustry.com/wp-content/uploads/2026/06/ChatGPT-Image-27-jun-2026-02_30_02-a.m-150x100.png",
+    "source": "3D Printing Industry",
+    "published": "2026-11-30T15:18:12+00:00",
+    "url": "https://3dprintingindustry.com/news/aml3d-wins-au2-2m-arcemy-x-order-from-northrop-grumman-257605/?utm_source=rss&utm_medium=rss&utm_campaign=aml3d-wins-au2-2m-arcemy-x-order-from-northrop-grumman",
+    "forced_tags": [],
+    "title_en": "AML3D wins AU$2.2M ARCEMY X order from Northrop Grumman",
+    "summary_bullets_en": [
+      "Australian metal additive manufacturing firm AML3D secured an approximately AU$2.2 million (US$1.55 million) order from Northrop Grumman Marine Systems.",
+      "The contract is for a large-scale ARCEMY X system.",
+      "The system will support manufacturing for the US Navy’s submarine industrial base.",
+      "Announced on 26 October, this marks AML3D’s first direct order from Northrop Grumman and includes a two-year maintenance."
+    ],
+    "summary_bullets_cs": [
+      "Australská společnost AML3D získala od Northrop Grumman Marine Systems objednávku v hodnotě přibližně 2,2 milionu AUD (1,55 milionu USD).",
+      "Zakázka se týká velkoformátového systému aditivní výroby kovů ARCEMY X.",
+      "Systém má podpořit výrobu pro průmyslovou základnu ponorek amerického námořnictva.",
+      "Jde o první přímou objednávku od Northrop Grumman pro AML3D a zahrnuje dvouletou údržbu."
+    ],
+    "tags": [
+      "Hardware",
+      "Services",
+      "AML3D",
+      "Northrop Grumman"
+    ],
+    "region": "US"
+  },
+  {
+    "title": "3D tištěné wolframové dlaždice z ORNL přežily živé plazma při testu v jaderném reaktoru",
+    "summary": "Tungsten divertor tiles made by electron-beam powder bed fusion (EB-PBF) have withstood live plasma inside the DIII-D National Fusion Facility. General Atomics operates the tokamak in San Diego for the U.S. Department of Energy. North Carolina State University (NC State), Oak Ridge National Laboratory (ORNL) and JEOL Ltd. produced the full-size tiles, which came out&#8230;",
+    "image": "https://3dprintingindustry.com/wp-content/uploads/2026/11/img_am02_01_20261027-150x100.jpeg",
+    "source": "3D Printing Industry",
+    "published": "2026-11-30T15:13:05+00:00",
+    "url": "https://3dprintingindustry.com/news/ornls-3d-printed-tungsten-tiles-survive-live-plasma-in-nuclear-reactor-test-256285/?utm_source=rss&utm_medium=rss&utm_campaign=ornls-3d-printed-tungsten-tiles-survive-live-plasma-in-nuclear-reactor-test",
+    "forced_tags": [],
+    "title_en": "ORNL’s 3D Printed Tungsten Tiles Survive Live Plasma in Nuclear Reactor Test",
+    "summary_bullets_en": [
+      "Tungsten divertor tiles made by electron-beam powder bed fusion (EB-PBF) withstood live plasma inside the DIII-D National Fusion Facility.",
+      "General Atomics operates the tokamak in San Diego for the U.S. Department of Energy.",
+      "North Carolina State University (NC State), Oak Ridge National Laboratory (ORNL), and JEOL Ltd. produced the full-size tiles."
+    ],
+    "summary_bullets_cs": [
+      "Wolframové divertorové dlaždice vyrobené pomocí 3D tisku z kovového prášku elektronovým paprskem (EB-PBF) odolaly živému plazmatu v zařízení DIII-D National Fusion Facility.",
+      "Tokamak v San Diegu provozuje společnost General Atomics pro americké ministerstvo energetiky (U.S. Department of Energy).",
+      "Plnohodnotné dlaždice vyrobily North Carolina State University (NC State), Oak Ridge National Laboratory (ORNL) a společnost JEOL Ltd."
+    ],
+    "tags": [
+      "Material",
+      "ORNL",
+      "JEOL",
+      "General Atomics"
+    ],
+    "region": "US"
+  },
+  {
+    "title": "Unlayered3D cílí na dostupný pětiosý stolní 3D tisk",
+    "summary": "<a href=\"https://feeds.fabbaloo.com/~/974967740/0/fabbaloo/default~UnlayeredD-Targets-Affordable-Five-Axis-Desktop-D-Printing\" rel=\"nofollow\" title=\"Unlayered3D Targets Affordable Five Axis Desktop 3D Printing\"><img alt=\"\" class=\"webfeedsFeaturedVisual wp-post-image\" src=\"https://www.fabbaloo.com/wp-content/uploads/2026/11/unlayered-cover-1.jpeg\" style=\"height: auto !important; width: 100%; float: left; margin-right: 5px;\" width=\"750\" /></a><p>What if you could buy a five axis desktop 3D printer for US$999?</p>\n<p>The post <a href=\"https://feeds.fabbaloo.com/~/974967740/0/fabbaloo/default~UnlayeredD-Targets-Affordable-Five-Axis-Desktop-D-Printing\" rel=\"nofollow\">Unlayered3D Targets Affordable Five Axis Desktop 3D Printing</a> appeared on <a href=\"https://www.fabbaloo.com\" rel=\"nofollow\">Fabbaloo</a>.</p>",
+    "image": "https://www.fabbaloo.com/wp-content/uploads/2026/11/unlayered-cover-1.jpeg",
+    "source": "Fabbaloo",
+    "published": "2026-11-30T15:03:00+00:00",
+    "url": "https://feeds.fabbaloo.com/~/974967740/0/fabbaloo/default~UnlayeredD-Targets-Affordable-Five-Axis-Desktop-D-Printing",
+    "forced_tags": [],
+    "title_en": "Unlayered3D Targets Affordable Five Axis Desktop 3D Printing",
+    "summary_bullets_en": [
+      "Unlayered3D is targeting affordable five-axis desktop 3D printing.",
+      "The article explores the possibility of buying a five-axis desktop 3D printer for US$999.",
+      "The post was published on Fabbaloo."
+    ],
+    "summary_bullets_cs": [
+      "Společnost Unlayered3D se zaměřuje na dostupný pětiosý stolní 3D tisk.",
+      "Téma se věnuje možnosti pořízení pětiosé stolní 3D tiskárny za cenu 999 USD.",
+      "Zprávu o tomto záměru zveřejnil odborný portál Fabbaloo."
+    ],
+    "tags": [
+      "Hardware",
+      "Unlayered3D"
+    ],
+    "region": "WORLD"
+  },
+  {
+    "title": "Additive Manufacturing Strategies 2027",
+    "summary": "Additive Manufacturing Strategies returns to New York for its tenth year.",
+    "image": "https://storage.ghost.io/c/f0/da/f0da4f6a-82b1-46cf-ab14-3cc5e6b2d473/content/images/2026/11/AMS-2026-9.jpg",
+    "source": "TCT Magazine",
+    "published": "2026-11-30T14:39:36+00:00",
+    "url": "https://www.tctmagazine.com/events/additive-manufacturing-strategies-2027/",
+    "forced_tags": [],
+    "title_en": "Additive Manufacturing Strategies 2027",
+    "summary_bullets_en": [
+      "Additive Manufacturing Strategies will return to New York in 2027.",
+      "The event will mark its tenth year."
+    ],
+    "summary_bullets_cs": [
+      "Konference Additive Manufacturing Strategies se v roce 2027 vrací do New Yorku.",
+      "Akce oslaví svůj desátý ročník."
+    ],
+    "tags": [
+      "Events",
+      "Additive Manufacturing Strategies"
+    ],
+    "region": "US"
+  },
+  {
+    "title": "Díl je jen tak dobrý, jak dobrá je jeho dokumentace",
+    "summary": "Metal additive manufacturing (AM) promises shorter supply chains, local production, and fewer obsolete spare parts. Each promise depends on someone being prepared to accept the finished component. Making it is...",
+    "image": "https://3dprint.com/wp-content/uploads/2026/11/Fig2_Time_to_acceptance2-scaled.png",
+    "source": "3DPrint.com | Additive Manufacturing Business",
+    "published": "2026-11-30T14:00:40+00:00",
+    "url": "https://3dprint.com/337796/the-part-is-only-as-good-as-its-paper-trail/",
+    "forced_tags": [],
+    "title_en": "The Part Is Only as Good as Its Paper Trail",
+    "summary_bullets_en": [
+      "Metal additive manufacturing (AM) promises shorter supply chains and local production.",
+      "The technology also aims to reduce the number of obsolete spare parts.",
+      "Realizing these benefits depends on customers being willing to accept the finished components, which requires proper documentation."
+    ],
+    "summary_bullets_cs": [
+      "Kovová aditivní výroba (AM) slibuje kratší dodavatelské řetězce a lokální produkci.",
+      "Technologie má také pomoci snížit množství zastaralých náhradních dílů.",
+      "Naplnění těchto příslibů závisí na ochotě odběratelů přijmout hotové součástky, k čemuž je klíčová jejich dokumentace."
+    ],
+    "tags": [
+      "Metal AM",
+      "Supply Chain"
+    ],
+    "region": "WORLD"
+  },
+  {
+    "title": "Přední korejský dodavatel obranných technologií KAI navázal partnerství s KIMM v oblasti AI pro aditivní výrobu kovů",
+    "summary": "One of the trends I&#8217;ve been watching most closely this year is the momentum picking up in South Korea&#8217;s additive manufacturing (AM) market. I discussed this, for instance, in a...",
+    "image": "https://3dprint.com/wp-content/uploads/2026/11/15758_16135_1259.png",
+    "source": "3DPrint.com | Additive Manufacturing Business",
+    "published": "2026-11-30T13:30:26+00:00",
+    "url": "https://3dprint.com/337676/leading-korean-defense-contractor-kai-partners-with-kimm-on-ai-for-metal-am/",
+    "forced_tags": [],
+    "title_en": "Leading Korean Defense Contractor KAI Partners with KIMM on AI for Metal AM",
+    "summary_bullets_en": [
+      "Leading Korean defense contractor KAI has partnered with KIMM.",
+      "The collaboration focuses on artificial intelligence (AI) for metal additive manufacturing.",
+      "The report highlights growing momentum in South Korea's additive manufacturing market."
+    ],
+    "summary_bullets_cs": [
+      "Přední korejský dodavatel obranných technologií KAI uzavřel partnerství s institucí KIMM.",
+      "Spolupráce se zaměřuje na využití umělé inteligence (AI) pro aditivní výrobu kovů.",
+      "Zpráva upozorňuje na rostoucí dynamiku na trhu aditivní výroby v Jižní Koreji."
+    ],
+    "tags": [
+      "Software",
+      "KAI",
+      "KIMM",
+      "AI",
+      "Metal AM"
+    ],
+    "region": "KR"
+  },
+  {
+    "title": "3DCeram se vrací k nezávislému vlastnictví prostřednictvím manažerského odkupu",
+    "summary": "<a href=\"https://feeds.fabbaloo.com/~/974946914/0/fabbaloo/default~DCeram-Returns-To-Independent-Ownership-With-Management-Buyout\" rel=\"nofollow\" title=\"3DCeram Returns To Independent Ownership With Management Buyout\"><img alt=\"\" class=\"webfeedsFeaturedVisual wp-post-image\" src=\"https://www.fabbaloo.com/wp-content/uploads/2026/11/3dceram-clp50-cover-1.jpeg\" style=\"height: auto !important; width: 100%; float: left; margin-right: 5px;\" width=\"750\" /></a><p>3DCeram is about to undergo an interesting ownership change.</p>\n<p>The post <a href=\"https://feeds.fabbaloo.com/~/974946914/0/fabbaloo/default~DCeram-Returns-To-Independent-Ownership-With-Management-Buyout\" rel=\"nofollow\">3DCeram Returns To Independent Ownership With Management Buyout</a> appeared on <a href=\"https://www.fabbaloo.com\" rel=\"nofollow\">Fabbaloo</a>.</p>",
+    "image": "https://www.fabbaloo.com/wp-content/uploads/2026/11/3dceram-clp50-cover-1.jpeg",
+    "source": "Fabbaloo",
+    "published": "2026-11-30T13:23:00+00:00",
+    "url": "https://feeds.fabbaloo.com/~/974946914/0/fabbaloo/default~DCeram-Returns-To-Independent-Ownership-With-Management-Buyout",
+    "forced_tags": [],
+    "title_en": "3DCeram Returns To Independent Ownership With Management Buyout",
+    "summary_bullets_en": [
+      "3DCeram is undergoing an ownership change.",
+      "The company is returning to independent ownership.",
+      "The transition is taking place through a management buyout."
+    ],
+    "summary_bullets_cs": [
+      "Společnost 3DCeram prochází změnou vlastnické struktury.",
+      "Firma se vrací k nezávislému vlastnictví.",
+      "Změna vlastnictví probíhá formou manažerského odkupu."
+    ],
+    "tags": [
+      "3DCeram",
+      "Hardware"
+    ],
+    "region": "FR"
+  },
+  {
+    "title": "3DPOD 323: In-situ monitorování s Niallem O’Dowdem, generálním ředitelem Phase3D",
+    "summary": "Niall O&#8217;Dowd started Phase3D based on work he previously did at Lawrence Livermore National Laboratory. He&#8217;s trying to bring truth to additive manufacturing and give us what we can know...",
+    "image": "https://3dprint.com/wp-content/uploads/2021/12/3DPOD-Eecutive-Editor.jpg",
+    "source": "3DPrint.com | Additive Manufacturing Business",
+    "published": "2026-11-30T13:00:14+00:00",
+    "url": "https://3dprint.com/336164/3dpod-321-in-situ-monitoring-with-niall-odowd-ceo-of-phase3d/",
+    "forced_tags": [],
+    "title_en": "3DPOD 323: In-Situ Monitoring with Niall O’Dowd, CEO of Phase3D",
+    "summary_bullets_en": [
+      "Podcast episode 3DPOD 323 features Niall O’Dowd, CEO of Phase3D.",
+      "The discussion focuses on in-situ monitoring in additive manufacturing.",
+      "O’Dowd founded Phase3D based on his previous work at Lawrence Livermore National Laboratory.",
+      "His goal is to bring truth to additive manufacturing and provide actionable knowledge."
+    ],
+    "summary_bullets_cs": [
+      "Epizoda podcastu 3DPOD 323 představuje Nialla O’Dowda, generálního ředitele společnosti Phase3D.",
+      "Rozhovor se zaměřuje na in-situ monitorování v aditivní výrobě.",
+      "O’Dowd založil společnost Phase3D na základě své předchozí práce v Lawrence Livermore National Laboratory.",
+      "Jeho cílem je přinést do aditivní výroby pravdu a poskytnout zjistitelné informace."
+    ],
+    "tags": [
+      "Software",
+      "Hardware",
+      "Phase3D",
+      "Lawrence Livermore National Laboratory"
+    ],
+    "region": "US"
+  },
+  {
+    "title": "Matsuura otevírá dveře k dostupnému MJF ve Velké Británii",
+    "summary": "Most manufacturers who have evaluated Multi Jet Fusion know the moment the conversation stalls: the hardware cost. With first deliveries expected in early 2027, the HP Multi Jet Fusion 1200 3D printer is pitched at changing that. Priced at £60,000, the MJF 1200 brings HP’s MJF process into a form factor and price bracket that&#8230;",
+    "image": "https://3dprintingindustry.com/wp-content/uploads/2026/11/MJF-1200-3D-printer_Side-image_6997500-150x100.jpg",
+    "source": "3D Printing Industry",
+    "published": "2026-11-30T11:51:24+00:00",
+    "url": "https://3dprintingindustry.com/news/matsuura-opens-the-door-to-affordable-mjf-in-the-uk-257624/?utm_source=rss&utm_medium=rss&utm_campaign=matsuura-opens-the-door-to-affordable-mjf-in-the-uk",
+    "forced_tags": [],
+    "title_en": "Matsuura Opens the Door to Affordable MJF in the UK",
+    "summary_bullets_en": [
+      "High hardware costs often stall manufacturers from adopting Multi Jet Fusion.",
+      "The HP Multi Jet Fusion 1200 3D printer aims to make the technology more accessible.",
+      "First deliveries of the new printer are expected in early 2027.",
+      "Priced at £60,000, it offers HP's MJF process in a new form factor and price bracket."
+    ],
+    "summary_bullets_cs": [
+      "Vysoké náklady na hardware často brzdí výrobce při zavádění technologie Multi Jet Fusion.",
+      "3D tiskárna HP Multi Jet Fusion 1200 má za cíl tuto situaci změnit.",
+      "První dodávky nového stroje se očekávají na začátku roku 2027.",
+      "Za cenu 60 000 liber přináší proces MJF od HP v novém formátu a cenové kategorii."
+    ],
+    "tags": [
+      "Hardware",
+      "HP",
+      "Matsuura"
+    ],
+    "region": "GB"
+  },
+  {
+    "title": "CR-3D přidává přímý tisk z granulátu u modelu P65X+: technické specifikace a cena",
+    "summary": "German 3D printer manufacturer CR-3D has introduced the P65X+, an industrial polymer 3D printer that processes plastic pellets directly rather than relying on conventional filament. Unveiled at Formnext 2026, the system offers a 274-liter build volume and can process compounds containing up to 30% fiber, flexible polymers as soft as 40 Shore A, and specialized&#8230;",
+    "image": "https://3dprintingindustry.com/wp-content/uploads/2026/11/CR3D-150x100.jpg",
+    "source": "3D Printing Industry",
+    "published": "2026-11-30T11:49:21+00:00",
+    "url": "https://3dprintingindustry.com/news/cr-3d-adds-direct-pellet-extrusion-with-p65x-technical-specifications-and-pricing-257585/?utm_source=rss&utm_medium=rss&utm_campaign=cr-3d-adds-direct-pellet-extrusion-with-p65x-technical-specifications-and-pricing",
+    "forced_tags": [],
+    "title_en": "CR-3D adds direct pellet extrusion with P65X+: Technical Specifications and Pricing",
+    "summary_bullets_en": [
+      "German 3D printer manufacturer CR-3D has introduced the P65X+, an industrial polymer 3D printer.",
+      "The system processes plastic pellets directly instead of relying on conventional filament.",
+      "Unveiled at Formnext 2026, the printer offers a 274-liter build volume.",
+      "It can process compounds with up to 30% fiber and flexible polymers as soft as 40 Shore A."
+    ],
+    "summary_bullets_cs": [
+      "Německý výrobce 3D tiskáren CR-3D představil průmyslovou polymerovou 3D tiskárnu P65X+.",
+      "Systém zpracovává přímo plastový granulát místo klasické tiskové struny.",
+      "Tiskárna představená na veletrhu Formnext 2026 nabízí tiskový objem 274 litrů.",
+      "Dokáže zpracovávat směsi s obsahem až 30 % vláken a pružné polymery o tvrdosti od 40 Shore A."
+    ],
+    "tags": [
+      "Hardware",
+      "CR-3D"
+    ],
+    "region": "DE"
+  },
+  {
+    "title": "Simplify3D 6.0 dokáže snížit spotřebu materiálu na podpěry a dobu tisku na polovinu",
+    "summary": "Cincinnati-based Simplify3D released Version 6.0 of its professional 3D printing software on November 17, 2026. The main additions are a completely rebuilt support structure system and full 3D machine simulation. The update also brings expanded multi-tool capabilities, secure local-network printer integrations and more than 50 additional features aimed at print efficiency and reliability. The company&#8230;",
+    "image": "https://3dprintingindustry.com/wp-content/uploads/2026/11/57ff1ab7-5204-42ce-96a7-bc7696a81ff7-150x100.jpg",
+    "source": "3D Printing Industry",
+    "published": "2026-11-30T11:48:16+00:00",
+    "url": "https://3dprintingindustry.com/news/simplify3d-6-0-can-cut-support-material-and-print-time-by-half-257398/?utm_source=rss&utm_medium=rss&utm_campaign=simplify3d-6-0-can-cut-support-material-and-print-time-by-half",
+    "forced_tags": [],
+    "title_en": "Simplify3D 6.0 Can Cut Support Material and Print Time by Half",
+    "summary_bullets_en": [
+      "Cincinnati-based Simplify3D released Version 6.0 of its professional 3D printing software on November 17, 2026.",
+      "The main additions include a completely rebuilt support structure system and full 3D machine simulation.",
+      "The update adds expanded multi-tool capabilities and secure local-network printer integrations.",
+      "It also introduces more than 50 additional features aimed at print efficiency and reliability."
+    ],
+    "summary_bullets_cs": [
+      "Společnost Simplify3D ze Cincinnati vydala 17. listopadu 2026 verzi 6.0 svého profesionálního softwaru pro 3D tisk.",
+      "Hlavními novinkami jsou zcela přepracovaný systém podpěr a plná 3D simulace stroje.",
+      "Aktualizace přináší také rozšířené možnosti pro více tiskových hlav a zabezpečenou integraci tiskáren v místní síti.",
+      "Součástí je více než 50 dalších funkcí zaměřených na efektivitu a spolehlivost tisku."
+    ],
+    "tags": [
+      "Software",
+      "Simplify3D"
+    ],
+    "region": "WORLD"
+  },
+  {
+    "title": "Bezplatná beta verze od Prusy přináší 3D tiskárny do AI chatu",
+    "summary": "Prusa Research has released Prusa MCP, a free beta service that connects AI assistants such as Claude and ChatGPT to Prusa 3D printers. Inside a single conversation, an assistant can find a model on Printables, slice it, check the loaded filament, start the print and report on its progress, without the user opening a slicer&#8230;",
+    "image": "https://3dprintingindustry.com/wp-content/uploads/2026/11/6df874fa-d0ef-4d08-a7b0-43351f6c30e3-150x100.avif",
+    "source": "3D Printing Industry",
+    "published": "2026-11-30T11:47:44+00:00",
+    "url": "https://3dprintingindustry.com/news/prusas-free-beta-puts-its-3d-printers-inside-ai-chat-257518/?utm_source=rss&utm_medium=rss&utm_campaign=prusas-free-beta-puts-its-3d-printers-inside-ai-chat",
+    "forced_tags": [],
+    "title_en": "Prusa’s Free Beta Puts Its 3D Printers Inside AI Chat",
+    "summary_bullets_en": [
+      "Prusa Research has released Prusa MCP, a free beta service connecting AI assistants like Claude and ChatGPT to Prusa 3D printers.",
+      "Within a single conversation, an assistant can find a model on Printables, slice it, and check the loaded filament.",
+      "The assistant can also start the print and report on its progress without the user opening a slicer."
+    ],
+    "summary_bullets_cs": [
+      "Společnost Prusa Research vydala bezplatnou beta službu Prusa MCP, která propojuje AI asistenty jako Claude a ChatGPT s 3D tiskárnami Prusa.",
+      "V rámci jediné konverzace dokáže asistent vyhledat model na Printables, naslicovat ho a zkontrolovat zavedenou tiskovou strunu.",
+      "Asistent následně může spustit tisk a informovat o jeho průběhu, aniž by uživatel musel otevírat slicer."
+    ],
+    "tags": [
+      "Software",
+      "Services",
+      "Prusa Research",
+      "Printables"
+    ],
+    "region": "CZ"
+  },
+  {
+    "title": "Společnost VulcanForms objednala 200 kovových 3D tiskáren v dosud největší zakázce EOS",
+    "summary": "US digital manufacturing company VulcanForms has ordered 200 EOS M4 ONYX metal 3D printers and ancillary equipment, in what EOS describes as the largest single order in its history. Announced on 17 November, the purchase will bring VulcanForms’ M4 ONYX fleet to 235 systems once delivered. The company already operates 35 at its facilities in&#8230;",
+    "image": "https://3dprintingindustry.com/wp-content/uploads/2026/11/vulcanforms-shopfloor-eos-m4-onyx-2-150x100.jpg",
+    "source": "3D Printing Industry",
+    "published": "2026-11-30T11:45:22+00:00",
+    "url": "https://3dprintingindustry.com/news/vulcanforms-orders-200-metal-3d-printers-in-eoss-largest-ever-order-257597/?utm_source=rss&utm_medium=rss&utm_campaign=vulcanforms-orders-200-metal-3d-printers-in-eoss-largest-ever-order",
+    "forced_tags": [],
+    "title_en": "VulcanForms orders 200 metal 3D printers in EOS’s largest-ever order",
+    "summary_bullets_en": [
+      "US digital manufacturing company VulcanForms has ordered 200 EOS M4 ONYX metal 3D printers and ancillary equipment.",
+      "EOS describes the purchase as the largest single order in its history.",
+      "Announced on 17 November, the order will expand VulcanForms' M4 ONYX fleet to 235 systems upon delivery.",
+      "The company already operates 35 of these printers at its facilities."
+    ],
+    "summary_bullets_cs": [
+      "Americká firma pro digitální výrobu VulcanForms objednala 200 kovových 3D tiskáren EOS M4 ONYX a doplňkové vybavení.",
+      "Podle společnosti EOS jde o největší jednotlivou zakázku v její historii.",
+      "Nákup oznámený 17. listopadu po dodání rozšíří flotilu systémů M4 ONYX společnosti VulcanForms na 235 kusů.",
+      "Firma již provozuje 35 těchto tiskáren ve svých zařízeních."
+    ],
+    "tags": [
+      "Hardware",
+      "EOS",
+      "VulcanForms"
+    ],
+    "region": "US"
+  },
+  {
+    "title": "Lohia Aerospace Systems využije řešení Massivit RapidWings v rámci nového partnerství",
+    "summary": "Launched earlier this year, RapidWings is designed to integrate advanced technology into manufacturing value chains, with a particular focus on aerospace and defence.",
+    "image": "https://storage.ghost.io/c/f0/da/f0da4f6a-82b1-46cf-ab14-3cc5e6b2d473/content/images/2026/11/Massivit-and-Lohia-Aerospace-Teams-1.jpg",
+    "source": "TCT Magazine",
+    "published": "2026-11-30T11:32:01+00:00",
+    "url": "https://www.tctmagazine.com/lohia-aerospace-systems-to-use-massivit-rapidwings-offering-as-partnership-announced/",
+    "forced_tags": [],
+    "title_en": "Lohia Aerospace Systems to use Massivit RapidWings offering as partnership announced",
+    "summary_bullets_en": [
+      "Lohia Aerospace Systems and Massivit have announced a new partnership.",
+      "Lohia Aerospace Systems will use Massivit's RapidWings offering.",
+      "Launched earlier this year, RapidWings integrates advanced technology into manufacturing value chains.",
+      "The offering has a particular focus on the aerospace and defence sectors."
+    ],
+    "summary_bullets_cs": [
+      "Společnosti Lohia Aerospace Systems a Massivit oznámily nové partnerství.",
+      "Lohia Aerospace Systems bude využívat nabídku RapidWings od společnosti Massivit.",
+      "Řešení RapidWings bylo uvedeno na trh začátkem tohoto roku a integruje pokročilé technologie do výrobních hodnotových řetězců.",
+      "Nabídka se zaměřuje především na letecký a obranný průmysl."
+    ],
+    "tags": [
+      "Services",
+      "Massivit",
+      "Lohia Aerospace Systems"
+    ],
+    "region": "ASIA"
+  },
+  {
+    "title": "DWS Systems představuje technologii HYBRID SLA pro vícemateriálový 3D tisk",
+    "summary": "Italian additive manufacturing developer DWS Systems has introduced HYBRID SLA, a proprietary stereolithography (SLA) technology designed to combine SLA resolution and surface quality with multi-material processing, including high-viscosity formulations. Unveiled at Formnext 2026, the technology is designed to work with materials featuring different properties and a wide range of viscosities within the process compatibility limits.&#8230;",
+    "image": "https://3dprintingindustry.com/wp-content/uploads/2026/11/dws-systems-hybrid-sla-machine-on-display-1-150x100.jpg",
+    "source": "3D Printing Industry",
+    "published": "2026-11-30T11:26:24+00:00",
+    "url": "https://3dprintingindustry.com/news/dws-systems-introduces-hybrid-sla-for-multi-material-3d-printing-257589/?utm_source=rss&utm_medium=rss&utm_campaign=dws-systems-introduces-hybrid-sla-for-multi-material-3d-printing",
+    "forced_tags": [],
+    "title_en": "DWS Systems introduces HYBRID SLA for multi-material 3D printing",
+    "summary_bullets_en": [
+      "Italian developer DWS Systems has introduced HYBRID SLA, a proprietary stereolithography technology.",
+      "The technology combines SLA resolution and surface quality with multi-material processing.",
+      "It is designed to work with high-viscosity formulations and materials with different properties within process compatibility limits.",
+      "HYBRID SLA was unveiled at Formnext 2026."
+    ],
+    "summary_bullets_cs": [
+      "Italský vývojář DWS Systems představil vlastní stereolitografickou technologii HYBRID SLA.",
+      "Technologie spojuje rozlišení a kvalitu povrchu SLA s vícemateriálovým zpracováním.",
+      "Umožňuje práci s vysoce viskózními formulacemi a materiály s různými vlastnostmi v rámci limitů kompatibility procesu.",
+      "Novinka byla odhalena na veletrhu Formnext 2026."
+    ],
+    "tags": [
+      "Hardware",
+      "Material",
+      "DWS Systems"
+    ],
+    "region": "DE"
+  },
+  {
+    "title": "Design týdne: Sunset",
+    "summary": "<a href=\"https://feeds.fabbaloo.com/~/974918654/0/fabbaloo/default~Design-of-the-Week-Sunset\" rel=\"nofollow\" title=\"Design of the Week: Sunset\"><img alt=\"\" class=\"webfeedsFeaturedVisual wp-post-image\" src=\"https://www.fabbaloo.com/wp-content/uploads/2026/11/vertico-column-cover-1.jpeg\" style=\"height: auto !important; width: 100%; float: left; margin-right: 5px;\" width=\"750\" /></a><p>This week’s selection is “Sunset” by Vertico.</p>\n<p>The post <a href=\"https://feeds.fabbaloo.com/~/974918654/0/fabbaloo/default~Design-of-the-Week-Sunset\" rel=\"nofollow\">Design of the Week: Sunset</a> appeared on <a href=\"https://www.fabbaloo.com\" rel=\"nofollow\">Fabbaloo</a>.</p>",
+    "image": "https://www.fabbaloo.com/wp-content/uploads/2026/11/vertico-column-cover-1.jpeg",
+    "source": "Fabbaloo",
+    "published": "2026-11-30T11:25:00+00:00",
+    "url": "https://feeds.fabbaloo.com/~/974918654/0/fabbaloo/default~Design-of-the-Week-Sunset",
+    "forced_tags": [],
+    "title_en": "Design of the Week: Sunset",
+    "summary_bullets_en": [
+      "Fabbaloo selected \"Sunset\" as this week's Design of the Week.",
+      "The featured design was created by Vertico.",
+      "The post was published on the Fabbaloo website."
+    ],
+    "summary_bullets_cs": [
+      "Portál Fabbaloo vybral jako Design týdne projekt „Sunset“.",
+      "Autorem vybraného návrhu je Vertico.",
+      "Příspěvek byl zveřejněn na odborném webu Fabbaloo."
+    ],
+    "tags": [
+      "Vertico",
+      "Design"
+    ],
+    "region": "WORLD"
+  },
+  {
+    "title": "Rapid Fusion a LEAM spolupracují na velkoformátové buňce pro aditivní výrobu Prometheus",
+    "summary": "Rapid Fusion's Prometheus robot cell will feature adhesion technology from LEAM, after the two organisations announced a partnership earlier this month.",
+    "image": "https://storage.ghost.io/c/f0/da/f0da4f6a-82b1-46cf-ab14-3cc5e6b2d473/content/images/2026/11/Untitled-Design--61-.png",
+    "source": "TCT Magazine",
+    "published": "2026-11-30T11:07:52+00:00",
+    "url": "https://www.tctmagazine.com/rapid-fusion-leam-collaborate-on-prometheus-large-format-additive-manufacturing-cell/",
+    "forced_tags": [],
+    "title_en": "Rapid Fusion & LEAM collaborate on Prometheus large-format additive manufacturing cell",
+    "summary_bullets_en": [
+      "Rapid Fusion and LEAM announced a partnership earlier this month.",
+      "The collaboration focuses on Rapid Fusion's Prometheus large-format additive manufacturing robot cell.",
+      "The Prometheus robot cell will incorporate adhesion technology developed by LEAM."
+    ],
+    "summary_bullets_cs": [
+      "Společnosti Rapid Fusion a LEAM oznámily dříve v tomto měsíci vzájemné partnerství.",
+      "Spolupráce se zaměřuje na velkoformátovou robotickou buňku pro aditivní výrobu Prometheus od společnosti Rapid Fusion.",
+      "Robotická buňka Prometheus bude vybavena adhezní technologií od společnosti LEAM."
+    ],
+    "tags": [
+      "Hardware",
+      "Rapid Fusion",
+      "LEAM"
+    ],
+    "region": "EUROPE"
+  },
+  {
     "title": "„Jaký je můj účel?“ „Podáváš máslo.“",
     "summary": "Additive manufacturing has found its place in industry, but technological limitations still prevent it from becoming a mainstream production method",
     "image": "https://substackcdn.com/image/fetch/$s_!EPV0!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F1e08ec8b-6453-4316-8495-935569106260_1536x1024.jpeg",
