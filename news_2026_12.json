@@ -1,5 +1,352 @@
 [
   {
+    "title": "Společnost 3D Systems získala objednávku na více kusů 3D tiskového systému SLA 825 v hodnotě 9 milionů dolarů",
+    "summary": "The $9m order, 3D Systems says, reflects the strong demand for large-scale and high-precision polymer patterns to support the manufacture of high-performance metal components.",
+    "image": "https://storage.ghost.io/c/f0/da/f0da4f6a-82b1-46cf-ab14-3cc5e6b2d473/content/images/2026/12/Untitled-design--7--2.png",
+    "source": "TCT Magazine",
+    "published": "2026-12-01T16:15:34+00:00",
+    "url": "https://www.tctmagazine.com/3d-systems-receives-multi-unit-order-worth-9m-for-sla-825-3d-printing-system/",
+    "forced_tags": [],
+    "title_en": "3D Systems receives multi-unit order worth $9m for SLA 825 3D printing system",
+    "summary_bullets_en": [
+      "3D Systems has received a multi-unit order for its SLA 825 3D printing system worth $9 million.",
+      "According to 3D Systems, the order reflects strong demand for large-scale, high-precision polymer patterns.",
+      "These polymer patterns are used to support the manufacture of high-performance metal components."
+    ],
+    "summary_bullets_cs": [
+      "Společnost 3D Systems obdržela objednávku na více jednotek 3D tiskového systému SLA 825 v hodnotě 9 milionů dolarů.",
+      "Podle 3D Systems objednávka odráží silnou poptávku po velkoformátových a vysoce přesných polymerních modelech.",
+      "Tyto polymerní modely slouží k podpoře výroby vysoce výkonných kovových dílů."
+    ],
+    "tags": [
+      "Hardware",
+      "3D Systems",
+      "SLA"
+    ],
+    "region": "US"
+  },
+  {
+    "title": "Fraunhofer IGD zrychluje simulace kovového 3D tisku až 100krát",
+    "summary": "A cast aluminum part with half its surface smoothed by software alone was the centerpiece of the Fraunhofer Institute for Computer Graphics Research IGD&#8217;s stand at Formnext 2026. The part demonstrated Shape Dithering, a patented geometry-processing method from the Darmstadt institute. It needs no parameters and reduces the staircase artifacts that appear on voxel-printed surfaces.&#8230;",
+    "image": "https://3dprintingindustry.com/wp-content/uploads/2026/11/FormNext_Shape-dithering-propeller-150x100.jpg",
+    "source": "3D Printing Industry",
+    "published": "2026-12-01T15:57:52+00:00",
+    "url": "https://3dprintingindustry.com/news/fraunhofer-igd-makes-metal-3d-printing-simulations-up-to-100x-faster-257388/?utm_source=rss&utm_medium=rss&utm_campaign=fraunhofer-igd-makes-metal-3d-printing-simulations-up-to-100x-faster",
+    "forced_tags": [],
+    "title_en": "Fraunhofer IGD Makes Metal 3D Printing Simulations Up to 100x Faster",
+    "summary_bullets_en": [
+      "Fraunhofer IGD showcased a cast aluminum part with half its surface smoothed by software alone at Formnext 2026.",
+      "The part demonstrated Shape Dithering, a patented geometry-processing method from the Darmstadt institute.",
+      "The method requires no parameters and reduces staircase artifacts on voxel-printed surfaces.",
+      "Fraunhofer IGD also makes metal 3D printing simulations up to 100x faster."
+    ],
+    "summary_bullets_cs": [
+      "Institut Fraunhofer IGD představil na veletrhu Formnext 2026 odlévaný hliníkový díl s polovinou povrchu vyhlazenou pouze pomocí softwaru.",
+      "Ukázka demonstrovala patentovanou metodu zpracování geometrie Shape Dithering z darmstadtského institutu.",
+      "Metoda nevyžaduje žádné parametry a redukuje schodovité artefakty na površích tištěných pomocí voxelů.",
+      "Fraunhofer IGD zároveň dokáže zrychlit simulace kovového 3D tisku až 100krát."
+    ],
+    "tags": [
+      "Software",
+      "Fraunhofer IGD",
+      "Formnext"
+    ],
+    "region": "DE"
+  },
+  {
+    "title": "Velo3D hlásí úspěch 11 ze 12 tisků ze slitiny mědi a niklu na první pokus po integraci simulace PanX",
+    "summary": "Velo3D has published production data from a copper-nickel customer program in which 11 of 12 large-format metal builds were completed on the first try. The company got these results after integrating PanOptimization&#8216;s PanX simulation software into its print preparation process. Velo3D also reported that hands-on engineering time for simulation work dropped to under one hour&#8230;",
+    "image": "https://3dprintingindustry.com/wp-content/uploads/2026/11/Captura-de-pantalla-2026-11-25-a-las-6.21.46-p.m-150x100.png",
+    "source": "3D Printing Industry",
+    "published": "2026-12-01T15:51:43+00:00",
+    "url": "https://3dprintingindustry.com/news/velo3d-reports-11-of-12-copper-nickel-builds-succeeded-on-first-attempt-after-integrating-panx-simulation-257381/?utm_source=rss&utm_medium=rss&utm_campaign=velo3d-reports-11-of-12-copper-nickel-builds-succeeded-on-first-attempt-after-integrating-panx-simulation",
+    "forced_tags": [],
+    "title_en": "Velo3D Reports 11 of 12 Copper-Nickel Builds Succeeded on First Attempt After Integrating PanX Simulation",
+    "summary_bullets_en": [
+      "Velo3D published production data from a copper-nickel customer program.",
+      "11 out of 12 large-format metal builds were completed successfully on the first attempt.",
+      "The results followed the integration of PanOptimization's PanX simulation software into print preparation.",
+      "Hands-on engineering time required for simulation work dropped to under one hour."
+    ],
+    "summary_bullets_cs": [
+      "Společnost Velo3D zveřejnila výrobní data ze zákaznického programu zaměřeného na slitinu mědi a niklu.",
+      "11 ze 12 velkoformátových kovových tisků bylo úspěšně dokončeno hned na první pokus.",
+      "Výsledků bylo dosaženo po integraci simulačního softwaru PanX od společnosti PanOptimization do přípravy tisku.",
+      "Čas potřebný pro práci inženýrů na simulacích klesl pod jednu hodinu."
+    ],
+    "tags": [
+      "Hardware",
+      "Software",
+      "Material",
+      "Velo3D",
+      "PanOptimization",
+      "PanX"
+    ],
+    "region": "US"
+  },
+  {
+    "title": "Armáda USA patentovala dvoupolymerovou tiskovou strunu, která zdvojnásobuje mezivrstvovou pevnost",
+    "summary": "The U.S. Army Combat Capabilities Development Command Army Research Laboratory (DEVCOM ARL) has received a patent for a thermoplastic 3D printing filament made from two polymers. The lab says the filament doubles the interlayer strength of printed parts. It is working with Texas-based filament maker ZYLtech Engineering to mass-produce the material so soldiers can print&#8230;",
+    "image": "https://3dprintingindustry.com/wp-content/uploads/2026/11/size1-150x100.jpg",
+    "source": "3D Printing Industry",
+    "published": "2026-12-01T15:48:25+00:00",
+    "url": "https://3dprintingindustry.com/news/u-s-army-patents-dual-polymer-filament-that-doubles-interlayer-strength-257513/?utm_source=rss&utm_medium=rss&utm_campaign=u-s-army-patents-dual-polymer-filament-that-doubles-interlayer-strength",
+    "forced_tags": [],
+    "title_en": "U.S. Army Patents Dual-Polymer Filament That Doubles Interlayer Strength",
+    "summary_bullets_en": [
+      "The U.S. Army Research Laboratory (DEVCOM ARL) received a patent for a thermoplastic 3D printing filament made from two polymers.",
+      "According to the lab, the material doubles the interlayer strength of 3D printed parts.",
+      "The Army is partnering with Texas-based ZYLtech Engineering to mass-produce the filament for soldiers."
+    ],
+    "summary_bullets_cs": [
+      "Výzkumná laboratoř americké armády (DEVCOM ARL) získala patent na termoplastický filament pro 3D tisk vyrobený ze dvou polymerů.",
+      "Podle laboratoře tento materiál zdvojnásobuje mezivrstvovou pevnost tištěných dílů.",
+      "Armáda spolupracuje s texaským výrobcem ZYLtech Engineering na hromadné výrobě tohoto filamentu pro vojáky."
+    ],
+    "tags": [
+      "Material",
+      "U.S. Army",
+      "DEVCOM ARL",
+      "ZYLtech Engineering"
+    ],
+    "region": "US"
+  },
+  {
+    "title": "Fraunhofer testuje zajištění kvality pro 3D tisk z granulátu",
+    "summary": "A consortium including the Fraunhofer Institute for Microstructure of Materials and Systems (IMWS) has developed quality assurance solutions for Fused Granulate Fabrication (FGF). The work was carried out under a project called Quality Assurance in Additive Manufacturing (AddiQ). The project addresses a specific industrial problem worth explaining. Rail vehicles are often in service for several&#8230;",
+    "image": "https://3dprintingindustry.com/wp-content/uploads/2026/12/2026-10-Druckduesenvermessung-150x100.jpg",
+    "source": "3D Printing Industry",
+    "published": "2026-12-01T15:18:51+00:00",
+    "url": "https://3dprintingindustry.com/news/fraunhofer-tests-quality-assurance-for-granulate-3d-printing-257639/?utm_source=rss&utm_medium=rss&utm_campaign=fraunhofer-tests-quality-assurance-for-granulate-3d-printing",
+    "forced_tags": [],
+    "title_en": "Fraunhofer Tests Quality Assurance for Granulate 3D Printing",
+    "summary_bullets_en": [
+      "A consortium including Fraunhofer IMWS has developed quality assurance solutions for Fused Granulate Fabrication (FGF).",
+      "The work was carried out under the Quality Assurance in Additive Manufacturing (AddiQ) project.",
+      "The project addresses a specific industrial problem related to rail vehicles that remain in service for a long time."
+    ],
+    "summary_bullets_cs": [
+      "Konsorcium zahrnující institut Fraunhofer IMWS vyvinulo řešení pro zajištění kvality při tisku metodou Fused Granulate Fabrication (FGF).",
+      "Práce probíhaly v rámci projektu Quality Assurance in Additive Manufacturing (AddiQ).",
+      "Projekt se zaměřuje na konkrétní průmyslový problém související s dlouhodobým provozem kolejových vozidel."
+    ],
+    "tags": [
+      "Hardware",
+      "Material",
+      "Fraunhofer"
+    ],
+    "region": "DE"
+  },
+  {
+    "title": "Eplus3D získalo nové zakázky na 50 000 chladicích dílů pro AI servery",
+    "summary": "Hangzhou-based metal 3D printing manufacturer Eplus3D and its production partner Toptra Laser Technology have reached 50,000 units in total orders for metal 3D printed liquid cooling components designed for AI servers. The collaboration centers on liquid cooling manifolds, parts whose complex internal channels and thin-wall enclosed structures can make them difficult to produce through conventional&#8230;",
+    "image": "https://3dprintingindustry.com/wp-content/uploads/2026/12/Cover-150x100.jpeg",
+    "source": "3D Printing Industry",
+    "published": "2026-12-01T15:15:30+00:00",
+    "url": "https://3dprintingindustry.com/news/eplus3d-secures-new-orders-for-50000-ai-server-cooling-parts-257642/?utm_source=rss&utm_medium=rss&utm_campaign=eplus3d-secures-new-orders-for-50000-ai-server-cooling-parts",
+    "forced_tags": [],
+    "title_en": "Eplus3D Secures New Orders for 50,000 AI Server Cooling Parts",
+    "summary_bullets_en": [
+      "Hangzhou-based metal 3D printing manufacturer Eplus3D and its production partner Toptra Laser Technology have reached 50,000 units in total orders.",
+      "The metal 3D printed liquid cooling components are designed for AI servers.",
+      "The collaboration focuses on liquid cooling manifolds featuring complex internal channels and thin-wall enclosed structures.",
+      "These complex parts are difficult to produce through conventional manufacturing methods."
+    ],
+    "summary_bullets_cs": [
+      "Výrobce kovových 3D tiskáren Eplus3D z Chang-čou a jeho výrobní partner Toptra Laser Technology dosáhli celkového objemu zakázek na 50 000 kusů kovových 3D tištěných komponentů.",
+      "Díly pro kapalinové chlazení jsou navrženy speciálně pro servery umělé inteligence.",
+      "Spolupráce se zaměřuje na rozdělovače kapalinového chlazení se složitými vnitřními kanálky a tenkostěnnými uzavřenými strukturami.",
+      "Výroba těchto součástek je pomocí konvenčních metod obtížná."
+    ],
+    "tags": [
+      "Hardware",
+      "Services",
+      "Eplus3D",
+      "Toptra Laser Technology"
+    ],
+    "region": "CN"
+  },
+  {
+    "title": "Pohled na 3D tiskárnu AXILOOP MC8 s osmi tiskovými hlavami",
+    "summary": "<a href=\"https://feeds.fabbaloo.com/~/975289142/0/fabbaloo/default~A-Look-at-the-AXILOOP-MC-EightTool-D-Printer\" rel=\"nofollow\" title=\"A Look at the AXILOOP MC8 Eight-Tool 3D Printer \"><img alt=\"\" class=\"webfeedsFeaturedVisual wp-post-image\" src=\"https://www.fabbaloo.com/wp-content/uploads/2026/11/axiloop-formnext-cover-1.jpeg\" style=\"height: auto !important; width: 100%; float: left; margin-right: 5px;\" width=\"750\" /></a><p>At Formnext we had the chance to speak with AXILOOP, the producers of an interesting multitool 3D printer.</p>\n<p>The post <a href=\"https://feeds.fabbaloo.com/~/975289142/0/fabbaloo/default~A-Look-at-the-AXILOOP-MC-EightTool-D-Printer\" rel=\"nofollow\">A Look at the AXILOOP MC8 Eight-Tool 3D Printer </a> appeared on <a href=\"https://www.fabbaloo.com\" rel=\"nofollow\">Fabbaloo</a>.</p>",
+    "image": "https://www.fabbaloo.com/wp-content/uploads/2026/11/axiloop-formnext-cover-1.jpeg",
+    "source": "Fabbaloo",
+    "published": "2026-12-01T15:11:00+00:00",
+    "url": "https://feeds.fabbaloo.com/~/975289142/0/fabbaloo/default~A-Look-at-the-AXILOOP-MC-EightTool-D-Printer",
+    "forced_tags": [],
+    "title_en": "A Look at the AXILOOP MC8 Eight-Tool 3D Printer",
+    "summary_bullets_en": [
+      "At Formnext, Fabbaloo spoke with representatives of AXILOOP.",
+      "AXILOOP is the producer of a multitool 3D printer.",
+      "The article takes a closer look at the AXILOOP MC8 eight-tool 3D printer."
+    ],
+    "summary_bullets_cs": [
+      "Na veletrhu Formnext se redakce Fabbaloo setkala se zástupci společnosti AXILOOP.",
+      "Společnost AXILOOP je výrobcem 3D tiskárny s více tiskovými hlavami.",
+      "Článek se blíže zaměřuje na model AXILOOP MC8 s osmi tiskovými hlavami."
+    ],
+    "tags": [
+      "Hardware",
+      "AXILOOP"
+    ],
+    "region": "DE"
+  },
+  {
+    "title": "Společnost 3D Systems získala jednu z největších zakázek ve své historii",
+    "summary": "A customer from the aerospace and defense industry has ordered SLA 825 Dual 3D printers worth approximately $9 million",
+    "image": "https://substack-post-media.s3.amazonaws.com/public/images/3cfa1725-a3e0-42e9-84eb-66b579f3c15e_700x501.jpeg",
+    "source": "The 3D Printing Journal",
+    "published": "2026-12-01T14:02:07+00:00",
+    "url": "https://www.3dprintingjournal.com/p/3d-systems-receives-one-of-the-largest",
+    "forced_tags": [],
+    "title_en": "3D Systems receives one of the largest orders in company history",
+    "summary_bullets_en": [
+      "3D Systems received one of the largest orders in the company's history.",
+      "The order comes from a customer in the aerospace and defense industry.",
+      "The customer ordered SLA 825 Dual 3D printers worth approximately $9 million."
+    ],
+    "summary_bullets_cs": [
+      "Společnost 3D Systems obdržela jednu z největších zakázek v historii firmy.",
+      "Objednávka pochází od zákazníka z leteckého a obranného průmyslu.",
+      "Zakázka zahrnuje 3D tiskárny SLA 825 Dual v hodnotě přibližně 9 milionů dolarů."
+    ],
+    "tags": [
+      "Hardware",
+      "3D Systems"
+    ],
+    "region": "US"
+  },
+  {
+    "title": "Laboratoř 3D tisku v Rady Children’s uvolnila software pro analýzu kyčlí jako open source",
+    "summary": "Understanding the exact shape of a child&#8217;s hip can help doctors determine how best to treat certain orthopedic conditions. However, extracting that information from medical scans can be complicated. Now,...",
+    "image": "https://3dprint.com/wp-content/uploads/2026/11/Photo-by-Paul-Body-2-879586.jpg",
+    "source": "3DPrint.com | Additive Manufacturing Business",
+    "published": "2026-12-01T14:00:13+00:00",
+    "url": "https://3dprint.com/337881/rady-childrens-3d-printing-lab-makes-hip-analysis-software-open-source/",
+    "forced_tags": [],
+    "title_en": "Rady Children’s 3D Printing Lab Makes Hip Analysis Software Open Source",
+    "summary_bullets_en": [
+      "Rady Children’s 3D Printing Lab has made its hip analysis software open source.",
+      "Understanding the exact shape of a child’s hip helps doctors determine how best to treat certain orthopedic conditions.",
+      "Extracting that information from medical scans can be complicated."
+    ],
+    "summary_bullets_cs": [
+      "Laboratoř 3D tisku v Rady Children’s zpřístupnila svůj software pro analýzu kyčlí jako open source.",
+      "Znalost přesného tvaru dětské kyčle pomáhá lékařům určit nejvhodnější léčbu některých ortopedických stavů.",
+      "Získávání těchto informací z lékařských snímků může být složité."
+    ],
+    "tags": [
+      "Software",
+      "Medical",
+      "Rady Children's"
+    ],
+    "region": "US"
+  },
+  {
+    "title": "Mosquito Dreams, část 6: Spruce Goose a Fairchild Semiconductor",
+    "summary": "The Spruce Goose flew only once, and only for thirty seconds. Howard Hughes&#8217;s 66-meter-long World War II plane, with a 97-meter wingspan, was mocked but far from a folly. The...",
+    "image": "https://3dprint.com/wp-content/uploads/2026/09/2962553113_761dee33cc_c.jpg",
+    "source": "3DPrint.com | Additive Manufacturing Business",
+    "published": "2026-12-01T13:30:12+00:00",
+    "url": "https://3dprint.com/333095/mosquito-dreams-part-6-spruce-goose-the-fairchild-semiconductor/",
+    "forced_tags": [],
+    "title_en": "Mosquito Dreams Part 6: Spruce Goose & the Fairchild Semiconductor",
+    "summary_bullets_en": [
+      "Howard Hughes's World War II plane, the Spruce Goose, flew only once for thirty seconds.",
+      "The aircraft was 66 meters long and had a 97-meter wingspan.",
+      "Although mocked, the plane was far from a folly, and the article also references Fairchild Semiconductor."
+    ],
+    "summary_bullets_cs": [
+      "Letoun Spruce Goose Howarda Hughese z druhé světové války letěl pouze jednou, a to třicet sekund.",
+      "Stroj měřil na délku 66 metrů a měl rozpětí křídel 97 metrů.",
+      "Ačkoliv byl letoun terčem posměchu, zdaleka nešlo o pošetilost; článek se věnuje i společnosti Fairchild Semiconductor."
+    ],
+    "tags": [
+      "Fairchild Semiconductor"
+    ],
+    "region": "US"
+  },
+  {
+    "title": "Drcený E-Glass PLA by mohl být pevnější",
+    "summary": "<a href=\"https://feeds.fabbaloo.com/~/975266999/0/fabbaloo/default~Shredded-EGlass-PLA-Could-Be-Stronger\" rel=\"nofollow\" title=\"Shredded E-Glass PLA Could Be Stronger\"><img alt=\"\" class=\"webfeedsFeaturedVisual wp-post-image\" src=\"https://www.fabbaloo.com/wp-content/uploads/2026/11/pla-gf-testing-cover.jpg\" style=\"height: auto !important; width: 100%; float: left; margin-right: 5px;\" width=\"750\" /></a><p>Carbon fiber material has a strong reputation for 3D printing, but an experiment suggests shredded glass fiber deserves a closer look.</p>\n<p>The post <a href=\"https://feeds.fabbaloo.com/~/975266999/0/fabbaloo/default~Shredded-EGlass-PLA-Could-Be-Stronger\" rel=\"nofollow\">Shredded E-Glass PLA Could Be Stronger</a> appeared on <a href=\"https://www.fabbaloo.com\" rel=\"nofollow\">Fabbaloo</a>.</p>",
+    "image": "https://www.fabbaloo.com/wp-content/uploads/2026/11/pla-gf-testing-cover.jpg",
+    "source": "Fabbaloo",
+    "published": "2026-12-01T13:04:00+00:00",
+    "url": "https://feeds.fabbaloo.com/~/975266999/0/fabbaloo/default~Shredded-EGlass-PLA-Could-Be-Stronger",
+    "forced_tags": [],
+    "title_en": "Shredded E-Glass PLA Could Be Stronger",
+    "summary_bullets_en": [
+      "Carbon fiber materials have a strong reputation for 3D printing.",
+      "An experiment suggests that shredded glass fiber deserves a closer look.",
+      "Shredded E-Glass PLA could potentially offer greater strength."
+    ],
+    "summary_bullets_cs": [
+      "Materiály s uhlíkovými vlákny mají v oblasti 3D tisku silnou reputaci.",
+      "Experiment naznačuje, že drcené skelné vlákno si zaslouží bližší pozornost.",
+      "PLA s drceným vláknem E-Glass by mohlo nabídnout vyšší pevnost."
+    ],
+    "tags": [
+      "Material"
+    ],
+    "region": "WORLD"
+  },
+  {
+    "title": "Dohoda Gunnison Copper a Guardian Metal naznačuje, co čeká kovovou aditivní výrobu",
+    "summary": "The West&#8217;s attempt to build non-Chinese sources of critical materials continues to be among the most interesting ongoing stories in the global economy. The plucky originators of industrialization, following decades...",
+    "image": "https://3dprint.com/wp-content/uploads/2026/11/Map-2.png",
+    "source": "3DPrint.com | Additive Manufacturing Business",
+    "published": "2026-12-01T13:00:20+00:00",
+    "url": "https://3dprint.com/337857/gunnison-copper-guardian-metal-deal-points-to-whats-ahead-for-metal-am/",
+    "forced_tags": [],
+    "title_en": "Gunnison Copper & Guardian Metal Deal Points to What’s Ahead for Metal AM",
+    "summary_bullets_en": [
+      "Gunnison Copper and Guardian Metal have reached a deal relevant to the future of metal additive manufacturing.",
+      "Western countries are actively working to establish non-Chinese sources of critical materials.",
+      "The effort to secure independent material supply chains is a key ongoing trend in the global economy."
+    ],
+    "summary_bullets_cs": [
+      "Společnosti Gunnison Copper a Guardian Metal uzavřely dohodu, která naznačuje budoucí vývoj kovové aditivní výroby.",
+      "Západní země se nadále snaží vybudovat zdroje kritických materiálů nezávislé na Číně.",
+      "Snaha o zajištění vlastních dodavatelských řetězců je jedním z klíčových trendů současné globální ekonomiky."
+    ],
+    "tags": [
+      "Material",
+      "Metal AM",
+      "Gunnison Copper",
+      "Guardian Metal"
+    ],
+    "region": "WORLD"
+  },
+  {
+    "title": "Rozvoj padelu v Rafael Nadal Academy a příležitost pro 3D tisk",
+    "summary": "<a href=\"https://feeds.fabbaloo.com/~/975249749/0/fabbaloo/default~Rafael-Nadal-Academy%e2%80%99s-Padel-Push-and-the-D-Printing-Opportunity\" rel=\"nofollow\" title=\"Rafael Nadal Academy’s Padel Push and the 3D Printing Opportunity\"><img alt=\"\" class=\"webfeedsFeaturedVisual wp-post-image\" src=\"https://www.fabbaloo.com/wp-content/uploads/2026/10/Filename-_512.jpg\" style=\"height: auto !important; width: 100%; float: left; margin-right: 5px;\" width=\"750\" /></a><p>Charles R. Goulding and Aaron Rofe connect Nadal’s rapidly expanding padel programs with emerging additive-manufacturing technologies that could reshape equipment performance, player health and R&#38;D.</p>\n<p>The post <a href=\"https://feeds.fabbaloo.com/~/975249749/0/fabbaloo/default~Rafael-Nadal-Academy%e2%80%99s-Padel-Push-and-the-D-Printing-Opportunity\" rel=\"nofollow\">Rafael Nadal Academy’s Padel Push and the 3D Printing Opportunity</a> appeared on <a href=\"https://www.fabbaloo.com\" rel=\"nofollow\">Fabbaloo</a>.</p>",
+    "image": "https://www.fabbaloo.com/wp-content/uploads/2026/10/Filename-_512.jpg",
+    "source": "Fabbaloo",
+    "published": "2026-12-01T11:27:00+00:00",
+    "url": "https://feeds.fabbaloo.com/~/975249749/0/fabbaloo/default~Rafael-Nadal-Academy%e2%80%99s-Padel-Push-and-the-D-Printing-Opportunity",
+    "forced_tags": [],
+    "title_en": "Rafael Nadal Academy’s Padel Push and the 3D Printing Opportunity",
+    "summary_bullets_en": [
+      "Charles R. Goulding and Aaron Rofe connect Rafael Nadal’s rapidly expanding padel programs with emerging additive manufacturing technologies.",
+      "Additive manufacturing could reshape the performance of padel equipment.",
+      "3D printing technologies have the potential to impact player health.",
+      "These emerging technologies open up new opportunities in research and development (R&D)."
+    ],
+    "summary_bullets_cs": [
+      "Charles R. Goulding a Aaron Rofe propojují rychle se rozšiřující padelové programy Rafaela Nadala s novými technologiemi aditivní výroby.",
+      "Aditivní výroba by mohla zásadně proměnit výkonnost sportovního vybavení.",
+      "Technologie 3D tisku mají potenciál ovlivnit oblast zdraví hráčů.",
+      "Nové výrobní postupy otevírají příležitosti pro výzkum a vývoj (R&D)."
+    ],
+    "tags": [
+      "Additive Manufacturing",
+      "Sports",
+      "R&D",
+      "Rafael Nadal Academy"
+    ],
+    "region": "ES"
+  },
+  {
     "title": "Od prototypování k výrobě: Jak učinit průmyslový 3D tisk praktickým pro moderní výrobu",
     "summary": "The next challenge for 3D printing? Making industrial-quality accessible to more manufacturers, workspaces and budgets, without giving up the repeatability, reliability and part quality required for real-world applications.",
     "image": "https://storage.ghost.io/c/f0/da/f0da4f6a-82b1-46cf-ab14-3cc5e6b2d473/content/images/2026/11/1200-042026-Image.png",
