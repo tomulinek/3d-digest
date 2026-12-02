@@ -1,5 +1,63 @@
 [
   {
+    "title": "Jak chce AON3D učinit vysokoteplotní 3D tisk spolehlivým",
+    "summary": "AON3D builds industrial machines for PEEK, ULTEM and PEKK. With its high-temperature industrial printer Hylo and its Basis software, the company wants to turn printed polymer parts into something engineers can use without second-guessing. We spoke with Nick Parker, Director&#8230;",
+    "image": "https://www.3dnatives.com/en/wp-content/uploads/sites/2/2026/12/Cover_AON3D.jpg",
+    "source": "3Dnatives",
+    "published": "2026-12-01T23:01:19+00:00",
+    "url": "https://www.3dnatives.com/en/aon3d-high-temperature-3d-printing-02122026/",
+    "forced_tags": [],
+    "title_en": "How AON3D Aims to Make High-Temperature 3D Printing Reliable",
+    "summary_bullets_en": [
+      "AON3D builds industrial 3D printers designed for high-temperature polymers including PEEK, ULTEM, and PEKK.",
+      "With its Hylo industrial printer and Basis software, the company aims to make printed polymer parts reliable for engineering use.",
+      "3Dnatives spoke with Nick Parker from AON3D about their approach to high-temperature 3D printing."
+    ],
+    "summary_bullets_cs": [
+      "Společnost AON3D vyrábí průmyslové 3D tiskárny pro vysokoteplotní materiály, jako jsou PEEK, ULTEM a PEKK.",
+      "Pomocí své průmyslové tiskárny Hylo a softwaru Basis chce zajistit, aby se inženýři mohli na tištěné polymerní díly plně spolehnout.",
+      "Portál 3Dnatives k tomuto tématu přináší rozhovor s Nickem Parkerem ze společnosti AON3D."
+    ],
+    "tags": [
+      "Hardware",
+      "Software",
+      "Material",
+      "AON3D"
+    ],
+    "region": "WORLD"
+  },
+  {
+    "title": "Společnost AMT vstupuje do nucené správy, DyeMansion získává práva na podporu PostPro Pure",
+    "summary": "Additive Manufacturing Technologies Limited (AMT), the UK company behind AMT PostPro, entered administration on November 30, 2026, and ceased trading immediately. The company has announced customer-support arrangements involving DyeMansion, Hindsight Solutions and Leering Hengelo. According to the notice on AMT’s website, Philip Stephenson and Chris Petts of Grant Thornton UK Advisory &#38; Tax LLP were&#8230;",
+    "image": "https://3dprintingindustry.com/wp-content/uploads/2026/04/Vapor-smoothed-Raise3D-parts-2-150x100.jpeg",
+    "source": "3D Printing Industry",
+    "published": "2026-12-01T22:48:54+00:00",
+    "url": "https://3dprintingindustry.com/news/amt-enters-administration-as-dyemansion-secures-postpro-pure-support-rights-257649/?utm_source=rss&utm_medium=rss&utm_campaign=amt-enters-administration-as-dyemansion-secures-postpro-pure-support-rights",
+    "forced_tags": [],
+    "title_en": "AMT enters administration as DyeMansion secures PostPro Pure support rights",
+    "summary_bullets_en": [
+      "Additive Manufacturing Technologies Limited (AMT), the UK company behind AMT PostPro, entered administration on November 30, 2026.",
+      "The company ceased trading immediately following the announcement.",
+      "AMT announced customer-support arrangements with DyeMansion, Hindsight Solutions, and Leering Hengelo.",
+      "Philip Stephenson and Chris Petts of Grant Thornton UK Advisory & Tax LLP were appointed in connection with the administration."
+    ],
+    "summary_bullets_cs": [
+      "Britská společnost Additive Manufacturing Technologies Limited (AMT), stojící za systémem AMT PostPro, vstoupila 30. listopadu 2026 do nucené správy.",
+      "Firma po tomto oznámení okamžitě ukončila obchodní činnost.",
+      "AMT oznámila dohody o zákaznické podpoře se společnostmi DyeMansion, Hindsight Solutions a Leering Hengelo.",
+      "V souvislosti s nucenou správou byli jmenováni Philip Stephenson a Chris Petts ze společnosti Grant Thornton UK Advisory & Tax LLP."
+    ],
+    "tags": [
+      "Services",
+      "Hardware",
+      "AMT",
+      "DyeMansion",
+      "Hindsight Solutions",
+      "Leering Hengelo"
+    ],
+    "region": "GB"
+  },
+  {
     "title": "Společnost 3D Systems získala objednávku na více kusů 3D tiskového systému SLA 825 v hodnotě 9 milionů dolarů",
     "summary": "The $9m order, 3D Systems says, reflects the strong demand for large-scale and high-precision polymer patterns to support the manufacture of high-performance metal components.",
     "image": "https://storage.ghost.io/c/f0/da/f0da4f6a-82b1-46cf-ab14-3cc5e6b2d473/content/images/2026/12/Untitled-design--7--2.png",
