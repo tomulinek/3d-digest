@@ -1,5 +1,86 @@
 [
   {
+    "title": "Patent společnosti Jabil umisťuje cívky na blockchain",
+    "summary": "<a href=\"https://feeds.fabbaloo.com/~/975393500/0/fabbaloo/default~Jabil-Patent-Puts-Spools-On-the-Blockchain\" rel=\"nofollow\" title=\"Jabil Patent Puts Spools On the Blockchain\"><img alt=\"\" class=\"webfeedsFeaturedVisual wp-post-image\" src=\"https://www.fabbaloo.com/wp-content/uploads/2026/11/blockchain-spool-patent-cover.jpg\" style=\"height: auto !important; width: 100%; float: left; margin-right: 5px;\" width=\"750\" /></a><p>Jabil has developed a system in which a filament spool carries a digital history—and the printer can check that history.</p>\n<p>The post <a href=\"https://feeds.fabbaloo.com/~/975393500/0/fabbaloo/default~Jabil-Patent-Puts-Spools-On-the-Blockchain\" rel=\"nofollow\">Jabil Patent Puts Spools On the Blockchain</a> appeared on <a href=\"https://www.fabbaloo.com\" rel=\"nofollow\">Fabbaloo</a>.</p>",
+    "image": "https://www.fabbaloo.com/wp-content/uploads/2026/11/blockchain-spool-patent-cover.jpg",
+    "source": "Fabbaloo",
+    "published": "2026-12-02T08:29:00+00:00",
+    "url": "https://feeds.fabbaloo.com/~/975393500/0/fabbaloo/default~Jabil-Patent-Puts-Spools-On-the-Blockchain",
+    "forced_tags": [],
+    "title_en": "Jabil Patent Puts Spools On the Blockchain",
+    "summary_bullets_en": [
+      "Jabil has developed a system for tracking filament spools.",
+      "Each filament spool carries its own digital history.",
+      "The 3D printer can check and verify that digital history.",
+      "The patented system utilizes blockchain technology."
+    ],
+    "summary_bullets_cs": [
+      "Společnost Jabil vyvinula systém pro sledování cívek s tiskovou strunou.",
+      "Každá cívka s filamentem nese vlastní digitální historii.",
+      "Tiskárna dokáže tuto digitální historii zkontrolovat.",
+      "Řešení je popsáno v patentu a využívá technologii blockchain."
+    ],
+    "tags": [
+      "Hardware",
+      "Material",
+      "Software",
+      "Jabil"
+    ],
+    "region": "US"
+  },
+  {
+    "title": "Indický Astrobase získal 75 milionů dolarů v kole Series A na škálování „převážně 3D tištěných“ raketových motorů",
+    "summary": "Last year, Vanesa Listek wrote about a fund created by the Indian government to support the nation&#8217;s ambitions in the new space race. Specifically, Vanesa focused on how central additive...",
+    "image": "https://3dprint.com/wp-content/uploads/2026/12/0dcae28fb4a43549af42a8435b5e63b063f7adcf-21991362.webp",
+    "source": "3DPrint.com | Additive Manufacturing Business",
+    "published": "2026-12-02T08:00:33+00:00",
+    "url": "https://3dprint.com/337917/75m-series-a-for-indias-astrobase-to-scale-its-mostly-3d-printed-rocket-engines/",
+    "forced_tags": [],
+    "title_en": "$75M Series A for India’s Astrobase to Scale Its “Mostly 3D Printed” Rocket Engines",
+    "summary_bullets_en": [
+      "India's Astrobase raised $75 million in a Series A funding round.",
+      "The investment is aimed at scaling production of its \"mostly 3D printed\" rocket engines.",
+      "The report follows up on an earlier article about an Indian government fund supporting national ambitions in the new space race, where additive manufacturing plays a central role."
+    ],
+    "summary_bullets_cs": [
+      "Indická společnost Astrobase získala 75 milionů dolarů v investičním kole Series A.",
+      "Investice je určena na škálování výroby jejích „převážně 3D tištěných“ raketových motorů.",
+      "Zpráva navazuje na dřívější článek o fondu indické vlády na podporu národních ambicí ve vesmírném závodě, kde má aditivní výroba klíčovou roli."
+    ],
+    "tags": [
+      "Astrobase",
+      "Aerospace",
+      "Additive Manufacturing",
+      "Funding"
+    ],
+    "region": "IN"
+  },
+  {
+    "title": "Klíčové momenty aditivní výroby #2: Scott Crump vynalézá technologii FDM",
+    "summary": "Scott Crump engineers what would become the most deployed 3D printing technology.",
+    "image": "https://storage.ghost.io/c/f0/da/f0da4f6a-82b1-46cf-ab14-3cc5e6b2d473/content/images/2026/11/AM---s-Defining-Moments--1--1.png",
+    "source": "TCT Magazine",
+    "published": "2026-12-02T06:00:00+00:00",
+    "url": "https://www.tctmagazine.com/ams-defining-moments-2-scott-crump-invents-fdm-technology/",
+    "forced_tags": [],
+    "title_en": "AM's Defining Moments #2: Scott Crump invents FDM technology",
+    "summary_bullets_en": [
+      "Scott Crump engineered FDM technology.",
+      "It went on to become the most deployed 3D printing technology.",
+      "The article is part of a series highlighting defining moments in additive manufacturing."
+    ],
+    "summary_bullets_cs": [
+      "Scott Crump vyvinul technologii FDM.",
+      "Tato technologie se stala nejrozšířenější technologií 3D tisku.",
+      "Článek je součástí série o klíčových momentech v historii aditivní výroby."
+    ],
+    "tags": [
+      "Hardware",
+      "FDM"
+    ],
+    "region": "WORLD"
+  },
+  {
     "title": "Jak chce AON3D učinit vysokoteplotní 3D tisk spolehlivým",
     "summary": "AON3D builds industrial machines for PEEK, ULTEM and PEKK. With its high-temperature industrial printer Hylo and its Basis software, the company wants to turn printed polymer parts into something engineers can use without second-guessing. We spoke with Nick Parker, Director&#8230;",
     "image": "https://www.3dnatives.com/en/wp-content/uploads/sites/2/2026/12/Cover_AON3D.jpg",
