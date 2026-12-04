@@ -1,5 +1,83 @@
 [
   {
+    "title": "Předvídání problémů s hotendem ze záznamů 3D tiskárny",
+    "summary": "<a href=\"https://feeds.fabbaloo.com/~/975939608/0/fabbaloo/default~Predicting-Hot-End-Trouble-From-D-Printer-Logs\" rel=\"nofollow\" title=\"Predicting Hot End Trouble From 3D Printer Logs\"><img alt=\"Four-panel precision–recall curves showing event-detection performance for flow-rate, feed-rate, z-offset, and hotend regimes at different prediction lead times.\" class=\"webfeedsFeaturedVisual wp-post-image\" src=\"https://www.fabbaloo.com/wp-content/uploads/2026/11/research-10.11591_eei.v15i6.13123-headline-1280x924.jpg\" style=\"height: auto !important; width: 100%; float: left; margin-right: 5px;\" width=\"750\" /></a><p>How much warning can a 3D printer give before its hot end temperature goes out of range?</p>\n<p>The post <a href=\"https://feeds.fabbaloo.com/~/975939608/0/fabbaloo/default~Predicting-Hot-End-Trouble-From-D-Printer-Logs\" rel=\"nofollow\">Predicting Hot End Trouble From 3D Printer Logs</a> appeared on <a href=\"https://www.fabbaloo.com\" rel=\"nofollow\">Fabbaloo</a>.</p>",
+    "image": "https://www.fabbaloo.com/wp-content/uploads/2026/11/research-10.11591_eei.v15i6.13123-headline-1280x924.jpg",
+    "source": "Fabbaloo",
+    "published": "2026-12-04T08:04:00+00:00",
+    "url": "https://feeds.fabbaloo.com/~/975939608/0/fabbaloo/default~Predicting-Hot-End-Trouble-From-D-Printer-Logs",
+    "forced_tags": [],
+    "title_en": "Predicting Hot End Trouble From 3D Printer Logs",
+    "summary_bullets_en": [
+      "The article examines how much advance warning a 3D printer can provide before its hot end temperature goes out of range.",
+      "It focuses on analyzing 3D printer logs to predict potential hot end issues.",
+      "The topic relates to monitoring and maintaining 3D printer performance."
+    ],
+    "summary_bullets_cs": [
+      "Článek se zabývá tím, jak dlouho předem může 3D tiskárna varovat před vybočením teploty hotendu z povoleného rozsahu.",
+      "Zaměřuje se na analýzu záznamů 3D tiskárny pro předvídání možných problémů s hotendem.",
+      "Téma se týká sledování a údržby provozu 3D tiskárny."
+    ],
+    "tags": [
+      "Hardware",
+      "Software"
+    ],
+    "region": "WORLD"
+  },
+  {
+    "title": "Konec společnosti AMT a co bude dál",
+    "summary": "In April 2026, Additive Manufacturing Technologies (AMT) had more than 900 post-processing systems installed across 40 countries. The British company was expanding its distribution network, introducing new financing options for...",
+    "image": "https://3dprint.com/wp-content/uploads/2026/12/DyeMansion-acquires-green-vapor-smoothing-tech-from-AMT_light-scaled-1.png",
+    "source": "3DPrint.com | Additive Manufacturing Business",
+    "published": "2026-12-04T08:00:05+00:00",
+    "url": "https://3dprint.com/338123/the-end-of-amt-and-what-comes-next/",
+    "forced_tags": [],
+    "title_en": "The End of AMT and What Comes Next",
+    "summary_bullets_en": [
+      "In April 2026, British company Additive Manufacturing Technologies (AMT) had over 900 post-processing systems installed across 40 countries.",
+      "The company was expanding its distribution network.",
+      "It was also introducing new financing options."
+    ],
+    "summary_bullets_cs": [
+      "Britská společnost Additive Manufacturing Technologies (AMT) měla v dubnu 2026 instalováno přes 900 systémů pro dokončovací práce ve 40 zemích.",
+      "Firma v té době rozšiřovala svou distribuční síť.",
+      "Zároveň zaváděla nové možnosti financování."
+    ],
+    "tags": [
+      "Hardware",
+      "Services",
+      "AMT",
+      "Additive Manufacturing Technologies"
+    ],
+    "region": "GB"
+  },
+  {
+    "title": "AMPulse Asia: Od investic k zážehu",
+    "summary": "From India&#8217;s $75 million bet on 3D printed rocket engines to new production agreements at Formnext 2026, the second half of November saw investment flowing into some of additive manufacturing&#8217;s...",
+    "image": "https://3dprint.com/wp-content/uploads/2026/11/printer-trio.png",
+    "source": "3DPrint.com | Additive Manufacturing Business",
+    "published": "2026-12-04T07:00:58+00:00",
+    "url": "https://3dprint.com/338048/ampulse-asia-from-investment-to-ignition/",
+    "forced_tags": [],
+    "title_en": "AMPulse Asia: From Investment to Ignition",
+    "summary_bullets_en": [
+      "India made a $75 million bet on 3D printed rocket engines.",
+      "New production agreements were reached at Formnext 2026.",
+      "The second half of November saw investment flowing into additive manufacturing."
+    ],
+    "summary_bullets_cs": [
+      "Indie investovala 75 milionů dolarů do 3D tištěných raketových motorů.",
+      "Na veletrhu Formnext 2026 byly uzavřeny nové výrobní dohody.",
+      "Druhá polovina listopadu přinesla příliv investic do oblasti aditivní výroby."
+    ],
+    "tags": [
+      "Hardware",
+      "Services",
+      "Aerospace"
+    ],
+    "region": "ASIA"
+  },
+  {
     "title": "Výzkumníci z MIT pomocí 3D tisku vyrobili implantát ovládaný přes Bluetooth pro boj s mozkovými nádory",
     "summary": "Formnext this year got me thinking a lot about micro 3D printing and what the technology can offer. There were plenty of micro 3D printers on the show floor, and while the parts they produce are tiny, their impact can&#8230;",
     "image": "https://www.3dnatives.com/en/wp-content/uploads/sites/2/2026/11/MIT_Brain-Ultrasound-01-press_0-cover-version.jpg",
@@ -550,6 +628,36 @@
     "tags": [
       "Hardware",
       "Original Prusa",
+      "Prusa Research"
+    ],
+    "region": "CZ"
+  },
+  {
+    "title": "Printables Awards 2026: Oslavujeme ty nejlepší 3D tisknutelné návrhy!",
+    "summary": "Nominate and vote for the best 3D printable designs in the Printables Awards 2026. Win over $18,500 in prizes, including 8 Prusa 3D printers!",
+    "image": "https://assets.prusa3d.com/cdn-cgi/image/width=1200,format=auto,quality=85,height=630,fit=cover,trim.left=0,trim.top=0,trim.width=1731,trim.height=909/https%3A%2F%2Fstorage.googleapis.com%2Fprusa3d-content-prod-14e8-asset-manager-prod%2Ff503af6c-3e4c-498d-bb67-3e2628f8992d.png",
+    "source": "Oznámení - 3D tiskárny Original Prusa",
+    "published": "2026-12-03T00:00:00+00:00",
+    "url": "https://blog.prusa3d.com/cs/printables-awards-2026-celebrating-the-best-in-3d-printable-design/",
+    "forced_tags": [
+      "Prusa Research"
+    ],
+    "title_en": "Printables Awards 2026: Celebrating the Best 3D Printable Designs!",
+    "summary_bullets_en": [
+      "Printables Awards 2026 celebrates the best 3D printable designs.",
+      "Users can nominate and vote for the best 3D printable models.",
+      "Winners can receive over $18,500 in prizes, including 8 Prusa 3D printers."
+    ],
+    "summary_bullets_cs": [
+      "Soutěž Printables Awards 2026 oslavuje nejlepší 3D tisknutelné návrhy.",
+      "Uživatelé mohou nominovat nejlepší modely a následně pro ně hlasovat.",
+      "Vítězové získají ceny v celkové hodnotě přes 18 500 dolarů, včetně osmi 3D tiskáren Prusa."
+    ],
+    "tags": [
+      "Services",
+      "Hardware",
+      "Prusa",
+      "Printables",
       "Prusa Research"
     ],
     "region": "CZ"
