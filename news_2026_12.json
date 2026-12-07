@@ -1,5 +1,458 @@
 [
   {
+    "title": "Mohl by patent Voxeljetu omezit geometrii tisku konkurenčních 3D tiskáren?",
+    "summary": "<a href=\"https://feeds.fabbaloo.com/~/976137377/0/fabbaloo/default~Could-Voxeljets-Patent-Restrict-Competitors%e2%80%99-D-Printer-Build-Geometries\" rel=\"nofollow\" title=\"Could Voxeljet&#8217;s Patent Restrict Competitors’ 3D Printer Build Geometries?\"><img alt=\"\" class=\"webfeedsFeaturedVisual wp-post-image\" src=\"https://www.fabbaloo.com/wp-content/uploads/2026/12/voxeljet-volume-patent-cover.jpg\" style=\"height: auto !important; width: 100%; float: left; margin-right: 5px;\" width=\"750\" /></a><p>An unusual patent application from Voxeljet could have some interesting competitive implications for manufacturers of industrial 3D printers.</p>\n<p>The post <a href=\"https://feeds.fabbaloo.com/~/976137377/0/fabbaloo/default~Could-Voxeljets-Patent-Restrict-Competitors%e2%80%99-D-Printer-Build-Geometries\" rel=\"nofollow\">Could Voxeljet&#8217;s Patent Restrict Competitors’ 3D Printer Build Geometries?</a> appeared on <a href=\"https://www.fabbaloo.com\" rel=\"nofollow\">Fabbaloo</a>.</p>",
+    "image": "https://www.fabbaloo.com/wp-content/uploads/2026/12/voxeljet-volume-patent-cover.jpg",
+    "source": "Fabbaloo",
+    "published": "2026-12-07T15:05:00+00:00",
+    "url": "https://feeds.fabbaloo.com/~/976137377/0/fabbaloo/default~Could-Voxeljets-Patent-Restrict-Competitors%e2%80%99-D-Printer-Build-Geometries",
+    "forced_tags": [],
+    "title_en": "Could Voxeljet’s Patent Restrict Competitors’ 3D Printer Build Geometries?",
+    "summary_bullets_en": [
+      "Voxeljet has filed an unusual patent application.",
+      "The patent could restrict the build geometries of competitors' 3D printers.",
+      "The filing may have interesting competitive implications for industrial 3D printer manufacturers."
+    ],
+    "summary_bullets_cs": [
+      "Společnost Voxeljet podala neobvyklou patentovou přihlášku.",
+      "Patent by mohl omezit geometrii tiskového prostoru u konkurenčních 3D tiskáren.",
+      "Přihláška může mít zajímavé konkurenční dopady na výrobce průmyslových 3D tiskáren."
+    ],
+    "tags": [
+      "Hardware",
+      "Voxeljet"
+    ],
+    "region": "DE"
+  },
+  {
+    "title": "Výzkumníci z LMU v Mnichově upravili levnou 3D tiskárnu pro nemocniční biotisk a PCL nosiče",
+    "summary": "Researchers at LMU University Hospital in Munich have modified a commercially available desktop 3D printer into an enclosed hybrid additive manufacturing (AM) system. It prints polymer scaffolds and cell-laden hydrogels inside its own filtered chamber, which also has UV-C decontamination. The group developed it for decentralized production of patient-specific tissue engineering constructs, with future point-of-care&#8230;",
+    "image": "https://3dprintingindustry.com/wp-content/uploads/2026/12/Captura-de-pantalla-2026-12-06-a-las-3.53.29-p.m-150x100.jpg",
+    "source": "3D Printing Industry",
+    "published": "2026-12-07T14:00:00+00:00",
+    "url": "https://3dprintingindustry.com/news/low-cost-3d-printer-modified-for-hospital-bioprinting-and-pcl-scaffolds-by-lmu-munich-researchers-257734/?utm_source=rss&utm_medium=rss&utm_campaign=low-cost-3d-printer-modified-for-hospital-bioprinting-and-pcl-scaffolds-by-lmu-munich-researchers",
+    "forced_tags": [],
+    "title_en": "Low-Cost 3D Printer Modified for Hospital Bioprinting and PCL Scaffolds by LMU Munich Researchers",
+    "summary_bullets_en": [
+      "Researchers at LMU University Hospital in Munich modified a commercially available desktop 3D printer into an enclosed hybrid additive manufacturing system.",
+      "The system prints polymer scaffolds and cell-laden hydrogels inside its own filtered chamber equipped with UV-C decontamination.",
+      "The group developed the device for decentralized production of patient-specific tissue engineering constructs.",
+      "The project is aimed at future point-of-care bioprinting applications."
+    ],
+    "summary_bullets_cs": [
+      "Výzkumníci z univerzitní nemocnice LMU v Mnichově upravili komerčně dostupnou stolní 3D tiskárnu na uzavřený hybridní systém aditivní výroby.",
+      "Zařízení tiskne polymerní nosiče a hydrogely s buňkami uvnitř vlastní filtrované komory s UV-C dekontaminací.",
+      "Tým systém vyvinul pro decentralizovanou výrobu tkáňových konstruktů na míru pacientům.",
+      "Projekt cílí na budoucí využití biotisku přímo v místě péče o pacienta."
+    ],
+    "tags": [
+      "Hardware",
+      "Material",
+      "Bioprinting",
+      "Medical",
+      "LMU Munich"
+    ],
+    "region": "DE"
+  },
+  {
+    "title": "SnowX spustí za 24 hodin kampaň na Kickstarteru pro stolní kovovou 3D tiskárnu SnowPod se soutěží o 10 000 dolarů",
+    "summary": "SnowX is officially bringing its SnowPod desktop metal 3D printer to Kickstarter on December 8. Designed to bring industrial SLM (Selective Laser Melting) metal 3D printing into a more accessible...",
+    "image": "https://3dprint.com/wp-content/uploads/2026/12/Screenshot-2026-12-05-at-10.32.48-PM.png",
+    "source": "3DPrint.com | Additive Manufacturing Business",
+    "published": "2026-12-07T13:30:55+00:00",
+    "url": "https://3dprint.com/338201/snowx-to-launch-desktop-metal-3d-printer-on-kickstarter-december-8-with-10000-live-giveaway/",
+    "forced_tags": [],
+    "title_en": "SnowX to Launch SnowPod Desktop Metal 3D Printer on Kickstarter in 24 Hours, with $10,000 Live Launch Giveaway",
+    "summary_bullets_en": [
+      "SnowX is officially launching its SnowPod desktop metal 3D printer on Kickstarter on December 8.",
+      "The printer is designed to make industrial SLM (Selective Laser Melting) metal 3D printing more accessible.",
+      "The launch features a $10,000 live launch giveaway."
+    ],
+    "summary_bullets_cs": [
+      "Společnost SnowX oficiálně uvede svou stolní kovovou 3D tiskárnu SnowPod na platformě Kickstarter 8. prosince.",
+      "Tiskárna je navržena tak, aby zpřístupnila průmyslový kovový 3D tisk technologií SLM (Selective Laser Melting).",
+      "Součástí spuštění kampaně je živá akce s rozdáváním cen v hodnotě 10 000 dolarů."
+    ],
+    "tags": [
+      "Hardware",
+      "SnowX",
+      "SLM"
+    ],
+    "region": "WORLD"
+  },
+  {
+    "title": "Klíčové momenty aditivní výroby #7: ASTM zakládá výbor F42 pro technologie aditivní výroby",
+    "summary": "F42 meets twice a year, usually in the Spring and Fall (US & non-US, respectively), with about 150+ members attending two days of technical meetings.",
+    "image": "https://storage.ghost.io/c/f0/da/f0da4f6a-82b1-46cf-ab14-3cc5e6b2d473/content/images/2026/12/AM---s-Defining-Moments--2-.png",
+    "source": "TCT Magazine",
+    "published": "2026-12-07T13:08:45+00:00",
+    "url": "https://www.tctmagazine.com/ams-defining-moments-7-astm-forms-f42-committee-on-additive-manufacturing-technologies/",
+    "forced_tags": [],
+    "title_en": "AM's Defining Moments #7: ASTM forms F42 committee on Additive Manufacturing Technologies",
+    "summary_bullets_en": [
+      "ASTM formed the F42 committee dedicated to Additive Manufacturing Technologies.",
+      "The F42 committee meets twice a year, typically in the Spring in the US and in the Fall outside the US.",
+      "More than 150 members attend the two-day technical meetings."
+    ],
+    "summary_bullets_cs": [
+      "Organizace ASTM vytvořila výbor F42 zaměřený na technologie aditivní výroby.",
+      "Výbor F42 se schází dvakrát ročně, obvykle na jaře v USA a na podzim mimo USA.",
+      "Dvoudenních technických zasedání se účastní více než 150 členů."
+    ],
+    "tags": [
+      "ASTM",
+      "Standards",
+      "Additive Manufacturing"
+    ],
+    "region": "WORLD"
+  },
+  {
+    "title": "AMT končí a DyeMansion získává její technologii parního vyhlazování",
+    "summary": "DyeMansion has acquired the vapor smoothing technology and entire patent portfolio of Additive Manufacturing Technologies (AMT). The British company is known for its PostPro equipment. It entered administration on December 1 and ceased operations that same day. The German manufacturer&#8230;",
+    "image": "https://www.3dnatives.com/en/wp-content/uploads/sites/2/2026/12/AMT-DyeMansion-Cover-cover-version.jpg",
+    "source": "3Dnatives",
+    "published": "2026-12-07T13:02:00+00:00",
+    "url": "https://www.3dnatives.com/en/amt-dyemansion-07122026/",
+    "forced_tags": [],
+    "title_en": "AMT Shuts Down and DyeMansion Acquires Its Vapor Smoothing Technology",
+    "summary_bullets_en": [
+      "German manufacturer DyeMansion has acquired the vapor smoothing technology and entire patent portfolio of Additive Manufacturing Technologies (AMT).",
+      "The British company, known for its PostPro post-processing equipment, entered administration on December 1.",
+      "AMT ceased operations on the same day it entered administration."
+    ],
+    "summary_bullets_cs": [
+      "Německá společnost DyeMansion získala technologii parního vyhlazování a celé patentové portfolio firmy Additive Manufacturing Technologies (AMT).",
+      "Britská společnost AMT, známá svými zařízeními PostPro pro dokončovací práce, vstoupila 1. prosince do insolvenční správy.",
+      "Společnost AMT ukončila svůj provoz ještě tentýž den."
+    ],
+    "tags": [
+      "Hardware",
+      "DyeMansion",
+      "AMT",
+      "PostPro"
+    ],
+    "region": "EUROPE"
+  },
+  {
+    "title": "3DPOD 324: Aditivní výroba řízená aplikacemi s Danem Woodfordem, CEO Conflux Technology",
+    "summary": "We spoke earlier with Conflux´s Michael Fuller on 3D printing heat exchangers, and the startup&#8217;s initial steps. But, now five years later, how is the firm faring? How do you...",
+    "image": "https://3dprint.com/wp-content/uploads/2021/12/3DPOD-Eecutive-Editor.jpg",
+    "source": "3DPrint.com | Additive Manufacturing Business",
+    "published": "2026-12-07T13:00:11+00:00",
+    "url": "https://3dprint.com/334725/3dpod-324-application-driven-am-with-dan-woodford-ceo-conflux-technology/",
+    "forced_tags": [],
+    "title_en": "3DPOD 324: Application Driven AM with Dan Woodford, CEO, Conflux Technology",
+    "summary_bullets_en": [
+      "Podcast episode 3DPOD 324 features Dan Woodford, CEO of Conflux Technology.",
+      "The discussion looks at how the firm is faring five years after its initial steps in 3D printing heat exchangers.",
+      "It follows up on an earlier conversation with Conflux's Michael Fuller about the startup's beginnings."
+    ],
+    "summary_bullets_cs": [
+      "Epizoda podcastu 3DPOD 324 přináší rozhovor s Danem Woodfordem, generálním ředitelem společnosti Conflux Technology.",
+      "Rozhovor se ohlíží za vývojem firmy pět let po jejích počátečních krocích v oblasti 3D tisku výměníků tepla.",
+      "Navazuje na dřívější rozhovor s Michaelem Fullerem z Confluxu, který se věnoval začátkům tohoto startupu."
+    ],
+    "tags": [
+      "Services",
+      "Conflux Technology"
+    ],
+    "region": "WORLD"
+  },
+  {
+    "title": "DARPA financuje rostlinnou pryskyřici pro vojenský 3D tisk",
+    "summary": "<a href=\"https://feeds.fabbaloo.com/~/976131089/0/fabbaloo/default~DARPA-Funds-PlantBased-Resin-for-Military-D-Printing\" rel=\"nofollow\" title=\"DARPA Funds Plant-Based Resin for Military 3D Printing\"><img alt=\"\" class=\"webfeedsFeaturedVisual wp-post-image\" src=\"https://www.fabbaloo.com/wp-content/uploads/2026/12/lignin-project-cover.jpg\" style=\"height: auto !important; width: 100%; float: left; margin-right: 5px;\" width=\"750\" /></a><p>The US military is exploring a way to turn plant waste into 3D printed drone parts.</p>\n<p>The post <a href=\"https://feeds.fabbaloo.com/~/976131089/0/fabbaloo/default~DARPA-Funds-PlantBased-Resin-for-Military-D-Printing\" rel=\"nofollow\">DARPA Funds Plant-Based Resin for Military 3D Printing</a> appeared on <a href=\"https://www.fabbaloo.com\" rel=\"nofollow\">Fabbaloo</a>.</p>",
+    "image": "https://www.fabbaloo.com/wp-content/uploads/2026/12/lignin-project-cover.jpg",
+    "source": "Fabbaloo",
+    "published": "2026-12-07T13:00:00+00:00",
+    "url": "https://feeds.fabbaloo.com/~/976131089/0/fabbaloo/default~DARPA-Funds-PlantBased-Resin-for-Military-D-Printing",
+    "forced_tags": [],
+    "title_en": "DARPA Funds Plant-Based Resin for Military 3D Printing",
+    "summary_bullets_en": [
+      "The US military is exploring ways to turn plant waste into 3D printed drone parts.",
+      "The project focuses on plant-based resin for military 3D printing.",
+      "DARPA is funding the initiative."
+    ],
+    "summary_bullets_cs": [
+      "Americká armáda zkoumá možnosti, jak přeměnit rostlinný odpad na 3D tištěné díly pro drony.",
+      "Projekt se zaměřuje na vývoj rostlinné pryskyřice pro vojenský 3D tisk.",
+      "Financování této iniciativy zajišťuje agentura DARPA."
+    ],
+    "tags": [
+      "Material",
+      "DARPA"
+    ],
+    "region": "US"
+  },
+  {
+    "title": "Produkty pro 3D tisk od Creality jsou nyní k dostání ve vybraných prodejnách Michaels",
+    "summary": "Walk into any Michaels store and the inventory tells a story about how people create things at home. Vinyl cutters sit next to embroidery kits. Resin molds share shelf space with woodburning tools. Each one, at some point, made the jump from niche hobby to mainstream craft supply.&#160; 3D printing may be making that same&#8230;",
+    "image": "https://3dprintingindustry.com/wp-content/uploads/2026/12/Creality-150x100.jpg",
+    "source": "3D Printing Industry",
+    "published": "2026-12-07T11:30:19+00:00",
+    "url": "https://3dprintingindustry.com/news/creality-3d-printing-products-now-at-select-michaels-stores-257763/?utm_source=rss&utm_medium=rss&utm_campaign=creality-3d-printing-products-now-at-select-michaels-stores",
+    "forced_tags": [],
+    "title_en": "Creality 3D Printing Products Now at Select Michaels Stores",
+    "summary_bullets_en": [
+      "Creality 3D printing products are now available at select Michaels stores.",
+      "Michaels stores carry home crafting supplies such as vinyl cutters, embroidery kits, resin molds, and woodburning tools.",
+      "3D printing may be making the transition from a niche hobby to a mainstream craft supply."
+    ],
+    "summary_bullets_cs": [
+      "Produkty pro 3D tisk značky Creality jsou nyní dostupné ve vybraných prodejnách Michaels.",
+      "Prodejny Michaels nabízejí potřeby pro domácí tvoření, jako jsou řezací plotry na vinyl, vyšívací sady, formy na pryskyřici a nástroje na vypalování do dřeva.",
+      "3D tisk možná právě přechází z okrajového koníčku mezi běžně dostupné potřeby pro tvoření."
+    ],
+    "tags": [
+      "Hardware",
+      "Creality",
+      "Michaels"
+    ],
+    "region": "US"
+  },
+  {
+    "title": "Stolní kovová 3D tiskárna SnowX míří na Kickstarter za 24 hodin",
+    "summary": "There’s a particular frustration familiar to anyone who’s ever designed a metal part on screen and then tried to get it made. Even as desktop 3D printing has matured for plastics and resins, producing real metal parts has mostly remained the domain of expensive industrial equipment or outsourced job shops with long lead times.&#160; For&#8230;",
+    "image": "https://3dprintingindustry.com/wp-content/uploads/2026/12/snowx3-150x100.jpg",
+    "source": "3D Printing Industry",
+    "published": "2026-12-07T11:29:14+00:00",
+    "url": "https://3dprintingindustry.com/news/snowxs-desktop-metal-3d-printer-hits-kickstarter-in-24-hours-257767/?utm_source=rss&utm_medium=rss&utm_campaign=snowxs-desktop-metal-3d-printer-hits-kickstarter-in-24-hours",
+    "forced_tags": [],
+    "title_en": "SnowX’s Desktop Metal 3D Printer Hits Kickstarter in 24 Hours",
+    "summary_bullets_en": [
+      "SnowX is launching its desktop metal 3D printer on Kickstarter within 24 hours.",
+      "Desktop 3D printing has matured for plastics and resins, but producing real metal parts remains difficult.",
+      "Metal part production has mostly been limited to expensive industrial equipment or outsourced job shops with long lead times."
+    ],
+    "summary_bullets_cs": [
+      "Společnost SnowX spouští kampaň pro svou stolní kovovou 3D tiskárnu na Kickstarteru do 24 hodin.",
+      "Stolní 3D tisk sice vyspěl pro plasty a pryskyřice, ale výroba skutečných kovových dílů zůstává náročná.",
+      "Výroba kovových dílů se dosud omezovala hlavně na drahá průmyslová zařízení nebo externí zakázkové dílny s dlouhými dodacími lhůtami."
+    ],
+    "tags": [
+      "Hardware",
+      "SnowX",
+      "Kickstarter"
+    ],
+    "region": "WORLD"
+  },
+  {
+    "title": "NTU vyvíjí netoxické fotoiniciátory v době šířících se zákazů TPO a BAPO",
+    "summary": "Researchers at Nanyang Technological University, Singapore (NTU Singapore) have developed a new class of light-activated compounds called aryl diazirine photoinitiators. They could replace initiators that some regions are banning over health concerns. The work appears in NPG Asia Materials. It reports that two water-soluble versions did not harm human skin cells in lab tests, and&#8230;",
+    "image": "https://3dprintingindustry.com/wp-content/uploads/2026/12/ad-photoinitiator-02-web-150x100.jpg",
+    "source": "3D Printing Industry",
+    "published": "2026-12-07T11:27:49+00:00",
+    "url": "https://3dprintingindustry.com/news/ntu-develops-non-toxic-photoinitiators-as-tpo-and-bapo-bans-spread-257752/?utm_source=rss&utm_medium=rss&utm_campaign=ntu-develops-non-toxic-photoinitiators-as-tpo-and-bapo-bans-spread",
+    "forced_tags": [],
+    "title_en": "NTU Develops Non-Toxic Photoinitiators as TPO and BAPO Bans Spread",
+    "summary_bullets_en": [
+      "Researchers at Nanyang Technological University, Singapore (NTU Singapore) developed a new class of light-activated compounds called aryl diazirine photoinitiators.",
+      "The compounds could replace existing initiators that some regions are banning due to health concerns.",
+      "The study was published in the journal NPG Asia Materials.",
+      "Two water-soluble versions did not harm human skin cells in laboratory tests."
+    ],
+    "summary_bullets_cs": [
+      "Vědci z Nanyang Technological University v Singapuru (NTU Singapore) vyvinuli novou třídu světlem aktivovaných sloučenin nazývaných aryldiazirinové fotoiniciátory.",
+      "Tyto látky by mohly nahradit stávající iniciátory, které některé regiony zakazují kvůli obavám o zdraví.",
+      "Výzkum byl publikován v časopise NPG Asia Materials.",
+      "Dvě vodou rozpustné verze v laboratorních testech nepoškodily lidské kožní buňky."
+    ],
+    "tags": [
+      "Material",
+      "NTU Singapore"
+    ],
+    "region": "SG"
+  },
+  {
+    "title": "Dětská nemocnice uvolnila jako open source nástroj pro analýzu kyčlí pracující s modely STL",
+    "summary": "Rady Children&#8217;s Health, a pediatric health system based in San Diego, has released ACES, short for Acetabular Coverage Evaluation Software, as open source, making a hip analysis tool built and used inside the health system available to outside groups. Announced on November 30, 2026, the release lets hospitals, research teams and industry collaborators worldwide download,&#8230;",
+    "image": "https://3dprintingindustry.com/wp-content/uploads/2026/12/Captura-de-pantalla-2026-12-06-a-las-6.35.43-p.m-150x100.jpg",
+    "source": "3D Printing Industry",
+    "published": "2026-12-07T11:27:07+00:00",
+    "url": "https://3dprintingindustry.com/news/pediatric-hospital-open-sources-hip-analysis-tool-that-works-on-stl-models-257744/?utm_source=rss&utm_medium=rss&utm_campaign=pediatric-hospital-open-sources-hip-analysis-tool-that-works-on-stl-models",
+    "forced_tags": [],
+    "title_en": "Pediatric Hospital Open-Sources Hip Analysis Tool That Works on STL Models",
+    "summary_bullets_en": [
+      "San Diego-based Rady Children’s Health has released its Acetabular Coverage Evaluation Software (ACES) as open source.",
+      "The hip analysis tool works on STL models and was previously built and used internally within the health system.",
+      "Announced on November 30, 2026, the release allows hospitals, research teams, and industry collaborators worldwide to download the software."
+    ],
+    "summary_bullets_cs": [
+      "Dětský zdravotnický systém Rady Children’s Health ze San Diega uvolnil software ACES (Acetabular Coverage Evaluation Software) jako open source.",
+      "Nástroj pro analýzu kyčlí pracuje s modely STL a dříve byl vyvinut a používán pouze interně v rámci tohoto zdravotnického systému.",
+      "Uvolnění oznámené 30. listopadu 2026 umožňuje nemocnicím, výzkumným týmům a průmyslovým partnerům po celém světě software stáhnout."
+    ],
+    "tags": [
+      "Software",
+      "Rady Children's Health",
+      "ACES"
+    ],
+    "region": "WORLD"
+  },
+  {
+    "title": "NCDMM vede armádní iniciativu za 7,5 milionu dolarů pro přenos šifrovaných souborů dílů do distribuovaných 3D tiskáren",
+    "summary": "The National Center for Defense Manufacturing and Machining (NCDMM) has received a Phase I task order worth $7.5M, covering a base period and an option. The project will show how build instructions protected as intellectual property (IP) can be sent securely to additive manufacturing (AM) equipment at different sites, so that defense components can be&#8230;",
+    "image": "https://3dprintingindustry.com/wp-content/uploads/2026/12/images-24-150x100.jpeg",
+    "source": "3D Printing Industry",
+    "published": "2026-12-07T11:25:40+00:00",
+    "url": "https://3dprintingindustry.com/news/ncdmm-leads-7-5m-army-initiative-to-stream-encrypted-part-files-to-distributed-3d-printers-257760/?utm_source=rss&utm_medium=rss&utm_campaign=ncdmm-leads-7-5m-army-initiative-to-stream-encrypted-part-files-to-distributed-3d-printers",
+    "forced_tags": [],
+    "title_en": "NCDMM Leads $7.5M Army Initiative to Stream Encrypted Part Files to Distributed 3D Printers",
+    "summary_bullets_en": [
+      "NCDMM has received a Phase I task order worth $7.5M, covering a base period and an option.",
+      "The project focuses on securely sending build instructions protected as intellectual property.",
+      "The encrypted data will be streamed to additive manufacturing equipment at different sites.",
+      "The initiative aims to enable the production of defense components on distributed 3D printers."
+    ],
+    "summary_bullets_cs": [
+      "Organizace NCDMM získala zakázku první fáze v hodnotě 7,5 milionu dolarů, která zahrnuje základní období a opci.",
+      "Projekt se zaměřuje na bezpečný přenos tiskových instrukcí chráněných jako duševní vlastnictví.",
+      "Šifrovaná data budou odesílána do zařízení pro aditivní výrobu na různých místech.",
+      "Cílem iniciativy je umožnit výrobu obranných komponentů na distribuovaných 3D tiskárnách."
+    ],
+    "tags": [
+      "Software",
+      "Services",
+      "NCDMM"
+    ],
+    "region": "US"
+  },
+  {
+    "title": "Laboratoř americké armády navázala partnerství se společností Trusted Metal na standardech pro kovové 3D tiskárny",
+    "summary": "The U.S. Army Combat Capabilities Development Command Army Research Laboratory (DEVCOM ARL) has signed several partnership agreements with companies in additive manufacturing (AM), sensing, and energy. Three of them cover joint development, product evaluation, and commercial licensing: a Cooperative Research and Development Agreement (CRADA) with Trusted Metal LLC on metal laser powder bed fusion (LPBF)&#8230;",
+    "image": "https://3dprintingindustry.com/wp-content/uploads/2026/12/images-23-150x100.jpeg",
+    "source": "3D Printing Industry",
+    "published": "2026-12-07T11:24:52+00:00",
+    "url": "https://3dprintingindustry.com/news/u-s-army-lab-partners-with-trusted-metal-on-metal-3d-printer-standards-257718/?utm_source=rss&utm_medium=rss&utm_campaign=u-s-army-lab-partners-with-trusted-metal-on-metal-3d-printer-standards",
+    "forced_tags": [],
+    "title_en": "U.S. Army Lab Partners with Trusted Metal on Metal 3D Printer Standards",
+    "summary_bullets_en": [
+      "The U.S. Army Research Laboratory (DEVCOM ARL) has signed several partnership agreements in additive manufacturing, sensing, and energy.",
+      "Three of the agreements cover joint development, product evaluation, and commercial licensing.",
+      "One of the agreements is a Cooperative Research and Development Agreement (CRADA) with Trusted Metal LLC.",
+      "The partnership with Trusted Metal focuses on metal laser powder bed fusion (LPBF)."
+    ],
+    "summary_bullets_cs": [
+      "Laboratoř americké armády DEVCOM ARL podepsala několik partnerských dohod v oblasti aditivní výroby, senzoriky a energetiky.",
+      "Tři z těchto dohod zahrnují společný vývoj, hodnocení produktů a komerční licencování.",
+      "Jednou z nich je dohoda o společném výzkumu a vývoji (CRADA) se společností Trusted Metal LLC.",
+      "Spolupráce se společností Trusted Metal se zaměřuje na laserový 3D tisk z kovového prášku (LPBF)."
+    ],
+    "tags": [
+      "Hardware",
+      "Trusted Metal",
+      "DEVCOM ARL"
+    ],
+    "region": "US"
+  },
+  {
+    "title": "UpNano získalo objednávku na šest systémů NanoPro pro 2PP 3D tisk v polovodičovém průmyslu",
+    "summary": "Austrian two-photon polymerization (2PP) printer maker UpNano has received an order for six of its NanoPro high-resolution 3D production systems from a customer in the Asian semiconductor industry. The systems are scheduled for delivery in 2027 and will be used for serial production of components in the wider semiconductor field. The buyer already operates several&#8230;",
+    "image": "https://3dprintingindustry.com/wp-content/uploads/2026/12/upnano-nano-pro-3d-printers-scaled-1-150x100.jpg",
+    "source": "3D Printing Industry",
+    "published": "2026-12-07T11:23:17+00:00",
+    "url": "https://3dprintingindustry.com/news/upnano-wins-six-system-nanopro-order-for-semiconductor-2pp-3d-printing-257727/?utm_source=rss&utm_medium=rss&utm_campaign=upnano-wins-six-system-nanopro-order-for-semiconductor-2pp-3d-printing",
+    "forced_tags": [],
+    "title_en": "UpNano Wins Six-System NanoPro Order for Semiconductor 2PP 3D Printing",
+    "summary_bullets_en": [
+      "Austrian 2PP 3D printer maker UpNano has received an order for six NanoPro high-resolution 3D production systems.",
+      "The customer is from the Asian semiconductor industry and already operates several systems.",
+      "The systems are scheduled for delivery in 2027.",
+      "They will be used for serial production of components in the wider semiconductor field."
+    ],
+    "summary_bullets_cs": [
+      "Rakouský výrobce 2PP 3D tiskáren UpNano získal objednávku na šest vysoce přesných 3D produkčních systémů NanoPro.",
+      "Zákazník působí v asijském polovodičovém průmyslu a již několik těchto systémů provozuje.",
+      "Dodání nových systémů je naplánováno na rok 2027.",
+      "Zařízení budou využívána pro sériovou výrobu součástek v širším polovodičovém sektoru."
+    ],
+    "tags": [
+      "Hardware",
+      "UpNano"
+    ],
+    "region": "ASIA"
+  },
+  {
+    "title": "Nano Dimension přidává měď pro průmyslovou 3D tiskárnu Markforged FX10",
+    "summary": "Nano Dimension (Nasdaq: NNDM) has added copper to the materials available on the Markforged FX10, an industrial 3D printer from its Markforged product line, so the system can now produce copper components on demand. The FX10 already printed continuous fiber-reinforced composites and steels, including 17-4PH stainless, 316L stainless, and H13 tool steel. Copper extends its&#8230;",
+    "image": "https://3dprintingindustry.com/wp-content/uploads/2026/12/copper-heatsinks-03-150x100.jpg",
+    "source": "3D Printing Industry",
+    "published": "2026-12-07T11:22:32+00:00",
+    "url": "https://3dprintingindustry.com/news/nano-dimension-adds-copper-to-markforged-fx10-industrial-3d-printer-257740/?utm_source=rss&utm_medium=rss&utm_campaign=nano-dimension-adds-copper-to-markforged-fx10-industrial-3d-printer",
+    "forced_tags": [],
+    "title_en": "Nano Dimension Adds Copper to Markforged FX10 Industrial 3D Printer",
+    "summary_bullets_en": [
+      "Nano Dimension has added copper to the material lineup for the Markforged FX10 industrial 3D printer.",
+      "The FX10 can now produce copper components on demand.",
+      "The system already supported continuous fiber-reinforced composites and steels, including 17-4PH stainless, 316L stainless, and H13 tool steel."
+    ],
+    "summary_bullets_cs": [
+      "Společnost Nano Dimension přidala měď mezi materiály dostupné pro průmyslovou 3D tiskárnu Markforged FX10.",
+      "Tiskárna FX10 nyní dokáže vyrábět měděné díly na vyžádání.",
+      "Systém již dříve podporoval kompozity vyztužené spojitým vláknem a oceli, včetně nerezových ocelí 17-4PH a 316L a nástrojové oceli H13."
+    ],
+    "tags": [
+      "Hardware",
+      "Material",
+      "Nano Dimension",
+      "Markforged"
+    ],
+    "region": "WORLD"
+  },
+  {
+    "title": "Návrh týdne: 3D tištěná srdce od Discokulana",
+    "summary": "<a href=\"https://feeds.fabbaloo.com/~/976126703/0/fabbaloo/default~Design-Of-The-Week-Discokulan%e2%80%99s-D-Printed-Hearts\" rel=\"nofollow\" title=\"Design Of The Week: Discokulan’s 3D Printed Hearts\"><img alt=\"\" class=\"webfeedsFeaturedVisual wp-post-image\" src=\"https://www.fabbaloo.com/wp-content/uploads/2026/12/disco-heart-cover2.jpg\" style=\"height: auto !important; width: 100%; float: left; margin-right: 5px;\" width=\"750\" /></a><p>This week’s selection is a collection of nearly 1,000 squeezable hearts by Mats Zackrisson.</p>\n<p>The post <a href=\"https://feeds.fabbaloo.com/~/976126703/0/fabbaloo/default~Design-Of-The-Week-Discokulan%e2%80%99s-D-Printed-Hearts\" rel=\"nofollow\">Design Of The Week: Discokulan’s 3D Printed Hearts</a> appeared on <a href=\"https://www.fabbaloo.com\" rel=\"nofollow\">Fabbaloo</a>.</p>",
+    "image": "https://www.fabbaloo.com/wp-content/uploads/2026/12/disco-heart-cover2.jpg",
+    "source": "Fabbaloo",
+    "published": "2026-12-07T11:01:00+00:00",
+    "url": "https://feeds.fabbaloo.com/~/976126703/0/fabbaloo/default~Design-Of-The-Week-Discokulan%e2%80%99s-D-Printed-Hearts",
+    "forced_tags": [],
+    "title_en": "Design Of The Week: Discokulan’s 3D Printed Hearts",
+    "summary_bullets_en": [
+      "Fabbaloo's Design Of The Week features a collection of 3D printed hearts.",
+      "The collection includes nearly 1,000 squeezable heart designs.",
+      "The creator behind the designs is Mats Zackrisson, known as Discokulan."
+    ],
+    "summary_bullets_cs": [
+      "Rubrika Design týdne na webu Fabbaloo představuje kolekci 3D tištěných srdcí.",
+      "Sbírka obsahuje téměř 1 000 návrhů mačkacích srdcí.",
+      "Autorem těchto návrhů je Mats Zackrisson, známý jako Discokulan."
+    ],
+    "tags": [
+      "Design",
+      "3D Printing",
+      "Fabbaloo"
+    ],
+    "region": "WORLD"
+  },
+  {
+    "title": "Rangeview získává 43 milionů dolarů v kole Series A na škálování 3D tištěných nástrojů pro odlitky ze superslitin",
+    "summary": "Rangeview, an investment casting foundry in El Segundo, California, has raised $43 million in a Series A round led by Sequoia Capital. The company makes cast superalloy turbine parts using 3D printed tooling, robotics and machine learning, and says it can deliver castings in weeks. Legacy suppliers often take months or years for the same&#8230;",
+    "image": "https://3dprintingindustry.com/wp-content/uploads/2026/12/9d12354f39c711c94dd0b4107ee8f77a-150x100.jpg",
+    "source": "3D Printing Industry",
+    "published": "2026-12-07T10:29:36+00:00",
+    "url": "https://3dprintingindustry.com/news/rangeview-closes-43m-series-a-to-scale-3d-printed-tooling-for-superalloy-castings-257699/?utm_source=rss&utm_medium=rss&utm_campaign=rangeview-closes-43m-series-a-to-scale-3d-printed-tooling-for-superalloy-castings",
+    "forced_tags": [],
+    "title_en": "Rangeview Closes $43M Series A to Scale 3D Printed Tooling for Superalloy Castings",
+    "summary_bullets_en": [
+      "Rangeview, an investment casting foundry in El Segundo, California, raised $43 million in a Series A round.",
+      "The funding round was led by Sequoia Capital.",
+      "The company produces cast superalloy turbine parts using 3D printed tooling, robotics, and machine learning.",
+      "Rangeview states it can deliver castings in weeks, compared to months or years for legacy suppliers."
+    ],
+    "summary_bullets_cs": [
+      "Slévárna Rangeview z kalifornského El Segunda získala 43 milionů dolarů v investičním kole Series A.",
+      "Investiční kolo vedla společnost Sequoia Capital.",
+      "Firma vyrábí odlitky turbínových dílů ze superslitin pomocí 3D tištěných nástrojů, robotiky a strojového učení.",
+      "Rangeview uvádí, že dokáže dodat odlitky během týdnů, zatímco tradičním dodavatelům to trvá měsíce nebo roky."
+    ],
+    "tags": [
+      "Services",
+      "Rangeview",
+      "Sequoia Capital"
+    ],
+    "region": "US"
+  },
+  {
     "title": "Když se pára rozplyne",
     "summary": "A farewell to AMT, and a few thoughts on why ideas in 3D printing tend to outlive the companies that came up with them",
     "image": "https://substackcdn.com/image/fetch/$s_!cvWK!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F71b1d4de-f6a1-48d5-9a56-2e5aa118fe48_1536x1024.jpeg",
