@@ -1,5 +1,115 @@
 [
   {
+    "title": "Když se pára rozplyne",
+    "summary": "A farewell to AMT, and a few thoughts on why ideas in 3D printing tend to outlive the companies that came up with them",
+    "image": "https://substackcdn.com/image/fetch/$s_!cvWK!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F71b1d4de-f6a1-48d5-9a56-2e5aa118fe48_1536x1024.jpeg",
+    "source": "The 3D Printing Journal",
+    "published": "2026-12-07T09:01:54+00:00",
+    "url": "https://www.3dprintingjournal.com/p/when-the-vapour-goes-away",
+    "forced_tags": [],
+    "title_en": "When the vapour goes away",
+    "summary_bullets_en": [
+      "The article bids farewell to the company AMT.",
+      "It reflects on why ideas in 3D printing tend to outlive the companies that created them.",
+      "It explores the broader lifecycle of innovations in the additive manufacturing industry."
+    ],
+    "summary_bullets_cs": [
+      "Článek se loučí se společností AMT.",
+      "Zamýšlí se nad tím, proč myšlenky ve 3D tisku často přežijí firmy, které s nimi přišly.",
+      "Věnuje se obecnému trendu životnosti inovací v odvětví aditivní výroby."
+    ],
+    "tags": [
+      "AMT",
+      "Services",
+      "Hardware"
+    ],
+    "region": "WORLD"
+  },
+  {
+    "title": "Adidas zkoumá ultrarychlou výrobu mikromřížkových struktur",
+    "summary": "<a href=\"https://feeds.fabbaloo.com/~/976121984/0/fabbaloo/default~Adidas-Explores-Ultrafast-Microlattice-Manufacturing\" rel=\"nofollow\" title=\"Adidas Explores Ultrafast Microlattice Manufacturing\"><img alt=\"\" class=\"webfeedsFeaturedVisual wp-post-image\" src=\"https://www.fabbaloo.com/wp-content/uploads/2026/12/adidas-lattice-patent-cover.jpg\" style=\"height: auto !important; width: 100%; float: left; margin-right: 5px;\" width=\"750\" /></a><p>What if you could produce a 3D printed-style shoe upper in less than a minute?</p>\n<p>The post <a href=\"https://feeds.fabbaloo.com/~/976121984/0/fabbaloo/default~Adidas-Explores-Ultrafast-Microlattice-Manufacturing\" rel=\"nofollow\">Adidas Explores Ultrafast Microlattice Manufacturing</a> appeared on <a href=\"https://www.fabbaloo.com\" rel=\"nofollow\">Fabbaloo</a>.</p>",
+    "image": "https://www.fabbaloo.com/wp-content/uploads/2026/12/adidas-lattice-patent-cover.jpg",
+    "source": "Fabbaloo",
+    "published": "2026-12-07T08:48:00+00:00",
+    "url": "https://feeds.fabbaloo.com/~/976121984/0/fabbaloo/default~Adidas-Explores-Ultrafast-Microlattice-Manufacturing",
+    "forced_tags": [],
+    "title_en": "Adidas Explores Ultrafast Microlattice Manufacturing",
+    "summary_bullets_en": [
+      "Adidas is exploring ultrafast microlattice manufacturing.",
+      "The concept focuses on producing a 3D printed-style shoe upper in less than a minute.",
+      "The news was reported by Fabbaloo."
+    ],
+    "summary_bullets_cs": [
+      "Společnost Adidas zkoumá ultrarychlou výrobu mikromřížkových struktur.",
+      "Cílem je vyrobit svršek obuvi ve stylu 3D tisku za méně než jednu minutu.",
+      "Informaci přinesl odborný portál Fabbaloo."
+    ],
+    "tags": [
+      "Adidas",
+      "Footwear",
+      "Manufacturing"
+    ],
+    "region": "DE"
+  },
+  {
+    "title": "Čína opět posiluje klastry pokročilé výroby",
+    "summary": "Jensen Huang told Congress that he &#8220;did not see clearly enough, until recently, Nvidia&#8217;s place in geopolitics.&#8221; I&#8217;ve heard some whoppers in my day, but this one truly impressed me....",
+    "image": "https://3dprint.com/wp-content/uploads/2026/12/Unknown-2.webp",
+    "source": "3DPrint.com | Additive Manufacturing Business",
+    "published": "2026-12-07T08:00:27+00:00",
+    "url": "https://3dprint.com/338158/china-is-doubling-down-on-advanced-manufacturing-clusters-again/",
+    "forced_tags": [],
+    "title_en": "China is Doubling Down on Advanced Manufacturing Clusters Again",
+    "summary_bullets_en": [
+      "China is once again doubling down on its advanced manufacturing clusters.",
+      "Nvidia's Jensen Huang told Congress that he did not see his company's place in geopolitics clearly enough until recently.",
+      "The article's author expresses strong skepticism toward Huang's statement."
+    ],
+    "summary_bullets_cs": [
+      "Čína se opět intenzivně zaměřuje na rozvoj svých klastrů pokročilé výroby.",
+      "Jensen Huang ze společnosti Nvidia před Kongresem uvedl, že až donedávna dostatečně jasně neviděl roli své firmy v geopolitice.",
+      "Autor článku toto Huangovo prohlášení komentuje se značnou skepsí."
+    ],
+    "tags": [
+      "Nvidia",
+      "Manufacturing",
+      "Geopolitics"
+    ],
+    "region": "CN"
+  },
+  {
+    "title": "Jeden 3D skener vládne všem: Bambu, Creality, Revopoint, 3DMAKERPRO, Elegoo a Shining",
+    "summary": "Frankly, 3D scanning is horrible. It&#8217;s far too difficult, far too time-consuming, and requires too much mesh cleanup afterward. Even with expensive software like the excellent Geomagic, it&#8217;s far from...",
+    "image": "https://3dprint.com/wp-content/uploads/2026/12/pika-1024x483.png",
+    "source": "3DPrint.com | Additive Manufacturing Business",
+    "published": "2026-12-07T07:00:10+00:00",
+    "url": "https://3dprint.com/338075/one-3d-scaner-to-rule-them-all-bambu-creality-revopoint-3dmakerpro-elegoo-and-shining/",
+    "forced_tags": [],
+    "title_en": "One 3D Scaner to Rule them All: Bambu, Creality, Revopoint, 3DMAKERPRO, Elegoo and Shining",
+    "summary_bullets_en": [
+      "The article discusses 3D scanners from brands such as Bambu, Creality, Revopoint, 3DMAKERPRO, Elegoo, and Shining.",
+      "The author criticizes 3D scanning as being overly difficult and time-consuming.",
+      "3D scanning requires extensive mesh cleanup afterward, even when using expensive software like Geomagic."
+    ],
+    "summary_bullets_cs": [
+      "Článek se zaměřuje na 3D skenery značek Bambu, Creality, Revopoint, 3DMAKERPRO, Elegoo a Shining.",
+      "Autor kritizuje 3D skenování jako příliš obtížné a časově náročné.",
+      "Po skenování je nutné rozsáhlé čištění sítě, a to i při použití drahého softwaru, jako je Geomagic."
+    ],
+    "tags": [
+      "Hardware",
+      "Software",
+      "Bambu",
+      "Creality",
+      "Revopoint",
+      "3DMAKERPRO",
+      "Elegoo",
+      "Shining",
+      "Geomagic"
+    ],
+    "region": "WORLD"
+  },
+  {
     "title": "Přenosný 3D skener, který měří tající led",
     "summary": "Imagine standing on icy ground in one of Norway&#8217;s most beautiful regions. You&#8217;re tasked with mapping hard-to-reach areas to support climate change research. How do you do it? Deri Jones &#38; Associations Ltd (DJA) likely asked this question when joining&#8230;",
     "image": "https://www.3dnatives.com/en/wp-content/uploads/sites/2/2026/12/Artec_cover-cover-version.jpg",
