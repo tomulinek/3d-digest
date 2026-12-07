@@ -1,5 +1,58 @@
 [
   {
+    "title": "ROZHOVOR: Strategie růstu společnosti Carbon v oblasti spotřebního zboží: vybudovat poptávku, poté škálovat výrobu",
+    "summary": "At Formnext 2026, Carbon’s CTO Jason Rolland discussed tenfold growth in helmet volumes, a million-saddle milestone and the shift towards developing products with brands. Carbon’s consumer products strategy increasingly starts with designing something a brand can sell. The company works with partners to develop products, establish demand and direct production to contract manufacturers using its&#8230;",
+    "image": "https://3dprintingindustry.com/wp-content/uploads/2026/02/Jason-Rolland-has-been-promoted-to-the-position-of-Chief-Technology-Officer-at-Carbon-760x570-1-150x100.jpg",
+    "source": "3D Printing Industry",
+    "published": "2026-12-07T16:48:45+00:00",
+    "url": "https://3dprintingindustry.com/news/interview-carbons-consumer-growth-strategy-build-demand-then-scale-production-257772/?utm_source=rss&utm_medium=rss&utm_campaign=interview-carbons-consumer-growth-strategy-build-demand-then-scale-production",
+    "forced_tags": [],
+    "title_en": "INTERVIEW: Carbon’s consumer growth strategy: build demand, then scale production",
+    "summary_bullets_en": [
+      "At Formnext 2026, Carbon’s CTO Jason Rolland discussed the company's consumer products strategy.",
+      "Carbon achieved tenfold growth in helmet production volumes and reached a milestone of one million saddles.",
+      "The strategy increasingly begins with designing a sellable product in partnership with brands.",
+      "After establishing demand, Carbon directs production to contract manufacturers."
+    ],
+    "summary_bullets_cs": [
+      "Technický ředitel společnosti Carbon Jason Rolland na veletrhu Formnext 2026 představil strategii pro spotřební produkty.",
+      "Firma zaznamenala desetinásobný růst objemu výroby helem a dosáhla milníku jednoho milionu vyrobených sedel.",
+      "Strategie se stále více zaměřuje na společný návrh prodejných produktů přímo se značkami.",
+      "Po vytvoření poptávky společnost Carbon přesouvá výrobu ke smluvním výrobcům."
+    ],
+    "tags": [
+      "Hardware",
+      "Services",
+      "Carbon"
+    ],
+    "region": "US"
+  },
+  {
+    "title": "Pohled do vývoje AI nástrojů pro 3D tisk od TRIPO",
+    "summary": "<a href=\"https://feeds.fabbaloo.com/~/976145528/0/fabbaloo/default~Inside-TRIPO%e2%80%99s-Development-of-AI-Tools-for-D-Printing\" rel=\"nofollow\" title=\"Inside TRIPO’s Development of AI Tools for 3D Printing\"><img alt=\"\" class=\"webfeedsFeaturedVisual wp-post-image\" src=\"https://www.fabbaloo.com/wp-content/uploads/2026/12/tripo-formnext-cover-1.jpeg\" style=\"height: auto !important; width: 100%; float: left; margin-right: 5px;\" width=\"750\" /></a><p>How do you teach an AI system to design objects for 3D printing?</p>\n<p>The post <a href=\"https://feeds.fabbaloo.com/~/976145528/0/fabbaloo/default~Inside-TRIPO%e2%80%99s-Development-of-AI-Tools-for-D-Printing\" rel=\"nofollow\">Inside TRIPO’s Development of AI Tools for 3D Printing</a> appeared on <a href=\"https://www.fabbaloo.com\" rel=\"nofollow\">Fabbaloo</a>.</p>",
+    "image": "https://www.fabbaloo.com/wp-content/uploads/2026/12/tripo-formnext-cover-1.jpeg",
+    "source": "Fabbaloo",
+    "published": "2026-12-07T16:45:08+00:00",
+    "url": "https://feeds.fabbaloo.com/~/976145528/0/fabbaloo/default~Inside-TRIPO%e2%80%99s-Development-of-AI-Tools-for-D-Printing",
+    "forced_tags": [],
+    "title_en": "Inside TRIPO’s Development of AI Tools for 3D Printing",
+    "summary_bullets_en": [
+      "The article explores how to teach an AI system to design objects for 3D printing.",
+      "It focuses on TRIPO’s development of AI tools for 3D printing.",
+      "The original post was published on Fabbaloo."
+    ],
+    "summary_bullets_cs": [
+      "Článek se zabývá otázkou, jak naučit systém umělé inteligence navrhovat objekty pro 3D tisk.",
+      "Zaměřuje se na vývoj AI nástrojů pro 3D tisk od společnosti TRIPO.",
+      "Původní příspěvek byl publikován na odborném portálu Fabbaloo."
+    ],
+    "tags": [
+      "Software",
+      "TRIPO"
+    ],
+    "region": "WORLD"
+  },
+  {
     "title": "Mohl by patent Voxeljetu omezit geometrii tisku konkurenčních 3D tiskáren?",
     "summary": "<a href=\"https://feeds.fabbaloo.com/~/976137377/0/fabbaloo/default~Could-Voxeljets-Patent-Restrict-Competitors%e2%80%99-D-Printer-Build-Geometries\" rel=\"nofollow\" title=\"Could Voxeljet&#8217;s Patent Restrict Competitors’ 3D Printer Build Geometries?\"><img alt=\"\" class=\"webfeedsFeaturedVisual wp-post-image\" src=\"https://www.fabbaloo.com/wp-content/uploads/2026/12/voxeljet-volume-patent-cover.jpg\" style=\"height: auto !important; width: 100%; float: left; margin-right: 5px;\" width=\"750\" /></a><p>An unusual patent application from Voxeljet could have some interesting competitive implications for manufacturers of industrial 3D printers.</p>\n<p>The post <a href=\"https://feeds.fabbaloo.com/~/976137377/0/fabbaloo/default~Could-Voxeljets-Patent-Restrict-Competitors%e2%80%99-D-Printer-Build-Geometries\" rel=\"nofollow\">Could Voxeljet&#8217;s Patent Restrict Competitors’ 3D Printer Build Geometries?</a> appeared on <a href=\"https://www.fabbaloo.com\" rel=\"nofollow\">Fabbaloo</a>.</p>",
     "image": "https://www.fabbaloo.com/wp-content/uploads/2026/12/voxeljet-volume-patent-cover.jpg",
@@ -548,6 +601,40 @@
       "Článek se zaměřuje na 3D skenery značek Bambu, Creality, Revopoint, 3DMAKERPRO, Elegoo a Shining.",
       "Autor kritizuje 3D skenování jako příliš obtížné a časově náročné.",
       "Po skenování je nutné rozsáhlé čištění sítě, a to i při použití drahého softwaru, jako je Geomagic."
+    ],
+    "tags": [
+      "Hardware",
+      "Software",
+      "Bambu",
+      "Creality",
+      "Revopoint",
+      "3DMAKERPRO",
+      "Elegoo",
+      "Shining",
+      "Geomagic"
+    ],
+    "region": "WORLD"
+  },
+  {
+    "title": "Jeden 3D skener vládne všem: Bambu, Creality, Revopoint, 3DMAKERPRO, Elegoo a Shining",
+    "summary": "Frankly, 3D scanning is horrible. It&#8217;s far too difficult, far too time-consuming, and requires too much mesh cleanup afterward. Even with expensive software like the excellent Geomagic, it&#8217;s far from...",
+    "image": "https://3dprint.com/wp-content/uploads/2026/12/pika-1024x483.png",
+    "source": "3DPrint.com | Additive Manufacturing Business",
+    "published": "2026-12-07T07:00:10+00:00",
+    "url": "https://3dprint.com/338075/one-3d-scanner-to-rule-them-all-bambu-creality-revopoint-3dmakerpro-elegoo-and-shining/",
+    "forced_tags": [],
+    "title_en": "One 3D Scanner to Rule them All: Bambu, Creality, Revopoint, 3DMAKERPRO, Elegoo and Shining",
+    "summary_bullets_en": [
+      "The author describes current 3D scanning as overly difficult and time-consuming.",
+      "The workflow requires too much mesh cleanup afterward.",
+      "Even with expensive software like Geomagic, the process is far from ideal.",
+      "The article focuses on 3D scanners from Bambu, Creality, Revopoint, 3DMAKERPRO, Elegoo, and Shining."
+    ],
+    "summary_bullets_cs": [
+      "Autor článku označuje současné 3D skenování za příliš obtížné a časově náročné.",
+      "Proces vyžaduje příliš mnoho následného čištění sítě (mesh cleanup).",
+      "Ani s drahým softwarem, jako je Geomagic, není výsledek zdaleka ideální.",
+      "Článek se zaměřuje na 3D skenery značek Bambu, Creality, Revopoint, 3DMAKERPRO, Elegoo a Shining."
     ],
     "tags": [
       "Hardware",
