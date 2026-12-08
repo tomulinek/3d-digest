@@ -1,5 +1,31 @@
 [
   {
+    "title": "ETH Zurich zkoumá výrobu stavebních materiálů pomocí bakterií a 3D tisku",
+    "summary": "Researchers at ETH Zurich use bacteria to bind sand particles and fabricate structures using 3D printing and robotics.",
+    "image": "https://www.3dnatives.com/en/wp-content/uploads/sites/2/2026/12/eth-zurich-bacteria-Cover-cover-version.jpg",
+    "source": "3Dnatives",
+    "published": "2026-12-07T23:01:45+00:00",
+    "url": "https://www.3dnatives.com/en/etc-zurich-3d-printing-bacteria-08122026/",
+    "forced_tags": [],
+    "title_en": "ETH Zurich Explores Manufacturing Construction Materials Using Bacteria and 3D Printing",
+    "summary_bullets_en": [
+      "Researchers at ETH Zurich are exploring the manufacturing of construction materials using bacteria.",
+      "The bacteria are used to bind sand particles together.",
+      "Structures are fabricated by combining 3D printing and robotics."
+    ],
+    "summary_bullets_cs": [
+      "Výzkumníci na ETH Zurich zkoumají výrobu stavebních materiálů s využitím bakterií.",
+      "Bakterie slouží ke spojování částic písku.",
+      "K výrobě struktur využívají kombinaci 3D tisku a robotiky."
+    ],
+    "tags": [
+      "Material",
+      "Construction",
+      "ETH Zurich"
+    ],
+    "region": "CH"
+  },
+  {
     "title": "ROZHOVOR: Strategie růstu společnosti Carbon v oblasti spotřebního zboží: vybudovat poptávku, poté škálovat výrobu",
     "summary": "At Formnext 2026, Carbon’s CTO Jason Rolland discussed tenfold growth in helmet volumes, a million-saddle milestone and the shift towards developing products with brands. Carbon’s consumer products strategy increasingly starts with designing something a brand can sell. The company works with partners to develop products, establish demand and direct production to contract manufacturers using its&#8230;",
     "image": "https://3dprintingindustry.com/wp-content/uploads/2026/02/Jason-Rolland-has-been-promoted-to-the-position-of-Chief-Technology-Officer-at-Carbon-760x570-1-150x100.jpg",
@@ -49,6 +75,32 @@
     "tags": [
       "Software",
       "TRIPO"
+    ],
+    "region": "WORLD"
+  },
+  {
+    "title": "Pohled do vývoje AI nástrojů společnosti Tripo pro 3D tisk",
+    "summary": "<a href=\"https://feeds.fabbaloo.com/~/976145528/0/fabbaloo/default~Inside-Tripos-Development-of-AI-Tools-for-D-Printing\" rel=\"nofollow\" title=\"Inside Tripo&#8217;s Development of AI Tools for 3D Printing\"><img alt=\"\" class=\"webfeedsFeaturedVisual wp-post-image\" src=\"https://www.fabbaloo.com/wp-content/uploads/2026/12/tripo-formnext-cover-1.jpeg\" style=\"height: auto !important; width: 100%; float: left; margin-right: 5px;\" width=\"750\" /></a><p>How do you teach an AI system to design objects for 3D printing?</p>\n<p>The post <a href=\"https://feeds.fabbaloo.com/~/976145528/0/fabbaloo/default~Inside-Tripos-Development-of-AI-Tools-for-D-Printing\" rel=\"nofollow\">Inside Tripo&#8217;s Development of AI Tools for 3D Printing</a> appeared on <a href=\"https://www.fabbaloo.com\" rel=\"nofollow\">Fabbaloo</a>.</p>",
+    "image": "https://www.fabbaloo.com/wp-content/uploads/2026/12/tripo-formnext-cover-1.jpeg",
+    "source": "Fabbaloo",
+    "published": "2026-12-07T16:45:08+00:00",
+    "url": "https://feeds.fabbaloo.com/~/976145528/0/fabbaloo/default~Inside-Tripos-Development-of-AI-Tools-for-D-Printing",
+    "forced_tags": [],
+    "title_en": "Inside Tripo’s Development of AI Tools for 3D Printing",
+    "summary_bullets_en": [
+      "Tripo is developing artificial intelligence tools aimed at 3D printing.",
+      "The article explores how to teach an AI system to design objects for 3D printing.",
+      "The report was published on the Fabbaloo portal."
+    ],
+    "summary_bullets_cs": [
+      "Společnost Tripo vyvíjí nástroje umělé inteligence zaměřené na 3D tisk.",
+      "Článek se zabývá otázkou, jak naučit systém AI navrhovat objekty pro 3D tisk.",
+      "Zpráva byla publikována na odborném portálu Fabbaloo."
+    ],
+    "tags": [
+      "Software",
+      "AI",
+      "Tripo"
     ],
     "region": "WORLD"
   },
