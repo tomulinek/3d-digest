@@ -1,5 +1,107 @@
 [
   {
+    "title": "QUICKSURFACE AI zkracuje čas potřebný k převodu dat z 3D skenování na plně upravitelné CAD modely",
+    "summary": "QUICKSURFACE AI combines artificial intelligence with advanced scan-to-CAD technology to significantly reduce repetitive modelling tasks, while retaining control over geometry, accuracy, and design decisions.",
+    "image": "https://storage.ghost.io/c/f0/da/f0da4f6a-82b1-46cf-ab14-3cc5e6b2d473/content/images/2026/12/QUICKSURFACE.jpg",
+    "source": "TCT Magazine",
+    "published": "2026-12-08T10:05:22+00:00",
+    "url": "https://www.tctmagazine.com/quicksurface-ai-launched-to-reduce-time-it-takes-to-turn-3d-scan-data-into-fully-editable-cad-models/",
+    "forced_tags": [],
+    "title_en": "QUICKSURFACE AI launched to reduce time it takes to turn 3D scan data into fully editable CAD models",
+    "summary_bullets_en": [
+      "QUICKSURFACE AI combines artificial intelligence with advanced scan-to-CAD technology.",
+      "The software significantly reduces repetitive modelling tasks when converting 3D scan data.",
+      "Users retain full control over geometry, accuracy, and design decisions."
+    ],
+    "summary_bullets_cs": [
+      "QUICKSURFACE AI spojuje umělou inteligenci s pokročilou technologií převodu 3D skenů na CAD modely.",
+      "Nástroj výrazně omezuje opakující se modelovací úkony při práci s daty z 3D skenování.",
+      "Uživatelé si přitom zachovávají plnou kontrolu nad geometrií, přesností i návrhovými rozhodnutími."
+    ],
+    "tags": [
+      "Software",
+      "QUICKSURFACE"
+    ],
+    "region": "WORLD"
+  },
+  {
+    "title": "Signify patentuje metodu pro 3D tisk vodorovných převisů",
+    "summary": "<a href=\"https://feeds.fabbaloo.com/~/976178930/0/fabbaloo/default~Signify-Patents-A-Method-For-D-Printing-Horizontal-Overhangs\" rel=\"nofollow\" title=\"Signify Patents A Method For 3D Printing Horizontal Overhangs\"><img alt=\"\" class=\"webfeedsFeaturedVisual wp-post-image\" src=\"https://www.fabbaloo.com/wp-content/uploads/2026/12/signify-overhang-patent-cover.jpg\" style=\"height: auto !important; width: 100%; float: left; margin-right: 5px;\" width=\"750\" /></a><p>What if you could 3D print horizontally without support structures?</p>\n<p>The post <a href=\"https://feeds.fabbaloo.com/~/976178930/0/fabbaloo/default~Signify-Patents-A-Method-For-D-Printing-Horizontal-Overhangs\" rel=\"nofollow\">Signify Patents A Method For 3D Printing Horizontal Overhangs</a> appeared on <a href=\"https://www.fabbaloo.com\" rel=\"nofollow\">Fabbaloo</a>.</p>",
+    "image": "https://www.fabbaloo.com/wp-content/uploads/2026/12/signify-overhang-patent-cover.jpg",
+    "source": "Fabbaloo",
+    "published": "2026-12-08T08:11:00+00:00",
+    "url": "https://feeds.fabbaloo.com/~/976178930/0/fabbaloo/default~Signify-Patents-A-Method-For-D-Printing-Horizontal-Overhangs",
+    "forced_tags": [],
+    "title_en": "Signify Patents A Method For 3D Printing Horizontal Overhangs",
+    "summary_bullets_en": [
+      "Signify has patented a method for 3D printing horizontal overhangs.",
+      "The method focuses on 3D printing horizontally without support structures.",
+      "The news was reported by Fabbaloo."
+    ],
+    "summary_bullets_cs": [
+      "Společnost Signify získala patent na metodu pro 3D tisk vodorovných převisů.",
+      "Technologie se zaměřuje na možnost 3D tisku ve vodorovném směru bez podpěr.",
+      "O patentu informoval odborný portál Fabbaloo."
+    ],
+    "tags": [
+      "Hardware",
+      "Signify"
+    ],
+    "region": "NL"
+  },
+  {
+    "title": "Aditivní výroba ve světě: sociální rozpory při výrobě lepších humanoidů",
+    "summary": "I&#8217;m finding it more and more necessary to bring up that the additive manufacturing (AM) industry is part of the manufacturing sector. You&#8217;d think this wouldn&#8217;t be so hard to...",
+    "image": "https://3dprint.com/wp-content/uploads/2026/12/digit-design-997x1024.webp",
+    "source": "3DPrint.com | Additive Manufacturing Business",
+    "published": "2026-12-08T08:00:24+00:00",
+    "url": "https://3dprint.com/338253/am-in-the-world-the-social-contradictions-of-building-better-humanoids/",
+    "forced_tags": [],
+    "title_en": "AM in the World: the Social Contradictions of Building Better Humanoids",
+    "summary_bullets_en": [
+      "The article discusses the additive manufacturing (AM) industry as an integral part of the broader manufacturing sector.",
+      "The author notes the growing need to emphasize this connection.",
+      "The piece explores the social contradictions involved in building better humanoid robots in the context of AM."
+    ],
+    "summary_bullets_cs": [
+      "Článek se zamýšlí nad postavením odvětví aditivní výroby jako součásti širšího výrobního sektoru.",
+      "Autor upozorňuje na rostoucí potřebu tuto souvislost zdůrazňovat.",
+      "Téma se věnuje sociálním rozporům spojeným s výrobou lepších humanoidních robotů v kontextu aditivní výroby."
+    ],
+    "tags": [
+      "Additive Manufacturing",
+      "Robotics",
+      "Industry"
+    ],
+    "region": "WORLD"
+  },
+  {
+    "title": "Pero pro 3D biotisk by jednoho dne mohlo pomoci chirurgům při rekonstrukci kostí",
+    "summary": "Researchers in South Korea are developing a handheld device that could one day 3D print living cells directly into an injured bone. Instead of preparing biological materials in a lab...",
+    "image": "https://3dprint.com/wp-content/uploads/2026/12/1-s2.0-S1385894726100527-ga1_lrg.jpg",
+    "source": "3DPrint.com | Additive Manufacturing Business",
+    "published": "2026-12-08T07:00:18+00:00",
+    "url": "https://3dprint.com/338235/a-3d-bioprinting-pen-could-one-day-help-surgeons-rebuild-bone/",
+    "forced_tags": [],
+    "title_en": "A 3D Bioprinting Pen Could One Day Help Surgeons Rebuild Bone",
+    "summary_bullets_en": [
+      "Researchers in South Korea are developing a handheld 3D bioprinting device.",
+      "The device could one day 3D print living cells directly into an injured bone.",
+      "This approach aims to avoid preparing biological materials in a lab beforehand."
+    ],
+    "summary_bullets_cs": [
+      "Výzkumníci v Jižní Koreji vyvíjejí ruční zařízení pro 3D biotisk.",
+      "Zařízení by jednoho dne mohlo tisknout živé buňky přímo do poraněné kosti.",
+      "Tento přístup má nahradit nutnost připravovat biologické materiály předem v laboratoři."
+    ],
+    "tags": [
+      "Hardware",
+      "Bioprinting",
+      "Healthcare"
+    ],
+    "region": "KR"
+  },
+  {
     "title": "ETH Zurich zkoumá výrobu stavebních materiálů pomocí bakterií a 3D tisku",
     "summary": "Researchers at ETH Zurich use bacteria to bind sand particles and fabricate structures using 3D printing and robotics.",
     "image": "https://www.3dnatives.com/en/wp-content/uploads/sites/2/2026/12/eth-zurich-bacteria-Cover-cover-version.jpg",
