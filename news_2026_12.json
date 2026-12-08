@@ -1,5 +1,184 @@
 [
   {
+    "title": "Kampaň SnowPod na Kickstarteru byla spuštěna",
+    "summary": "Desktop SLM metal 3D printer available to backers from just $5299",
+    "image": "https://substack-post-media.s3.amazonaws.com/public/images/e9f00342-94d2-4fc7-916e-022fe40f7317_700x501.jpeg",
+    "source": "The 3D Printing Journal",
+    "published": "2026-12-08T15:15:41+00:00",
+    "url": "https://www.3dprintingjournal.com/p/snowpod-kickstarter-campaign-is-now",
+    "forced_tags": [],
+    "title_en": "SnowPod Kickstarter campaign is now live",
+    "summary_bullets_en": [
+      "The Kickstarter campaign for SnowPod is now live.",
+      "SnowPod is a desktop SLM metal 3D printer.",
+      "The printer is available to backers starting at $5299."
+    ],
+    "summary_bullets_cs": [
+      "Kampaň pro projekt SnowPod na platformě Kickstarter byla spuštěna.",
+      "SnowPod je stolní kovová 3D tiskárna využívající technologii SLM.",
+      "Pro podporovatele je tiskárna dostupná od 5 299 dolarů."
+    ],
+    "tags": [
+      "Hardware",
+      "SnowPod"
+    ],
+    "region": "WORLD"
+  },
+  {
+    "title": "Chystaná 3D tiskárna X Ultra od ELEGOO",
+    "summary": "<a href=\"https://feeds.fabbaloo.com/~/976205021/0/fabbaloo/default~ELEGOOs-Upcoming-X-Ultra-D-Printer\" rel=\"nofollow\" title=\"ELEGOO&#8217;s Upcoming X Ultra 3D Printer\"><img alt=\"\" class=\"webfeedsFeaturedVisual wp-post-image\" src=\"https://www.fabbaloo.com/wp-content/uploads/2026/12/elegoo-centauri-x-ultra-cover-1.jpeg\" style=\"height: auto !important; width: 100%; float: left; margin-right: 5px;\" width=\"750\" /></a><p>ELEGOO has a new desktop FFF 3D printer coming out soon: the Centauri X Ultra.</p>\n<p>The post <a href=\"https://feeds.fabbaloo.com/~/976205021/0/fabbaloo/default~ELEGOOs-Upcoming-X-Ultra-D-Printer\" rel=\"nofollow\">ELEGOO&#8217;s Upcoming X Ultra 3D Printer</a> appeared on <a href=\"https://www.fabbaloo.com\" rel=\"nofollow\">Fabbaloo</a>.</p>",
+    "image": "https://www.fabbaloo.com/wp-content/uploads/2026/12/elegoo-centauri-x-ultra-cover-1.jpeg",
+    "source": "Fabbaloo",
+    "published": "2026-12-08T15:05:00+00:00",
+    "url": "https://feeds.fabbaloo.com/~/976205021/0/fabbaloo/default~ELEGOOs-Upcoming-X-Ultra-D-Printer",
+    "forced_tags": [],
+    "title_en": "ELEGOO’s Upcoming X Ultra 3D Printer",
+    "summary_bullets_en": [
+      "ELEGOO is preparing to launch a new desktop 3D printer soon.",
+      "The upcoming model is named the Centauri X Ultra.",
+      "The device utilizes FFF technology."
+    ],
+    "summary_bullets_cs": [
+      "Společnost ELEGOO brzy uvede na trh novou stolní 3D tiskárnu.",
+      "Nový model nese označení Centauri X Ultra.",
+      "Zařízení využívá technologii FFF."
+    ],
+    "tags": [
+      "Hardware",
+      "ELEGOO"
+    ],
+    "region": "WORLD"
+  },
+  {
+    "title": "AIRBUS Développement podporuje společnost Verne Advanced Manufacturing při vývoji vlastní technologie 3D tisku SLS",
+    "summary": "Verne AM’s technology suite combines proprietary in-house software with an SLS 3D printing technology designed for high-performance materials.",
+    "image": "https://storage.ghost.io/c/f0/da/f0da4f6a-82b1-46cf-ab14-3cc5e6b2d473/content/images/2026/12/verne_am_luneburg_printing_sls.jpg",
+    "source": "TCT Magazine",
+    "published": "2026-12-08T15:01:09+00:00",
+    "url": "https://www.tctmagazine.com/airbus-developpement-supporting-verne-advanced-manufacturings-development-of-proprietary-sls-3d-printing-technology/",
+    "forced_tags": [],
+    "title_en": "AIRBUS Développement supporting Verne Advanced Manufacturing's development of proprietary SLS 3D printing technology",
+    "summary_bullets_en": [
+      "AIRBUS Développement is supporting Verne Advanced Manufacturing in developing its proprietary SLS 3D printing technology.",
+      "Verne AM's technology suite combines proprietary in-house software with SLS 3D printing technology.",
+      "The SLS 3D printing technology is designed for high-performance materials."
+    ],
+    "summary_bullets_cs": [
+      "Společnost AIRBUS Développement podporuje firmu Verne Advanced Manufacturing při vývoji vlastní technologie 3D tisku SLS.",
+      "Technologický balíček společnosti Verne AM kombinuje vlastní interní software s technologií selektivního laserového spékání (SLS).",
+      "Tato technologie 3D tisku SLS je navržena pro práci s vysoce výkonnými materiály."
+    ],
+    "tags": [
+      "Hardware",
+      "Software",
+      "Material",
+      "Airbus Développement",
+      "Verne Advanced Manufacturing"
+    ],
+    "region": "EUROPE"
+  },
+  {
+    "title": "LEGO přidává další 3D tištěný díl do své nové stavebnice Clock Tower",
+    "summary": "LEGO is finding more ways to bring 3D printing into its toys. The Danish company unveiled its new LEGO Icons Clock Tower, a 3,264-piece set celebrating 20 years of its...",
+    "image": "https://3dprint.com/wp-content/uploads/2026/12/11391_Working-Clock-Feature-scaled.png",
+    "source": "3DPrint.com | Additive Manufacturing Business",
+    "published": "2026-12-08T13:30:03+00:00",
+    "url": "https://3dprint.com/338294/lego-adds-another-3d-printed-part-to-its-new-clock-tower-set/",
+    "forced_tags": [],
+    "title_en": "LEGO Adds Another 3D Printed Part to Its New Clock Tower Set",
+    "summary_bullets_en": [
+      "LEGO is finding new ways to incorporate 3D printing into its toys.",
+      "The Danish company unveiled the new LEGO Icons Clock Tower set.",
+      "The 3,264-piece set features another 3D printed part."
+    ],
+    "summary_bullets_cs": [
+      "Společnost LEGO rozšiřuje využití 3D tisku ve svých hračkách.",
+      "Dánská firma představila novou stavebnici LEGO Icons Clock Tower.",
+      "Sada obsahuje 3 264 dílků a její součástí je nový 3D tištěný díl."
+    ],
+    "tags": [
+      "LEGO",
+      "Additive Manufacturing",
+      "Consumer Goods"
+    ],
+    "region": "WORLD"
+  },
+  {
+    "title": "Plánovač pro WAAM mění prodlevy při chlazení ve výrobu",
+    "summary": "<a href=\"https://feeds.fabbaloo.com/~/976195616/0/fabbaloo/default~WAAM-Scheduler-Turns-Cooling-Delays-Into-Production\" rel=\"nofollow\" title=\"WAAM Scheduler Turns Cooling Delays Into Production\"><img alt=\"Photograph of the WAAM experimental cell showing the robotic manipulator, welding torch, substrate, thermal camera, welding camera, webcam, and nozzle-cleaning station.\" class=\"webfeedsFeaturedVisual wp-post-image\" src=\"https://www.fabbaloo.com/wp-content/uploads/2026/12/research-predictive-reactive_digital_twin_for_thermal-aware_scheduling_in_multi-part_wire_arc_additive_manufacturing-headline-1-1280x823.jpg\" style=\"height: auto !important; width: 100%; float: left; margin-right: 5px;\" width=\"750\" /></a><p>ETH Zurich researchers have demonstrated a WAAM scheduler that uses one part's cooling time to keep depositing metal on another.</p>\n<p>The post <a href=\"https://feeds.fabbaloo.com/~/976195616/0/fabbaloo/default~WAAM-Scheduler-Turns-Cooling-Delays-Into-Production\" rel=\"nofollow\">WAAM Scheduler Turns Cooling Delays Into Production</a> appeared on <a href=\"https://www.fabbaloo.com\" rel=\"nofollow\">Fabbaloo</a>.</p>",
+    "image": "https://www.fabbaloo.com/wp-content/uploads/2026/12/research-predictive-reactive_digital_twin_for_thermal-aware_scheduling_in_multi-part_wire_arc_additive_manufacturing-headline-1-1280x823.jpg",
+    "source": "Fabbaloo",
+    "published": "2026-12-08T13:02:00+00:00",
+    "url": "https://feeds.fabbaloo.com/~/976195616/0/fabbaloo/default~WAAM-Scheduler-Turns-Cooling-Delays-Into-Production",
+    "forced_tags": [],
+    "title_en": "WAAM Scheduler Turns Cooling Delays Into Production",
+    "summary_bullets_en": [
+      "Researchers at ETH Zurich have demonstrated a scheduler for WAAM technology.",
+      "The system uses the cooling time of one part to keep depositing metal onto another part.",
+      "This approach turns necessary cooling delays into productive manufacturing time."
+    ],
+    "summary_bullets_cs": [
+      "Výzkumníci z ETH Zurich představili plánovač pro technologii WAAM.",
+      "Systém využívá čas potřebný k chlazení jednoho dílu k nanášení kovu na jiný díl.",
+      "Tímto způsobem mění nutné prodlevy při chlazení v aktivní výrobní čas."
+    ],
+    "tags": [
+      "Software",
+      "ETH Zurich"
+    ],
+    "region": "CH"
+  },
+  {
+    "title": "Mosquito Dreams, 7. díl: Eugene Stoner a Springfield",
+    "summary": "Through tracing modern composites from Thonet Chairs to the DeHaviland Mosquito and Spruce Goose, we arrive at the inventors of Duramold, a phenolic fabric composite material made by Fairchild. The...",
+    "image": "https://3dprint.com/wp-content/uploads/2026/09/48909993496_206a838c91_c.jpg",
+    "source": "3DPrint.com | Additive Manufacturing Business",
+    "published": "2026-12-08T13:00:17+00:00",
+    "url": "https://3dprint.com/333121/mosquito-dreams-part-7-eugene-stoner-springfield/",
+    "forced_tags": [],
+    "title_en": "Mosquito Dreams Part 7: Eugene Stoner & Springfield",
+    "summary_bullets_en": [
+      "Traces the history of modern composites from Thonet Chairs to the DeHaviland Mosquito and Spruce Goose.",
+      "Focuses on the inventors of Duramold, a phenolic fabric composite material made by Fairchild.",
+      "Connects the historical development of composite materials to Eugene Stoner and Springfield."
+    ],
+    "summary_bullets_cs": [
+      "Sleduje historii moderních kompozitních materiálů od židlí Thonet přes letouny DeHaviland Mosquito až po Spruce Goose.",
+      "Zaměřuje se na vynálezce materiálu Duramold, fenolového textilního kompozitu vyráběného společností Fairchild.",
+      "Propojuje historický vývoj kompozitních materiálů s Eugenem Stonerem a Springfieldem."
+    ],
+    "tags": [
+      "Material",
+      "Fairchild"
+    ],
+    "region": "US"
+  },
+  {
+    "title": "Oceněná židle Kino od společnosti Decibel staví 3D tisk v New Jersey do centra pozornosti",
+    "summary": "<a href=\"https://feeds.fabbaloo.com/~/976189043/0/fabbaloo/default~Decibels-AwardWinning-Kino-Chair-Puts-New-Jersey-D-Printing-in-the-Spotlight\" rel=\"nofollow\" title=\"Decibel&#8217;s Award-Winning Kino Chair Puts New Jersey 3D Printing in the Spotlight\"><img alt=\"\" class=\"webfeedsFeaturedVisual wp-post-image\" src=\"https://www.fabbaloo.com/wp-content/uploads/2026/12/Filename-_602.jpg\" style=\"height: auto !important; width: 100%; float: left; margin-right: 5px;\" width=\"561\" /></a><p>Charles R. Goulding and Andressa Bonafe spotlight Decibel’s award-winning Kino Chair, showing how robotic 3D printing is transforming furniture design, architectural fabrication, and New Jersey’s advanced manufacturing landscape.</p>\n<p>The post <a href=\"https://feeds.fabbaloo.com/~/976189043/0/fabbaloo/default~Decibels-AwardWinning-Kino-Chair-Puts-New-Jersey-D-Printing-in-the-Spotlight\" rel=\"nofollow\">Decibel&#8217;s Award-Winning Kino Chair Puts New Jersey 3D Printing in the Spotlight</a> appeared on <a href=\"https://www.fabbaloo.com\" rel=\"nofollow\">Fabbaloo</a>.</p>",
+    "image": "https://www.fabbaloo.com/wp-content/uploads/2026/12/Filename-_602.jpg",
+    "source": "Fabbaloo",
+    "published": "2026-12-08T11:06:00+00:00",
+    "url": "https://feeds.fabbaloo.com/~/976189043/0/fabbaloo/default~Decibels-AwardWinning-Kino-Chair-Puts-New-Jersey-D-Printing-in-the-Spotlight",
+    "forced_tags": [],
+    "title_en": "Decibel’s Award-Winning Kino Chair Puts New Jersey 3D Printing in the Spotlight",
+    "summary_bullets_en": [
+      "The article spotlights Decibel’s award-winning Kino Chair.",
+      "It shows how robotic 3D printing is transforming furniture design and architectural fabrication.",
+      "It highlights the impact on New Jersey’s advanced manufacturing landscape."
+    ],
+    "summary_bullets_cs": [
+      "Článek představuje oceněnou židli Kino od společnosti Decibel.",
+      "Ukazuje, jak robotický 3D tisk proměňuje design nábytku a architektonickou výrobu.",
+      "Poukazuje na rozvoj pokročilé výroby v americkém státě New Jersey."
+    ],
+    "tags": [
+      "Hardware",
+      "Decibel"
+    ],
+    "region": "US"
+  },
+  {
     "title": "QUICKSURFACE AI zkracuje čas potřebný k převodu dat z 3D skenování na plně upravitelné CAD modely",
     "summary": "QUICKSURFACE AI combines artificial intelligence with advanced scan-to-CAD technology to significantly reduce repetitive modelling tasks, while retaining control over geometry, accuracy, and design decisions.",
     "image": "https://storage.ghost.io/c/f0/da/f0da4f6a-82b1-46cf-ab14-3cc5e6b2d473/content/images/2026/12/QUICKSURFACE.jpg",
