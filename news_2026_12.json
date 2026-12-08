@@ -1,5 +1,56 @@
 [
   {
+    "title": "V registracích FCC se objevily tři nové produkty",
+    "summary": "<a href=\"https://feeds.fabbaloo.com/~/976222403/0/fabbaloo/default~Three-New-Products-Appear-in-FCC-Registrations\" rel=\"nofollow\" title=\"Three New Products Appear in FCC Registrations\"><img alt=\"\" class=\"webfeedsFeaturedVisual wp-post-image\" src=\"https://www.fabbaloo.com/wp-content/uploads/2026/12/snapmaker-unknown-cover.jpg\" style=\"height: auto !important; width: 100%; float: left; margin-right: 5px;\" width=\"750\" /></a><p>Three new 3D devices appeared on the FCC registration list this week.</p>\n<p>The post <a href=\"https://feeds.fabbaloo.com/~/976222403/0/fabbaloo/default~Three-New-Products-Appear-in-FCC-Registrations\" rel=\"nofollow\">Three New Products Appear in FCC Registrations</a> appeared on <a href=\"https://www.fabbaloo.com\" rel=\"nofollow\">Fabbaloo</a>.</p>",
+    "image": "https://www.fabbaloo.com/wp-content/uploads/2026/12/snapmaker-unknown-cover.jpg",
+    "source": "Fabbaloo",
+    "published": "2026-12-08T16:57:57+00:00",
+    "url": "https://feeds.fabbaloo.com/~/976222403/0/fabbaloo/default~Three-New-Products-Appear-in-FCC-Registrations",
+    "forced_tags": [],
+    "title_en": "Three New Products Appear in FCC Registrations",
+    "summary_bullets_en": [
+      "Three new 3D devices appeared on the FCC registration list this week.",
+      "The news was reported by Fabbaloo.",
+      "The provided summary does not specify the exact names or manufacturers of the products."
+    ],
+    "summary_bullets_cs": [
+      "Na seznamu registrací FCC se tento týden objevila tři nová 3D zařízení.",
+      "Informaci přinesl odborný portál Fabbaloo.",
+      "Poskytnutý souhrn neuvádí konkrétní názvy ani výrobce těchto produktů."
+    ],
+    "tags": [
+      "Hardware"
+    ],
+    "region": "US"
+  },
+  {
+    "title": "nurb vydává bezplatnou aplikaci pro iPhone a iPad pro navrhování dílů pro 3D tisk prostřednictvím AI chatu",
+    "summary": "nurb has released version 1.2.0 of its free iPhone and iPad app, which lets users request 3D printable parts from an AI agent by typing, dictating or sending a photo, then view the result in 3D. The app works as a companion to the nurb desktop application. The Mac handles the design work, the phone [&#8230;]",
+    "image": "https://3dprintingindustry.com/app/uploads/2026/12/Captura-de-pantalla-2026-12-07-a-las-4.26.55-p.m.jpg",
+    "source": "3D Printing Industry",
+    "published": "2026-12-08T16:26:37+00:00",
+    "url": "https://3dprintingindustry.com/news/nurb-releases-free-iphone-and-ipad-app-for-designing-3d-printable-parts-through-ai-chat-257777/",
+    "forced_tags": [],
+    "title_en": "nurb Releases Free iPhone and iPad App for Designing 3D Printable Parts Through AI Chat",
+    "summary_bullets_en": [
+      "nurb has released version 1.2.0 of its free app for iPhone and iPad.",
+      "Users can request 3D printable parts from an AI agent by typing, dictating, or sending a photo.",
+      "The app allows users to view the generated results in 3D.",
+      "It functions as a companion to the nurb desktop application, where the Mac handles the design work."
+    ],
+    "summary_bullets_cs": [
+      "Společnost nurb vydala bezplatnou aplikaci pro iPhone a iPad ve verzi 1.2.0.",
+      "Uživatelé mohou zadávat požadavky na díly pro 3D tisk AI agentovi psaním, diktováním nebo odesláním fotografie.",
+      "Aplikace umožňuje prohlížet výsledné modely ve 3D.",
+      "Funguje jako doplněk ke stolní aplikaci nurb, přičemž samotný návrh zpracovává Mac."
+    ],
+    "tags": [
+      "Software",
+      "nurb"
+    ],
+    "region": "WORLD"
+  },
+  {
     "title": "Kampaň SnowPod na Kickstarteru byla spuštěna",
     "summary": "Desktop SLM metal 3D printer available to backers from just $5299",
     "image": "https://substack-post-media.s3.amazonaws.com/public/images/e9f00342-94d2-4fc7-916e-022fe40f7317_700x501.jpeg",
