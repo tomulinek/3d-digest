@@ -1,5 +1,316 @@
 [
   {
+    "title": "3YOURMIND přesouvá své americké sídlo do Miami na Floridě",
+    "summary": "Florida is said to represent a 'major growth market' for 3YOURMIND, thanks to its 'dense concentration of defence, aerospace, and commercial operators' and an influx of technology and venture investment.",
+    "image": "https://storage.ghost.io/c/f0/da/f0da4f6a-82b1-46cf-ab14-3cc5e6b2d473/content/images/2026/12/image--64-.png",
+    "source": "TCT Magazine",
+    "published": "2026-12-10T15:15:27+00:00",
+    "url": "https://www.tctmagazine.com/3yourmind-moves-us-headquarters-to-miami-florida/",
+    "forced_tags": [],
+    "title_en": "3YOURMIND moves US headquarters to Miami, Florida",
+    "summary_bullets_en": [
+      "3YOURMIND is relocating its US headquarters to Miami, Florida.",
+      "Florida represents a major growth market for the company.",
+      "The region offers a dense concentration of defence, aerospace, and commercial operators alongside an influx of technology and venture investment."
+    ],
+    "summary_bullets_cs": [
+      "Společnost 3YOURMIND přesouvá své americké ústředí do Miami na Floridě.",
+      "Florida představuje pro firmu významný růstový trh.",
+      "Důvodem je vysoká koncentrace obranných, leteckých a komerčních provozovatelů a příliv technologických a rizikových investic."
+    ],
+    "tags": [
+      "Software",
+      "3YOURMIND"
+    ],
+    "region": "US"
+  },
+  {
+    "title": "BMF uvádí vysokoteplotní pryskyřici HT300",
+    "summary": "The HT300 resin is available for use with the microArch S140, S240, S350, D1025, and S150 Series printers.",
+    "image": "https://storage.ghost.io/c/f0/da/f0da4f6a-82b1-46cf-ab14-3cc5e6b2d473/content/images/2026/12/A-micro-precision-Z-axis-connector--illustrating-a-potential-application-for-BMF---s-HT300-heat-resistant-resin-in-electronics-assembly..jpg",
+    "source": "TCT Magazine",
+    "published": "2026-12-10T15:09:32+00:00",
+    "url": "https://www.tctmagazine.com/bmf-launches-ht300-high-temperature-resin/",
+    "forced_tags": [],
+    "title_en": "BMF launches HT300 high-temperature resin",
+    "summary_bullets_en": [
+      "BMF has launched the new HT300 high-temperature resin.",
+      "The material is designed for use with microArch printers.",
+      "It is compatible with the S140, S240, S350, D1025, and S150 Series models."
+    ],
+    "summary_bullets_cs": [
+      "Společnost BMF představila novou vysokoteplotní pryskyřici HT300.",
+      "Materiál je určen pro použití s 3D tiskárnami řady microArch.",
+      "Pryskyřice je kompatibilní s modely S140, S240, S350, D1025 a řadou S150."
+    ],
+    "tags": [
+      "Material",
+      "BMF"
+    ],
+    "region": "WORLD"
+  },
+  {
+    "title": "Kompletní systém třídění 3D výtisků od AM-Flow",
+    "summary": "<a href=\"https://feeds.fabbaloo.com/~/976508321/0/fabbaloo/default~AMFlows-Complete-D-Print-Sorting-System\" rel=\"nofollow\" title=\"AM-Flow&#8217;s Complete 3D Print Sorting System\"><img alt=\"\" class=\"webfeedsFeaturedVisual wp-post-image\" src=\"https://www.fabbaloo.com/wp-content/uploads/2026/12/am-flow-fn-cover-1.jpeg\" style=\"height: auto !important; width: 100%; float: left; margin-right: 5px;\" width=\"750\" /></a><p>We had a chat with the friendly folks at AM Flow, and saw their latest implementation.</p>\n<p>The post <a href=\"https://feeds.fabbaloo.com/~/976508321/0/fabbaloo/default~AMFlows-Complete-D-Print-Sorting-System\" rel=\"nofollow\">AM-Flow&#8217;s Complete 3D Print Sorting System</a> appeared on <a href=\"https://www.fabbaloo.com\" rel=\"nofollow\">Fabbaloo</a>.</p>",
+    "image": "https://www.fabbaloo.com/wp-content/uploads/2026/12/am-flow-fn-cover-1.jpeg",
+    "source": "Fabbaloo",
+    "published": "2026-12-10T15:02:00+00:00",
+    "url": "https://feeds.fabbaloo.com/~/976508321/0/fabbaloo/default~AMFlows-Complete-D-Print-Sorting-System",
+    "forced_tags": [],
+    "title_en": "AM-Flow’s Complete 3D Print Sorting System",
+    "summary_bullets_en": [
+      "Fabbaloo spoke with representatives from AM-Flow.",
+      "The company showcased its latest implementation of a complete 3D print sorting system.",
+      "The post originally appeared on Fabbaloo."
+    ],
+    "summary_bullets_cs": [
+      "Redakce portálu Fabbaloo hovořila se zástupci společnosti AM-Flow.",
+      "Firma předvedla svou nejnovější implementaci kompletního systému pro třídění 3D výtisků.",
+      "Zpráva byla původně zveřejněna na webu Fabbaloo."
+    ],
+    "tags": [
+      "Hardware",
+      "AM-Flow"
+    ],
+    "region": "NL"
+  },
+  {
+    "title": "Software pro 3D chirurgickou vizualizaci CustoMED získal schválení FDA 510(k)",
+    "summary": "The software has been designed to enable patient-specific instrument (PSI) designs to be visualised, reviewed, and approved between surgeons and 3D labs. It is now set to be commercialised in the United States.",
+    "image": "https://storage.ghost.io/c/f0/da/f0da4f6a-82b1-46cf-ab14-3cc5e6b2d473/content/images/2026/12/shoulder-illustration-copy-1.png",
+    "source": "TCT Magazine",
+    "published": "2026-12-10T14:36:51+00:00",
+    "url": "https://www.tctmagazine.com/customed-3d-surgical-visualisation-software-receives-fda-510-k-clearance/",
+    "forced_tags": [],
+    "title_en": "CustoMED 3D surgical visualisation software receives FDA 510(k) clearance",
+    "summary_bullets_en": [
+      "CustoMED's 3D surgical visualisation software has received FDA 510(k) clearance.",
+      "The software enables visualisation, review, and approval of patient-specific instrument (PSI) designs.",
+      "It is designed to facilitate collaboration between surgeons and 3D labs.",
+      "Following the clearance, the software is set to be commercialised in the United States."
+    ],
+    "summary_bullets_cs": [
+      "Software pro 3D chirurgickou vizualizaci od společnosti CustoMED získal schválení FDA 510(k).",
+      "Nástroj umožňuje vizualizaci, kontrolu a schvalování návrhů nástrojů na míru pacientovi (PSI).",
+      "Software je navržen pro spolupráci mezi chirurgy a 3D laboratořemi.",
+      "Po získání schválení je připraven ke komercializaci ve Spojených státech."
+    ],
+    "tags": [
+      "Software",
+      "CustoMED"
+    ],
+    "region": "US"
+  },
+  {
+    "title": "TCT Asia 2027: Propojte své podnikání v aditivní výrobě s rychle rostoucím výrobním trhem",
+    "summary": "Additive manufacturing is moving beyond prototyping and into a wider range of production environments. Across aerospace, healthcare, automotive and consumer electronics, manufacturers are exploring how 3D printing can support complex...",
+    "image": "https://3dprint.com/wp-content/uploads/2026/12/images.jpeg",
+    "source": "3DPrint.com | Additive Manufacturing Business",
+    "published": "2026-12-10T14:00:48+00:00",
+    "url": "https://3dprint.com/338413/tct-asia-2027-connect-your-am-business-with-the-fast-growing-manufacturing-market/",
+    "forced_tags": [],
+    "title_en": "TCT Asia 2027: Connect Your AM Business with the Fast Growing Manufacturing Market",
+    "summary_bullets_en": [
+      "Additive manufacturing is expanding beyond prototyping into broader production environments.",
+      "Manufacturers in aerospace, healthcare, automotive, and consumer electronics are exploring 3D printing applications.",
+      "TCT Asia 2027 aims to connect additive manufacturing businesses with a fast-growing manufacturing market."
+    ],
+    "summary_bullets_cs": [
+      "Aditivní výroba se posouvá od prototypování do širšího spektra výrobních prostředí.",
+      "Výrobci v letectví, zdravotnictví, automobilovém průmyslu a spotřební elektronice zkoumají možnosti 3D tisku.",
+      "Veletrh TCT Asia 2027 propojuje firmy z oblasti aditivní výroby s rychle rostoucím výrobním trhem."
+    ],
+    "tags": [
+      "Services",
+      "TCT Asia"
+    ],
+    "region": "ASIA"
+  },
+  {
+    "title": "Zlomové momenty aditivní výroby #10: Formlabs přináší stolní SLA",
+    "summary": "After raising more than $3 million via Kickstarter, Formlabs launches its desktop SLA offering.",
+    "image": "https://storage.ghost.io/c/f0/da/f0da4f6a-82b1-46cf-ab14-3cc5e6b2d473/content/images/2026/12/AM---s-Defining-Moments--6-.png",
+    "source": "TCT Magazine",
+    "published": "2026-12-10T13:33:22+00:00",
+    "url": "https://www.tctmagazine.com/ams-defining-moments-10-formlabs-brings-sla-to-the-desktop/",
+    "forced_tags": [],
+    "title_en": "AM's Defining Moments #10: Formlabs brings SLA to the desktop",
+    "summary_bullets_en": [
+      "Formlabs launched its desktop SLA offering.",
+      "The launch followed a successful Kickstarter campaign.",
+      "The campaign raised more than $3 million.",
+      "The article is the tenth installment in the AM's Defining Moments series."
+    ],
+    "summary_bullets_cs": [
+      "Společnost Formlabs uvedla na trh své stolní SLA řešení.",
+      "Uvedení produktu následovalo po úspěšné kampani na platformě Kickstarter.",
+      "Kampaň vynesla více než 3 miliony dolarů.",
+      "Článek je desátým dílem série o zlomových momentech aditivní výroby."
+    ],
+    "tags": [
+      "Hardware",
+      "Formlabs",
+      "SLA"
+    ],
+    "region": "WORLD"
+  },
+  {
+    "title": "RECENZE: SUNLU a INSLOGIC FilaDC i10 udrží deset cívek připravených k tisku bez zahřívání",
+    "summary": "In this review we take a deeper look at the FilaDC i10, a ten-spool filament dehumidifying cabinet developed jointly by SUNLU and INSLOGIC. The i10 provides a novel approach, rather than heating filament like a conventional dryer, the i10 circulates air inside a sealed cabinet through a molecular sieve desiccant that captures moisture at room [&#8230;]",
+    "image": "https://3dprintingindustry.com/app/uploads/2026/12/machine-scaled.jpg",
+    "source": "3D Printing Industry",
+    "published": "2026-12-10T13:31:10+00:00",
+    "url": "https://3dprintingindustry.com/news/review-sunlu-and-inslogic-filadc-i10-keeps-ten-spools-print-ready-without-heat-290204/",
+    "forced_tags": [],
+    "title_en": "REVIEW: SUNLU and INSLOGIC FilaDC i10 Keeps Ten Spools Print-Ready Without Heat",
+    "summary_bullets_en": [
+      "Review of the FilaDC i10, a ten-spool filament dehumidifying cabinet developed jointly by SUNLU and INSLOGIC.",
+      "Unlike conventional dryers, the cabinet does not heat the filament.",
+      "It circulates air inside a sealed cabinet through a molecular sieve desiccant that captures moisture at room temperature."
+    ],
+    "summary_bullets_cs": [
+      "Recenze odvlhčovací skříně FilaDC i10 pro deset cívek tiskové struny, kterou společně vyvinuly společnosti SUNLU a INSLOGIC.",
+      "Na rozdíl od běžných sušiček skříň filament nezahřívá.",
+      "Vzduch v uzavřené skříni cirkuluje přes molekulární síto, které pohlcuje vlhkost při pokojové teplotě."
+    ],
+    "tags": [
+      "Hardware",
+      "SUNLU",
+      "INSLOGIC"
+    ],
+    "region": "WORLD"
+  },
+  {
+    "title": "Austrálie podporuje 3D tisk pro munici grantem ve výši 10 milionů dolarů",
+    "summary": "Australia&#8217;s Queensland state government has given NIOA a $10 million (A$15 million) grant. NIOA is an Aussie politician-friendly munitions firm that produces 155 mm artillery shells, and is maybe best...",
+    "image": "https://3dprint.com/wp-content/uploads/2026/12/rhein2.jpeg",
+    "source": "3DPrint.com | Additive Manufacturing Business",
+    "published": "2026-12-10T13:30:12+00:00",
+    "url": "https://3dprint.com/338092/australia-boosts-3d-printing-for-munitions-with-10-million-grant/",
+    "forced_tags": [],
+    "title_en": "Australia Boosts 3D Printing for Munitions With $10 Million Grant",
+    "summary_bullets_en": [
+      "The Queensland state government in Australia awarded a $10 million (A$15 million) grant to NIOA.",
+      "The funding aims to boost 3D printing for munitions.",
+      "NIOA is an Australian munitions company that produces 155 mm artillery shells."
+    ],
+    "summary_bullets_cs": [
+      "Vláda australského státu Queensland udělila společnosti NIOA grant ve výši 10 milionů USD (15 milionů AUD).",
+      "Financování má podpořit 3D tisk pro výrobu munice.",
+      "NIOA je australská zbrojní firma, která vyrábí 155mm dělostřelecké granáty."
+    ],
+    "tags": [
+      "Defense",
+      "Investment",
+      "NIOA"
+    ],
+    "region": "AU"
+  },
+  {
+    "title": "Pevnější díly díky tepelnému záření od Orion",
+    "summary": "<a href=\"https://feeds.fabbaloo.com/~/976498193/0/fabbaloo/default~Stronger-Parts-with-Orions-Thermal-Radiation\" rel=\"nofollow\" title=\"Stronger Parts with Orion&#8217;s Thermal Radiation\"><img alt=\"\" class=\"webfeedsFeaturedVisual wp-post-image\" src=\"https://www.fabbaloo.com/wp-content/uploads/2026/12/orion-thr-cover-1.jpeg\" style=\"height: auto !important; width: 100%; float: left; margin-right: 5px;\" width=\"750\" /></a><p>Orion AM has taken a very different approach to heating parts during 3D printing.</p>\n<p>The post <a href=\"https://feeds.fabbaloo.com/~/976498193/0/fabbaloo/default~Stronger-Parts-with-Orions-Thermal-Radiation\" rel=\"nofollow\">Stronger Parts with Orion&#8217;s Thermal Radiation</a> appeared on <a href=\"https://www.fabbaloo.com\" rel=\"nofollow\">Fabbaloo</a>.</p>",
+    "image": "https://www.fabbaloo.com/wp-content/uploads/2026/12/orion-thr-cover-1.jpeg",
+    "source": "Fabbaloo",
+    "published": "2026-12-10T13:05:00+00:00",
+    "url": "https://feeds.fabbaloo.com/~/976498193/0/fabbaloo/default~Stronger-Parts-with-Orions-Thermal-Radiation",
+    "forced_tags": [],
+    "title_en": "Stronger Parts with Orion’s Thermal Radiation",
+    "summary_bullets_en": [
+      "Orion AM has adopted a very different approach to heating parts during 3D printing.",
+      "The method utilizes thermal radiation to produce stronger parts.",
+      "The article covering this approach was published on Fabbaloo."
+    ],
+    "summary_bullets_cs": [
+      "Společnost Orion AM zvolila zcela odlišný přístup k zahřívání dílů během 3D tisku.",
+      "Nová metoda využívá tepelné záření pro dosažení vyšší pevnosti tištěných dílů.",
+      "Zprávu o tomto technologickém přístupu přinesl portál Fabbaloo."
+    ],
+    "tags": [
+      "Hardware",
+      "Orion AM"
+    ],
+    "region": "WORLD"
+  },
+  {
+    "title": "China Watch #19: Stolní kovová 3D tiskárna SnowPod vybrala na Kickstarteru přes 8,5 milionu dolarů",
+    "summary": "Plus, Bambu Lab wins a court case, while a new facility in Guangzhou is set to produce 300 million titanium phone frames annually",
+    "image": "https://substack-post-media.s3.amazonaws.com/public/images/12f90351-3451-47e1-b402-35f4f9baac9f_700x500.jpeg",
+    "source": "The 3D Printing Journal",
+    "published": "2026-12-10T13:02:50+00:00",
+    "url": "https://www.3dprintingjournal.com/p/china-watch-19-snowpod-a-desktop",
+    "forced_tags": [],
+    "title_en": "China Watch #19: SnowPod, a desktop metal 3D printer, raises over $8.5 million on Kickstarter",
+    "summary_bullets_en": [
+      "SnowPod, a desktop metal 3D printer, raised over $8.5 million on Kickstarter.",
+      "Bambu Lab won a court case.",
+      "A new facility in Guangzhou is set to produce 300 million titanium phone frames annually."
+    ],
+    "summary_bullets_cs": [
+      "Stolní kovová 3D tiskárna SnowPod vybrala na Kickstarteru přes 8,5 milionu dolarů.",
+      "Společnost Bambu Lab vyhrála soudní spor.",
+      "Nový závod v Guangzhou má ročně vyrábět 300 milionů titanových rámů pro telefony."
+    ],
+    "tags": [
+      "Hardware",
+      "SnowPod",
+      "Bambu Lab"
+    ],
+    "region": "CN"
+  },
+  {
+    "title": "Kam zapadá aditivní výroba v investičním cyklu fyzické AI?",
+    "summary": "Michael Petch at 3D Printing Industry wrote an article a couple of months back about Sifted Summit 2026, the London startup conference, and its focus on physical AI. It&#8217;s well-worth reading...",
+    "image": "https://3dprint.com/wp-content/uploads/2026/12/rmac-1440-1024722.webp",
+    "source": "3DPrint.com | Additive Manufacturing Business",
+    "published": "2026-12-10T13:00:27+00:00",
+    "url": "https://3dprint.com/338328/where-does-am-fit-into-the-physical-ai-investment-cycle/",
+    "forced_tags": [],
+    "title_en": "Where Does Additive Manufacturing Fit into the Physical AI Investment Cycle?",
+    "summary_bullets_en": [
+      "The article examines where additive manufacturing fits into the physical AI investment cycle.",
+      "It references an earlier piece by Michael Petch at 3D Printing Industry about Sifted Summit 2026.",
+      "The London startup conference placed a strong focus on physical AI."
+    ],
+    "summary_bullets_cs": [
+      "Článek se zabývá postavením aditivní výroby v investičním cyklu fyzické AI.",
+      "Odkazuje na dřívější text Michaela Petche z portálu 3D Printing Industry o konferenci Sifted Summit 2026.",
+      "Tato londýnská startupová konference se zaměřila právě na téma fyzické AI."
+    ],
+    "tags": [
+      "Investment",
+      "Physical AI",
+      "3D Printing Industry",
+      "Sifted Summit"
+    ],
+    "region": "WORLD"
+  },
+  {
+    "title": "Nový vývoj v oblasti tisku modelů živých nádorů",
+    "summary": "<a href=\"https://feeds.fabbaloo.com/~/976488194/0/fabbaloo/default~New-Developments-in-Printing-Living-Tumor-Models\" rel=\"nofollow\" title=\"New Developments in Printing Living Tumor Models\"><img alt=\"\" class=\"webfeedsFeaturedVisual wp-post-image\" src=\"https://www.fabbaloo.com/wp-content/uploads/2026/10/Filename-_523.jpg\" style=\"height: auto !important; width: 100%; float: left; margin-right: 5px;\" width=\"750\" /></a><p>Charles G. Goulding examines new developments in 3D bioprinting living tumor cells in the search for a cure.</p>\n<p>The post <a href=\"https://feeds.fabbaloo.com/~/976488194/0/fabbaloo/default~New-Developments-in-Printing-Living-Tumor-Models\" rel=\"nofollow\">New Developments in Printing Living Tumor Models</a> appeared on <a href=\"https://www.fabbaloo.com\" rel=\"nofollow\">Fabbaloo</a>.</p>",
+    "image": "https://www.fabbaloo.com/wp-content/uploads/2026/10/Filename-_523.jpg",
+    "source": "Fabbaloo",
+    "published": "2026-12-10T11:28:00+00:00",
+    "url": "https://feeds.fabbaloo.com/~/976488194/0/fabbaloo/default~New-Developments-in-Printing-Living-Tumor-Models",
+    "forced_tags": [],
+    "title_en": "New Developments in Printing Living Tumor Models",
+    "summary_bullets_en": [
+      "Charles G. Goulding examines new developments in 3D bioprinting.",
+      "The focus is on printing living tumor cells.",
+      "This research is aimed at searching for a cure."
+    ],
+    "summary_bullets_cs": [
+      "Charles G. Goulding se zabývá novým vývojem v oblasti 3D biotisku.",
+      "Zaměřuje se na tisk živých nádorových buněk.",
+      "Tento výzkum je součástí hledání léčby."
+    ],
+    "tags": [
+      "Bioprinting",
+      "Medical",
+      "Research"
+    ],
+    "region": "WORLD"
+  },
+  {
     "title": "Společnost NexusAM získala 4,6 milionu dolarů před komerčním spuštěním vlastní platformy pro zajištění kvality v roce 2027",
     "summary": "The company's AI-powered product has been developed to enable real-time defect detection and digital inspection of metal 3D-printed parts.",
     "image": "https://storage.ghost.io/c/f0/da/f0da4f6a-82b1-46cf-ab14-3cc5e6b2d473/content/images/2026/12/Nexus_impeller-defect-labeled_1.png",
@@ -256,6 +567,35 @@
       "Metal Powder Works"
     ],
     "region": "AU"
+  },
+  {
+    "title": "Prusament PLA Ultraglow Orange LE 2026: Zářivý dárek k oslavám našeho 8. výročí",
+    "summary": "Oslavte 8. výročí Prusamentu s PLA Ultraglow Orange LE 2026. Neuvěřitelně jasným fosforeskujícím filamentem v limitované edici!",
+    "image": "https://assets.prusa3d.com/cdn-cgi/image/trim.left=0,trim.top=0,trim.width=1396,trim.height=650,width=698,height=325,fit=cover,quality=85,format=auto/https://storage.googleapis.com/prusa3d-content-prod-14e8-asset-manager-prod/b3f47475-2c9d-4bce-b0fc-f5b4221a8c6c.jpg",
+    "source": "Oznámení - 3D tiskárny Original Prusa",
+    "published": "2026-12-10T00:00:00+00:00",
+    "url": "https://blog.prusa3d.com/cs/prusament-pla-ultraglow-orange-le-2026-a-glowing-birthday-edition-to-celebrate-our-8th-anniversary/",
+    "forced_tags": [
+      "Prusa Research"
+    ],
+    "title_en": "Prusament PLA Ultraglow Orange LE 2026: A glowing gift to celebrate our 8th anniversary",
+    "summary_bullets_en": [
+      "Prusament celebrates its 8th anniversary.",
+      "A limited edition PLA Ultraglow Orange LE 2026 is released for the occasion.",
+      "The new release features an incredibly bright phosphorescent filament."
+    ],
+    "summary_bullets_cs": [
+      "Značka Prusament slaví své 8. výročí.",
+      "K oslavám výročí vychází limitovaná edice materiálu PLA Ultraglow Orange LE 2026.",
+      "Novinka představuje velmi jasnou fosforeskující tiskovou strunu."
+    ],
+    "tags": [
+      "Material",
+      "Prusament",
+      "Prusa",
+      "Prusa Research"
+    ],
+    "region": "CZ"
   },
   {
     "title": "Startup roku 2026 podle 3Dnatives: Hlasujte pro svého favorita!",
