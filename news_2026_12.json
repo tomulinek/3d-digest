@@ -1,5 +1,58 @@
 [
   {
+    "title": "Velo3D oznamuje několik aktualizací softwaru pro uživatele kovových 3D tiskáren Sapphire",
+    "summary": "Flow 8.0, Assure 4.0 and a new Print Software all come with new features and capabilities.",
+    "image": "https://storage.ghost.io/c/f0/da/f0da4f6a-82b1-46cf-ab14-3cc5e6b2d473/content/images/2026/12/assets_MS2051742_000001_Picture1_19.png",
+    "source": "TCT Magazine",
+    "published": "2026-12-14T16:41:09+00:00",
+    "url": "https://www.tctmagazine.com/velo3d-announces-several-software-updates-for-sapphire-metal-3d-printer-users/",
+    "forced_tags": [],
+    "title_en": "Velo3D announces several software updates for Sapphire metal 3D printer users",
+    "summary_bullets_en": [
+      "Velo3D has announced several software updates for users of its Sapphire metal 3D printers.",
+      "The updates include Flow 8.0 and Assure 4.0.",
+      "A new Print Software is also part of the release, bringing new features and capabilities."
+    ],
+    "summary_bullets_cs": [
+      "Společnost Velo3D oznámila několik aktualizací softwaru pro uživatele svých kovových 3D tiskáren Sapphire.",
+      "Aktualizace zahrnují verze Flow 8.0 a Assure 4.0.",
+      "Součástí vydání je také nový software Print Software, který přináší nové funkce a možnosti."
+    ],
+    "tags": [
+      "Software",
+      "Hardware",
+      "Velo3D",
+      "Sapphire"
+    ],
+    "region": "WORLD"
+  },
+  {
+    "title": "KONGSBERG nasazuje software pro zajištění kvality amsight na podporu provozu aditivní výroby kovů",
+    "summary": "KONGSBERG is said to have evaluated amsight through a six-month trial before adopting the software.",
+    "image": "https://storage.ghost.io/c/f0/da/f0da4f6a-82b1-46cf-ab14-3cc5e6b2d473/content/images/2026/12/dcc3ab89-2d1e-4c30-a85d-63c481ef8a43.png",
+    "source": "TCT Magazine",
+    "published": "2026-12-14T16:30:35+00:00",
+    "url": "https://www.tctmagazine.com/kongsberg-deploys-amsight-quality-assurance-software-to-support-metal-additive-manufacturing-operations/",
+    "forced_tags": [],
+    "title_en": "KONGSBERG deploys amsight quality assurance software to support metal additive manufacturing operations",
+    "summary_bullets_en": [
+      "KONGSBERG has deployed amsight quality assurance software.",
+      "The software is used to support KONGSBERG's metal additive manufacturing operations.",
+      "KONGSBERG evaluated amsight during a six-month trial prior to adopting it."
+    ],
+    "summary_bullets_cs": [
+      "Společnost KONGSBERG nasadila software pro zajištění kvality amsight.",
+      "Software slouží k podpoře provozu aditivní výroby kovů ve společnosti KONGSBERG.",
+      "Před přijetím softwaru jej společnost KONGSBERG hodnotila v rámci šestiměsíční zkušební lhůty."
+    ],
+    "tags": [
+      "Software",
+      "KONGSBERG",
+      "amsight"
+    ],
+    "region": "NO"
+  },
+  {
     "title": "Italský startup chce proměnit lokální 3D tiskárny v globální síť pro náhradní díly",
     "summary": "Italian startup The Genesys has launched a manufacturing network that lets companies sell the right to 3D print their spare parts, allowing local shops, businesses, and even people with desktop...",
     "image": "https://3dprint.com/wp-content/uploads/2026/12/H-dJ0LWAAAkvlz.jpg",
