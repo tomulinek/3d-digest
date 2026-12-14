@@ -1,5 +1,239 @@
 [
   {
+    "title": "Model H3.5 od Tripo AI převádí jednotlivé obrázky na 3D tisknutelné sítě připravené pro slicer",
+    "summary": "San Francisco company Tripo AI has launched H3.5, an image-to-3D foundation model that the company says produces watertight, manifold meshes that can go straight into 3D printer slicers. It aims to remove the hole-patching, surface repair and manual smoothing that AI-generated models usually need before printing. H3.5 was previewed in Tripo Studio on November 25, [&#8230;]",
+    "image": "https://3dprintingindustry.com/app/uploads/2026/12/Tripo-H3.5-1024x576.jpg",
+    "source": "3D Printing Industry",
+    "published": "2026-12-14T09:53:05+00:00",
+    "url": "https://3dprintingindustry.com/news/tripo-ais-h3-5-model-turns-single-images-into-slicer-ready-3d-printable-meshes-290243/",
+    "forced_tags": [],
+    "title_en": "Tripo AI’s H3.5 model turns single images into slicer-ready 3D printable meshes",
+    "summary_bullets_en": [
+      "San Francisco-based Tripo AI has launched H3.5, an image-to-3D foundation model.",
+      "The model produces watertight, manifold meshes that can go straight into 3D printer slicers.",
+      "It aims to eliminate hole-patching, surface repair, and manual smoothing typically needed for AI-generated models before printing.",
+      "H3.5 was previewed in Tripo Studio on November 25."
+    ],
+    "summary_bullets_cs": [
+      "Společnost Tripo AI ze San Francisca uvedla na trh základní model H3.5 pro převod obrázků na 3D objekty.",
+      "Model vytváří vodotěsné, uzavřené sítě, které lze vložit přímo do slicerů pro 3D tiskárny.",
+      "Cílem je odstranit nutnost záplatování děr, oprav povrchů a ručního vyhlazování, které modely generované umělou inteligencí před tiskem obvykle vyžadují.",
+      "Model H3.5 byl předběžně představen v prostředí Tripo Studio 25. listopadu."
+    ],
+    "tags": [
+      "Software",
+      "Tripo AI"
+    ],
+    "region": "WORLD"
+  },
+  {
+    "title": "EOS přijme v Severní Americe více než 65 nových zaměstnanců",
+    "summary": "The company is set to expand its workforce to support increased domestic machine production in line with a growing demand for its metal additive manufacturing technology.",
+    "image": "https://storage.ghost.io/c/f0/da/f0da4f6a-82b1-46cf-ab14-3cc5e6b2d473/content/images/2026/12/HR-Hiring_Image-1.jpg",
+    "source": "TCT Magazine",
+    "published": "2026-12-14T09:49:24+00:00",
+    "url": "https://www.tctmagazine.com/eos-to-add-more-than-65-new-employees-in-north-america/",
+    "forced_tags": [],
+    "title_en": "EOS to add more than 65 new employees in North America",
+    "summary_bullets_en": [
+      "EOS plans to add over 65 new employees in North America.",
+      "The workforce expansion will support increased domestic machine production.",
+      "The move responds to growing demand for its metal additive manufacturing technology."
+    ],
+    "summary_bullets_cs": [
+      "Společnost EOS rozšíří svůj tým v Severní Americe o více než 65 nových pracovníků.",
+      "Nábor má podpořit zvýšenou domácí výrobu strojů.",
+      "Rozšíření reaguje na rostoucí poptávku po technologii kovové aditivní výroby."
+    ],
+    "tags": [
+      "Hardware",
+      "EOS",
+      "Metal Additive Manufacturing"
+    ],
+    "region": "AMERICAS"
+  },
+  {
+    "title": "Proč nikdo nemá rád kovový binder jetting",
+    "summary": "Digital Metal goes bust. Metal binder jetting loses another player and has fewer and fewer supporters.",
+    "image": "https://substackcdn.com/image/fetch/$s_!lz-p!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff994b607-f878-4423-a608-86994859f9de_1536x1024.jpeg",
+    "source": "The 3D Printing Journal",
+    "published": "2026-12-14T09:01:21+00:00",
+    "url": "https://www.3dprintingjournal.com/p/why-nobody-likes-metal-binder-jetting",
+    "forced_tags": [],
+    "title_en": "Why nobody likes metal binder jetting",
+    "summary_bullets_en": [
+      "Digital Metal has gone bust.",
+      "Metal binder jetting is losing another player.",
+      "The technology has fewer and fewer supporters."
+    ],
+    "summary_bullets_cs": [
+      "Společnost Digital Metal zkrachovala.",
+      "Oblast kovového binder jettingu ztrácí dalšího hráče.",
+      "Technologie má stále méně příznivců."
+    ],
+    "tags": [
+      "Hardware",
+      "Digital Metal"
+    ],
+    "region": "WORLD"
+  },
+  {
+    "title": "Creality usiluje o patent na automatickou kontrolu první vrstvy",
+    "summary": "<a href=\"https://feeds.fabbaloo.com/~/976780319/0/fabbaloo/default~Creality-Seeks-Patent-For-Automated-First-Layer-Checks\" rel=\"nofollow\" title=\"Creality Seeks Patent For Automated First Layer Checks\"><img alt=\"\" class=\"webfeedsFeaturedVisual wp-post-image\" src=\"https://www.fabbaloo.com/wp-content/uploads/2026/12/creality-first-layer-check-cover.jpg\" style=\"height: auto !important; width: 100%; float: left; margin-right: 5px;\" width=\"750\" /></a><p>3D printers should know what its first layer looks like before printing.</p>\n<p>The post <a href=\"https://feeds.fabbaloo.com/~/976780319/0/fabbaloo/default~Creality-Seeks-Patent-For-Automated-First-Layer-Checks\" rel=\"nofollow\">Creality Seeks Patent For Automated First Layer Checks</a> appeared on <a href=\"https://www.fabbaloo.com\" rel=\"nofollow\">Fabbaloo</a>.</p>",
+    "image": "https://www.fabbaloo.com/wp-content/uploads/2026/12/creality-first-layer-check-cover.jpg",
+    "source": "Fabbaloo",
+    "published": "2026-12-14T08:28:00+00:00",
+    "url": "https://feeds.fabbaloo.com/~/976780319/0/fabbaloo/default~Creality-Seeks-Patent-For-Automated-First-Layer-Checks",
+    "forced_tags": [],
+    "title_en": "Creality Seeks Patent For Automated First Layer Checks",
+    "summary_bullets_en": [
+      "Creality is seeking a patent for automated first layer checks.",
+      "3D printers should know what their first layer looks like before printing.",
+      "The post was published on Fabbaloo."
+    ],
+    "summary_bullets_cs": [
+      "Společnost Creality usiluje o patent na automatickou kontrolu první vrstvy.",
+      "Podle článku by 3D tiskárny měly vědět, jak jejich první vrstva vypadá, ještě před zahájením tisku.",
+      "Zpráva byla zveřejněna na webu Fabbaloo."
+    ],
+    "tags": [
+      "Hardware",
+      "Software",
+      "Creality"
+    ],
+    "region": "CN"
+  },
+  {
+    "title": "Klíčové momenty aditivní výroby: Divoká karta – 200 velkoformátových 3D tištěných knih posouvá hranice SLS",
+    "summary": "As chosen by Jonathan Rowley, Additive Companion",
+    "image": "https://storage.ghost.io/c/f0/da/f0da4f6a-82b1-46cf-ab14-3cc5e6b2d473/content/images/2026/12/AM---s-Defining-Moments--9-.png",
+    "source": "TCT Magazine",
+    "published": "2026-12-14T08:00:00+00:00",
+    "url": "https://www.tctmagazine.com/am-defining-moments-wildcard-choice-200-large-scale-3d-printed-books-push-the-boundaries-of-sls/",
+    "forced_tags": [],
+    "title_en": "AM's Defining Moments: Wildcard Choice - 200 large-scale 3D-printed books push the boundaries of SLS",
+    "summary_bullets_en": [
+      "The article highlights a project involving 200 large-scale 3D-printed books.",
+      "The project pushes the boundaries of Selective Laser Sintering (SLS) technology.",
+      "This moment was selected as a wildcard choice by Jonathan Rowley from Additive Companion."
+    ],
+    "summary_bullets_cs": [
+      "Článek představuje projekt 200 velkoformátových 3D tištěných knih.",
+      "Projekt posouvá hranice technologie selektivního laserového spékání (SLS).",
+      "Tento počin vybral jako divokou kartu Jonathan Rowley ze společnosti Additive Companion."
+    ],
+    "tags": [
+      "SLS",
+      "Additive Manufacturing",
+      "Additive Companion"
+    ],
+    "region": "WORLD"
+  },
+  {
+    "title": "Avi Cohen ze společnosti 3D MicroPrint o nevyužitém potenciálu kovového mikro 3D tisku",
+    "summary": "Back in 2021, we interviewed 3D MicroPrint about their micro-printing focus on 316L and 17-4PH steel. Now that industry veteran Avi Cohen has joined 3D MicroPrint, we thought it was a...",
+    "image": "https://3dprint.com/wp-content/uploads/2026/12/Avi-Cohen-VP-Sales-Left-and-Knut-Hentschel-CEO-and-Managing-Director-right-NEW.jpg",
+    "source": "3DPrint.com | Additive Manufacturing Business",
+    "published": "2026-12-14T07:00:30+00:00",
+    "url": "https://3dprint.com/338480/3d-microprints-avi-cohen-on-the-untapped-potential-of-metal-micro-3d-printing/",
+    "forced_tags": [],
+    "title_en": "3D MicroPrint’s Avi Cohen on the Untapped Potential of Metal Micro 3D Printing",
+    "summary_bullets_en": [
+      "Industry veteran Avi Cohen has joined 3D MicroPrint.",
+      "The company focuses on metal micro 3D printing, including 316L and 17-4PH steel.",
+      "The interview follows up on a 2021 feature and discusses the untapped potential of metal micro 3D printing."
+    ],
+    "summary_bullets_cs": [
+      "Zkušený odborník z oboru Avi Cohen se připojil ke společnosti 3D MicroPrint.",
+      "Firma se zaměřuje na kovový mikro 3D tisk, mimo jiné z ocelí 316L a 17-4PH.",
+      "Rozhovor navazuje na předchozí interview z roku 2021 a věnuje se nevyužitému potenciálu této technologie."
+    ],
+    "tags": [
+      "Services",
+      "Material",
+      "3D MicroPrint"
+    ],
+    "region": "WORLD"
+  },
+  {
+    "title": "Elastic Interface rozšiřuje řadu N3X o 3D tištěné cyklistické vložky pro jízdy nad osm hodin",
+    "summary": "Elastic Interface has added two seat pads, the VEGA N3X and the ZENITH N3X, to its N3X line of 3D printed cycling chamois. Designed and developed in Italy, the models are updated versions of the GAMMA N3X and SIRIO N3X platforms, and the company rates them for rides lasting more than eight hours. They extend [&#8230;]",
+    "image": "https://3dprintingindustry.com/app/uploads/2026/12/Vega-N3X-Women-Exploded-1024x672.jpg",
+    "source": "3D Printing Industry",
+    "published": "2026-12-14T06:47:59+00:00",
+    "url": "https://3dprintingindustry.com/news/elastic-interface-updates-n3x-line-with-3d-printed-seat-pads-for-rides-over-eight-hours-290278/",
+    "forced_tags": [],
+    "title_en": "Elastic Interface Updates N3X Line with 3D Printed Seat Pads for Rides Over Eight Hours",
+    "summary_bullets_en": [
+      "Elastic Interface has added two new models, VEGA N3X and ZENITH N3X, to its N3X line of 3D printed cycling chamois.",
+      "Designed and developed in Italy, the new seat pads are updated versions of the GAMMA N3X and SIRIO N3X platforms.",
+      "The company rates the updated models for rides lasting more than eight hours."
+    ],
+    "summary_bullets_cs": [
+      "Společnost Elastic Interface přidala do své řady 3D tištěných cyklistických vložek N3X dva nové modely: VEGA N3X a ZENITH N3X.",
+      "Nové vložky byly navrženy a vyvinuty v Itálii jako aktualizované verze platforem GAMMA N3X a SIRIO N3X.",
+      "Výrobce je určuje pro jízdy trvající déle než osm hodin."
+    ],
+    "tags": [
+      "Elastic Interface"
+    ],
+    "region": "IT"
+  },
+  {
+    "title": "Klíčové momenty aditivní výroby #14: TED Talk společnosti Carbon o Terminátorovi",
+    "summary": "A new 3D printing contender rises.",
+    "image": "https://storage.ghost.io/c/f0/da/f0da4f6a-82b1-46cf-ab14-3cc5e6b2d473/content/images/2026/12/AM---s-Defining-Moments--10-.png",
+    "source": "TCT Magazine",
+    "published": "2026-12-14T06:00:00+00:00",
+    "url": "https://www.tctmagazine.com/ams-defining-moments-14-carbons-terminator-ted-talk/",
+    "forced_tags": [],
+    "title_en": "AM's Defining Moments #14: Carbon's Terminator TED Talk",
+    "summary_bullets_en": [
+      "Fourteenth installment of the AM's Defining Moments series.",
+      "Focuses on Carbon's Terminator-themed TED Talk.",
+      "Highlights the rise of a new contender in 3D printing."
+    ],
+    "summary_bullets_cs": [
+      "Čtrnáctý díl série o klíčových momentech aditivní výroby.",
+      "Zaměřuje se na vystoupení společnosti Carbon na konferenci TED Talk inspirované Terminátorem.",
+      "Poukazuje na vzestup nového vyzyvatele v oblasti 3D tisku."
+    ],
+    "tags": [
+      "Hardware",
+      "Carbon"
+    ],
+    "region": "US"
+  },
+  {
+    "title": "Projekt za 1,5 milionu dolarů si klade za cíl vyrábět australský wolframový prášek pro 3D tisk",
+    "summary": "Tasmania Mines, the Commonwealth Scientific and Industrial Research Organisation (CSIRO), and the Additive Manufacturing Cooperative Research Centre (AMCRC) have started a two-year, $1.5 million project to produce tungsten metal powder in Australia. Advanced manufacturing, energy, and defense all rely on tungsten. Australian manufacturers currently buy tungsten powder from overseas suppliers. The project&#8217;s goal is to [&#8230;]",
+    "image": "https://3dprintingindustry.com/app/uploads/2026/12/tasmines-and.jpg",
+    "source": "3D Printing Industry",
+    "published": "2026-12-14T05:26:35+00:00",
+    "url": "https://3dprintingindustry.com/news/1-5m-project-aims-to-produce-australian-tungsten-powder-for-3d-printing-290337/",
+    "forced_tags": [],
+    "title_en": "$1.5M Project Aims to Produce Australian Tungsten Powder for 3D Printing",
+    "summary_bullets_en": [
+      "Tasmania Mines, CSIRO, and AMCRC launched a two-year, $1.5 million project.",
+      "The initiative aims to produce tungsten metal powder in Australia for 3D printing.",
+      "Tungsten is essential for advanced manufacturing, energy, and defense sectors.",
+      "Currently, Australian manufacturers rely on overseas suppliers for tungsten powder."
+    ],
+    "summary_bullets_cs": [
+      "Společnost Tasmania Mines a organizace CSIRO a AMCRC zahájily dvouletý projekt za 1,5 milionu dolarů.",
+      "Cílem iniciativy je výroba kovového wolframového prášku pro 3D tisk v Austrálii.",
+      "Wolfram je klíčový pro pokročilou výrobu, energetiku a obranný průmysl.",
+      "Australským výrobcům v současnosti dodávají wolframový prášek zahraniční dodavatelé."
+    ],
+    "tags": [
+      "Material",
+      "Tasmania Mines",
+      "CSIRO",
+      "AMCRC"
+    ],
+    "region": "AU"
+  },
+  {
     "title": "Od propadáku na Kickstarteru k 2,3 milionu uživatelů: Příběh KIRI Engine",
     "summary": "A broken knob on an appliance that&#8217;s no longer made. A handmade sculpture an artist wants to reproduce in miniature. A prop a game developer wants to drop straight into a scene. Online libraries hold thousands of free 3D files,&#8230;",
     "image": "https://www.3dnatives.com/en/wp-content/uploads/sites/2/2026/12/00-cover-kiri-engine-cover-version.jpg",
