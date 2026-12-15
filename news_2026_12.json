@@ -1,5 +1,421 @@
 [
   {
+    "title": "Sny o Mosquitu, 8. část: Co znamená být Italem?",
+    "summary": "In this series, we&#8217;ve traced Thonet chairs, glue, and the Mosquito aircraft to Silicon Valley&#8217;s birth and the invention of the M16. The M16 was called the Hollywood rifle because...",
+    "image": "https://3dprint.com/wp-content/uploads/2026/09/20200110164129_99060.jpg",
+    "source": "3DPrint.com | Additive Manufacturing Business",
+    "published": "2026-12-15T14:30:23+00:00",
+    "url": "https://3dprint.com/333161/mosquito-dreams-part-8-what-does-it-mean-to-be-italian/",
+    "forced_tags": [],
+    "title_en": "Mosquito Dreams Part 8: What Does it Mean to Be Italian?",
+    "summary_bullets_en": [
+      "The series traces Thonet chairs, glue, and the Mosquito aircraft to the birth of Silicon Valley.",
+      "It also connects these developments to the invention of the M16.",
+      "The M16 was referred to as the Hollywood rifle."
+    ],
+    "summary_bullets_cs": [
+      "Série sleduje souvislost mezi židlemi Thonet, lepidlem a letounem Mosquito a zrodem Silicon Valley.",
+      "Článek tato témata dále spojuje s vynálezem pušky M16.",
+      "Puška M16 byla označována jako „hollywoodská puška“."
+    ],
+    "tags": [
+      "Additive Manufacturing",
+      "History"
+    ],
+    "region": "IT"
+  },
+  {
+    "title": "Série AMS, část IV: Strategický workshop",
+    "summary": "Part IV of a five-part series by AMPOWER, Gold Sponsor of Additive Manufacturing Strategies 2027 Standfirst: Most AM suppliers discuss price when a deal is on the table. By then,...",
+    "image": "https://3dprint.com/wp-content/uploads/2026/12/Picture3.jpg",
+    "source": "3DPrint.com | Additive Manufacturing Business",
+    "published": "2026-12-15T14:00:59+00:00",
+    "url": "https://3dprint.com/338738/ams-series-part-iv-the-strategy-workshop/",
+    "forced_tags": [],
+    "title_en": "AMS Series Part IV: The Strategy Workshop",
+    "summary_bullets_en": [
+      "Part IV of a five-part article series by AMPOWER.",
+      "AMPOWER is a Gold Sponsor of Additive Manufacturing Strategies 2027.",
+      "The article addresses when and how additive manufacturing suppliers discuss pricing."
+    ],
+    "summary_bullets_cs": [
+      "Čtvrtá část pětidílné série článků od společnosti AMPOWER.",
+      "AMPOWER je zlatým sponzorem akce Additive Manufacturing Strategies 2027.",
+      "Text se věnuje tomu, kdy a jak dodavatelé v aditivní výrobě otevírají téma ceny."
+    ],
+    "tags": [
+      "Services",
+      "AMPOWER",
+      "Additive Manufacturing Strategies"
+    ],
+    "region": "WORLD"
+  },
+  {
+    "title": "3D tištěný komín by mohl zlepšit pasivní chlazení chladičů LED",
+    "summary": "Researchers at Seoul National University of Science and Technology (SEOULTECH) in South Korea have tested whether a detachable, 3D printed chimney mounted above an LED heat sink can increase passive cooling in existing hardware. Using lab experiments, computer simulation and machine learning, the team compared chimney configurations for the extruded radial heat sinks (ERHSs) used [&#8230;]",
+    "image": "https://3dprintingindustry.com/app/uploads/2026/12/assets_MS2047945_000001_STSNU_115_6_Infographic-1024x576.jpg",
+    "source": "3D Printing Industry",
+    "published": "2026-12-15T13:45:00+00:00",
+    "url": "https://3dprintingindustry.com/news/3d-printed-chimney-could-improve-passive-cooling-for-led-heat-sinks-290310/",
+    "forced_tags": [],
+    "title_en": "3D Printed Chimney Could Improve Passive Cooling for LED Heat Sinks",
+    "summary_bullets_en": [
+      "Researchers at Seoul National University of Science and Technology (SEOULTECH) in South Korea tested a detachable, 3D printed chimney mounted above an LED heat sink.",
+      "The study aimed to determine whether the chimney can increase passive cooling in existing hardware.",
+      "The team compared chimney configurations for extruded radial heat sinks (ERHSs) using lab experiments, computer simulation, and machine learning."
+    ],
+    "summary_bullets_cs": [
+      "Výzkumníci ze Seoul National University of Science and Technology (SEOULTECH) v Jižní Koreji testovali odnímatelný 3D tištěný komín umístěný nad chladičem LED.",
+      "Cílem studie bylo ověřit, zda může tento prvek zvýšit pasivní chlazení u stávajícího hardwaru.",
+      "Tým porovnával konfigurace komínu pro extrudované radiální chladiče (ERHS) pomocí laboratorních experimentů, počítačových simulací a strojového učení."
+    ],
+    "tags": [
+      "Hardware",
+      "Research",
+      "SEOULTECH"
+    ],
+    "region": "KR"
+  },
+  {
+    "title": "Kolik tepelné historie si kov musí pamatovat? Studie slitiny Ti-6Al-4V navrhuje test",
+    "summary": "In metal additive manufacturing (metal AM), every new layer reheats material laid down before it, so a part&#8217;s final microstructure depends on a long, uneven sequence of heating and cooling. Researchers at the National Technical University of Ukraine Igor Sikorsky Kyiv Polytechnic Institute, the E.O. Paton Electric Welding Institute of the National Academy of Sciences [&#8230;]",
+    "image": "https://3dprintingindustry.com/app/uploads/2026/12/Captura-de-pantalla-2026-12-11-a-las-4.32.38-p.m-1024x531.png",
+    "source": "3D Printing Industry",
+    "published": "2026-12-15T13:40:00+00:00",
+    "url": "https://3dprintingindustry.com/news/how-much-thermal-history-does-a-metal-need-to-remember-ti-6al-4v-study-proposes-a-test-290316/",
+    "forced_tags": [],
+    "title_en": "How Much Thermal History Does a Metal Need to Remember? Ti-6Al-4V Study Proposes a Test",
+    "summary_bullets_en": [
+      "In metal additive manufacturing, every new layer reheats previously deposited material.",
+      "A part's final microstructure depends on a long, uneven sequence of heating and cooling.",
+      "Researchers from the Igor Sikorsky Kyiv Polytechnic Institute and the E.O. Paton Electric Welding Institute studied Ti-6Al-4V.",
+      "The study proposes a test to determine how much thermal history a metal needs to remember."
+    ],
+    "summary_bullets_cs": [
+      "V kovové aditivní výrobě každá nová vrstva znovu zahřívá dříve nanesený materiál.",
+      "Výsledná mikrostruktura dílu závisí na dlouhém a nerovnoměrném sledu ohřevu a chlazení.",
+      "Výzkumníci z Národní technické univerzity Ukrajiny a Institutu elektrického svařování E. O. Patona zkoumali slitinu Ti-6Al-4V.",
+      "Studie navrhuje test, který má určit, kolik tepelné historie si kov potřebuje pamatovat."
+    ],
+    "tags": [
+      "Material",
+      "Metal AM",
+      "Ti-6Al-4V"
+    ],
+    "region": "UA"
+  },
+  {
+    "title": "3D tištěný pohlcovač vlhkosti ze silikagelu se regeneruje při 45 °C",
+    "summary": "Researchers at the University of Córdoba in Spain have coated 3D printed polymer parts with silica gel to make a dehumidifier component that can be dried with low-temperature air. The study, published in Applied Thermal Engineering, links coating choices to how durable the coating is, how strong the printed part stays, and how much moisture [&#8230;]",
+    "image": "https://3dprintingindustry.com/app/uploads/2026/12/silica.jpg",
+    "source": "3D Printing Industry",
+    "published": "2026-12-15T13:35:00+00:00",
+    "url": "https://3dprintingindustry.com/news/3d-printed-silica-gel-moisture-absorber-regenerates-at-45c-290321/",
+    "forced_tags": [],
+    "title_en": "3D Printed Silica Gel Moisture Absorber Regenerates at 45°C",
+    "summary_bullets_en": [
+      "Researchers at the University of Córdoba in Spain coated 3D printed polymer parts with silica gel.",
+      "The resulting dehumidifier component can be dried and regenerated using low-temperature air at 45°C.",
+      "Published in Applied Thermal Engineering, the study links coating choices to coating durability, part strength, and moisture absorption."
+    ],
+    "summary_bullets_cs": [
+      "Výzkumníci z Univerzity v Córdobě ve Španělsku potáhli 3D tištěné polymerové díly silikagelem.",
+      "Vytvořili tak součástku odvlhčovače, kterou lze vysoušet vzduchem o nízké teplotě 45 °C.",
+      "Studie publikovaná v časopise Applied Thermal Engineering dává volbu povlaku do souvislosti s jeho odolností, pevností výtisku a množstvím pohlcené vlhkosti."
+    ],
+    "tags": [
+      "Material",
+      "Research",
+      "University of Córdoba"
+    ],
+    "region": "ES"
+  },
+  {
+    "title": "AMS X: Uvolněte místo službám v roce 2027!",
+    "summary": "UPCOMING REPORT FROM AM RESEARCH Additive Manufacturing Services Markets 2026–2035 Discover the latest market data, growth forecasts and business opportunities shaping the global AM services industry. Learn more → Maybe...",
+    "image": "https://3dprint.com/wp-content/uploads/2026/12/13.jpg",
+    "source": "3DPrint.com | Additive Manufacturing Business",
+    "published": "2026-12-15T13:30:41+00:00",
+    "url": "https://3dprint.com/338426/ams-x-make-way-for-services-in-2027/",
+    "forced_tags": [],
+    "title_en": "AMS X: Make Way for Services in 2027!",
+    "summary_bullets_en": [
+      "AM Research is releasing an upcoming report on Additive Manufacturing Services Markets for 2026–2035.",
+      "The report covers the latest market data and growth forecasts.",
+      "It highlights business opportunities shaping the global AM services industry."
+    ],
+    "summary_bullets_cs": [
+      "Společnost AM Research připravuje novou zprávu o trzích služeb aditivní výroby pro období 2026–2035.",
+      "Zpráva se zaměřuje na nejnovější tržní data a prognózy růstu v tomto odvětví.",
+      "Dokument rovněž mapuje obchodní příležitosti formující globální trh služeb aditivní výroby."
+    ],
+    "tags": [
+      "Services",
+      "Market Research",
+      "AM Research"
+    ],
+    "region": "WORLD"
+  },
+  {
+    "title": "Argonne bude pro ARPA-E modelovat 3D tištěné jaderné palivo od Westinghouse",
+    "summary": "Argonne National Laboratory will use computer models to evaluate and refine metallic nuclear fuel designs that Westinghouse Electric Company plans to produce through additive manufacturing (AM). This will let the Westinghouse-led team screen candidates before running expensive physical experiments. Westinghouse is exploring AM to simplify fuel fabrication and improve fuel performance, with the goal of [&#8230;]",
+    "image": "https://3dprintingindustry.com/app/uploads/2021/06/Argonne-National-Laboratory.-Photo-via-DoE-1024x576.jpg",
+    "source": "3D Printing Industry",
+    "published": "2026-12-15T13:30:00+00:00",
+    "url": "https://3dprintingindustry.com/news/argonne-to-model-westinghouses-3d-printed-nuclear-fuel-for-arpa-e-290346/",
+    "forced_tags": [],
+    "title_en": "Argonne to Model Westinghouse’s 3D Printed Nuclear Fuel for ARPA-E",
+    "summary_bullets_en": [
+      "Argonne National Laboratory will use computer models to evaluate and refine metallic nuclear fuel designs.",
+      "Westinghouse Electric Company plans to produce the nuclear fuel using additive manufacturing.",
+      "Modeling allows the Westinghouse-led team to screen candidates before conducting expensive physical experiments.",
+      "Westinghouse is exploring additive manufacturing to simplify fuel fabrication and improve fuel performance."
+    ],
+    "summary_bullets_cs": [
+      "Argonne National Laboratory použije počítačové modely k hodnocení a vylepšení návrhů kovového jaderného paliva.",
+      "Společnost Westinghouse Electric Company plánuje toto jaderné palivo vyrábět pomocí aditivní výroby.",
+      "Modelování umožní týmu pod vedením Westinghouse vybrat vhodné kandidáty před nákladnými fyzickými experimenty.",
+      "Westinghouse zkoumá aditivní výrobu s cílem zjednodušit výrobu paliva a zlepšit jeho vlastnosti."
+    ],
+    "tags": [
+      "Material",
+      "Software",
+      "Argonne National Laboratory",
+      "Westinghouse",
+      "ARPA-E"
+    ],
+    "region": "US"
+  },
+  {
+    "title": "GLB uvádí na trh M1, stolní kovovou 3D tiskárnu za 4999 dolarů",
+    "summary": "The Chinese manufacturer&#8217;s third compact machine in six months is targeting the same market as SnowPod",
+    "image": "https://substack-post-media.s3.amazonaws.com/public/images/9aa62f5e-3780-4ee0-96c1-77198da80c13_700x501.jpeg",
+    "source": "The 3D Printing Journal",
+    "published": "2026-12-15T13:02:05+00:00",
+    "url": "https://www.3dprintingjournal.com/p/glb-launches-the-m1-a-4999-desktop",
+    "forced_tags": [],
+    "title_en": "GLB launches the M1, a $4999 desktop metal 3D printer",
+    "summary_bullets_en": [
+      "GLB has launched the M1, a desktop metal 3D printer priced at $4,999.",
+      "It is the Chinese manufacturer's third compact machine introduced in six months.",
+      "The M1 targets the same market as SnowPod."
+    ],
+    "summary_bullets_cs": [
+      "Společnost GLB uvedla na trh stolní kovovou 3D tiskárnu M1 za 4999 dolarů.",
+      "Jde o třetí kompaktní stroj tohoto čínského výrobce za posledních šest měsíců.",
+      "Model M1 cílí na stejný trh jako SnowPod."
+    ],
+    "tags": [
+      "Hardware",
+      "GLB",
+      "SnowPod"
+    ],
+    "region": "CN"
+  },
+  {
+    "title": "3DPOD 325: 3D tisk v ORNL, část V – Amber Hubbard",
+    "summary": "Amber Hubbard is a Materials Scientist at Oak Ridge National Laboratory (ORNL) who focuses on composites. She works in R&#38;D at the Sustainable Manufacturing Technologies Group at ORNL&#8217;s Manufacturing Demonstration...",
+    "image": "https://3dprint.com/wp-content/uploads/2021/12/3DPOD-Eecutive-Editor.jpg",
+    "source": "3DPrint.com | Additive Manufacturing Business",
+    "published": "2026-12-15T13:00:28+00:00",
+    "url": "https://3dprint.com/335776/3dpod-325-3d-printing-at-ornl-part-v-amber-hubbard/",
+    "forced_tags": [],
+    "title_en": "3DPOD 325: 3D Printing at ORNL, Part V – Amber Hubbard",
+    "summary_bullets_en": [
+      "Amber Hubbard is a Materials Scientist at Oak Ridge National Laboratory (ORNL).",
+      "Her research focuses on composites.",
+      "She works in R&D at the Sustainable Manufacturing Technologies Group at ORNL.",
+      "The episode is the fifth part of the 3DPOD podcast series on 3D printing at ORNL."
+    ],
+    "summary_bullets_cs": [
+      "Amber Hubbard působí jako materiálová vědkyně v Oak Ridge National Laboratory (ORNL).",
+      "Ve své práci se zaměřuje na kompozitní materiály.",
+      "Pracuje v oblasti výzkumu a vývoje ve skupině Sustainable Manufacturing Technologies Group v rámci ORNL.",
+      "Rozhovor je pátým dílem série podcastu 3DPOD o 3D tisku v ORNL."
+    ],
+    "tags": [
+      "Material",
+      "ORNL",
+      "3DPOD"
+    ],
+    "region": "US"
+  },
+  {
+    "title": "ADDMAN objednává 21 kovových 3D tiskáren EOS pro letectví a obranu",
+    "summary": "ADDMAN, an advanced manufacturing firm, will add 21 metal additive manufacturing (metal AM) systems from EOS in 2027. The order includes 20 EOS M 400-4 machines and one large-format AMCM M 4K. ADDMAN says the purchase will put its metal AM fleet among the largest in the industry. The order was announced on December 8, [&#8230;]",
+    "image": "https://3dprintingindustry.com/app/uploads/2026/12/addman.jpg",
+    "source": "3D Printing Industry",
+    "published": "2026-12-15T11:49:03+00:00",
+    "url": "https://3dprintingindustry.com/news/addman-orders-21-eos-metal-3d-printers-for-aerospace-and-defense-290334/",
+    "forced_tags": [],
+    "title_en": "ADDMAN Orders 21 EOS Metal 3D Printers for Aerospace and Defense",
+    "summary_bullets_en": [
+      "Advanced manufacturing firm ADDMAN will add 21 metal additive manufacturing systems from EOS in 2027.",
+      "The order consists of 20 EOS M 400-4 machines and one large-format AMCM M 4K system.",
+      "ADDMAN states the purchase will make its metal AM fleet one of the largest in the industry.",
+      "The order for aerospace and defense applications was announced on December 8."
+    ],
+    "summary_bullets_cs": [
+      "Společnost ADDMAN přidá v roce 2027 do své výroby 21 systémů pro aditivní výrobu z kovů od firmy EOS.",
+      "Objednávka zahrnuje 20 strojů EOS M 400-4 a jeden velkoformátový systém AMCM M 4K.",
+      "Podle ADDMAN se tímto nákupem její flotila pro aditivní výrobu z kovů zařadí mezi největší v oboru.",
+      "Zakázka určená pro letectví a obranu byla oznámena 8. prosince."
+    ],
+    "tags": [
+      "Hardware",
+      "Services",
+      "EOS",
+      "ADDMAN",
+      "AMCM"
+    ],
+    "region": "US"
+  },
+  {
+    "title": "Open-source robotická ruka CRAFT z UC Irvine využívá měkké 3D tištěné klouby k manipulaci s vejci a malinami",
+    "summary": "Researchers at UC Irvine and the University of Illinois Urbana-Champaign have released CRAFT, an open-source robotic hand that is fully 3D printable, costs about $600 to build, and can pick up a raspberry or an egg without crushing it. The five-fingered hand combines rigid polylactic acid (PLA) finger segments with soft thermoplastic polyurethane (TPU) joints. [&#8230;]",
+    "image": "https://3dprintingindustry.com/app/uploads/2026/12/260930_robotic_hand_06364_sz-1600x1066-1-1024x682.jpg",
+    "source": "3D Printing Industry",
+    "published": "2026-12-15T11:30:35+00:00",
+    "url": "https://3dprintingindustry.com/news/uc-irvines-open-source-craft-hand-uses-soft-3d-printed-joints-to-handle-eggs-and-raspberries-290270/",
+    "forced_tags": [],
+    "title_en": "UC Irvine’s Open-Source CRAFT Hand Uses Soft 3D Printed Joints to Handle Eggs and Raspberries",
+    "summary_bullets_en": [
+      "Researchers at UC Irvine and the University of Illinois Urbana-Champaign have released the open-source robotic hand CRAFT.",
+      "The five-fingered hand is fully 3D printable and costs about $600 to build.",
+      "It combines rigid polylactic acid (PLA) finger segments with soft thermoplastic polyurethane (TPU) joints.",
+      "The hand can pick up delicate objects such as a raspberry or an egg without crushing them."
+    ],
+    "summary_bullets_cs": [
+      "Výzkumníci z UC Irvine a University of Illinois Urbana-Champaign představili open-source robotickou ruku CRAFT.",
+      "Pětiprstá ruka je plně 3D tisknutelná a její výroba stojí přibližně 600 dolarů.",
+      "Konstrukce kombinuje pevné články prstů z kyseliny polymléčné (PLA) a měkké klouby z termoplastického polyuretanu (TPU).",
+      "Díky tomuto řešení dokáže ruka uchopit křehké předměty, jako je malina nebo vejce, aniž by je rozdrtila."
+    ],
+    "tags": [
+      "Hardware",
+      "Material",
+      "Robotics",
+      "Open-source",
+      "UC Irvine",
+      "University of Illinois Urbana-Champaign"
+    ],
+    "region": "US"
+  },
+  {
+    "title": "PLD Space podepsala první komerční smlouvu na start rakety MIURA 5, zákazníkem je investor Mitsubishi Electric",
+    "summary": "Spanish company PLD Space has signed its first commercial launch contract with Mitsubishi Electric Corporation, which is already an investor and strategic partner in the company. Mitsubishi Electric will fly a small satellite on the second test flight of MIURA 5, PLD Space&#8217;s orbital launcher, so its relationship with the company now covers launch services [&#8230;]",
+    "image": "https://3dprintingindustry.com/app/uploads/2026/12/4893425f-76e0-47d4-b098-dafdd2afacd2-1024x683.jpg",
+    "source": "3D Printing Industry",
+    "published": "2026-12-15T10:40:40+00:00",
+    "url": "https://3dprintingindustry.com/news/pld-space-signs-first-commercial-launch-contract-for-miura-5-with-investor-mitsubishi-electric-as-customer-290296/",
+    "forced_tags": [],
+    "title_en": "PLD Space Signs First Commercial Launch Contract for MIURA 5, With Investor Mitsubishi Electric as Customer",
+    "summary_bullets_en": [
+      "Spanish company PLD Space has signed its first commercial launch contract with Mitsubishi Electric Corporation.",
+      "Mitsubishi Electric is already an investor and strategic partner in PLD Space.",
+      "Mitsubishi Electric will fly a small satellite on the second test flight of the MIURA 5 orbital launcher.",
+      "The relationship between the two companies now extends to launch services."
+    ],
+    "summary_bullets_cs": [
+      "Španělská společnost PLD Space podepsala první komerční smlouvu na vynesení nákladu se společností Mitsubishi Electric Corporation.",
+      "Mitsubishi Electric je již investorem a strategickým partnerem společnosti PLD Space.",
+      "Mitsubishi Electric vyšle malý satelit při druhém zkušebním letu orbitální rakety MIURA 5.",
+      "Spolupráce obou firem se tak nyní rozšiřuje i na služby vynesení nákladu."
+    ],
+    "tags": [
+      "Services",
+      "PLD Space",
+      "Mitsubishi Electric"
+    ],
+    "region": "ES"
+  },
+  {
+    "title": "Šest projektů biotisku programu Horizon Europe vytváří klastr kolem společných překážek klinického využití",
+    "summary": "Six bioprinting projects funded through the Horizon Europe call, HORIZON-HLTH-2024-TOOL-11-02, have formed a Bioprinting Cluster: KeratOPrinter (cornea), LUMINATE (knee cartilage and bone), micro2MACRO (m2M) (load-bearing implants), NEOLIVER (liver), STRONG-UR (urethra) and TENTACLE (colon). They have teamed up because each one faces the same three problems: keeping printed cells alive and working, producing tissue reliably at [&#8230;]",
+    "image": "https://3dprintingindustry.com/app/uploads/2026/12/KeratOPrinterNewsSectionImages-10-1024x682.jpg",
+    "source": "3D Printing Industry",
+    "published": "2026-12-15T10:30:28+00:00",
+    "url": "https://3dprintingindustry.com/news/six-horizon-europe-bioprinting-projects-form-cluster-around-shared-hurdles-to-clinical-use-290304/",
+    "forced_tags": [],
+    "title_en": "Six Horizon Europe bioprinting projects form cluster around shared hurdles to clinical use",
+    "summary_bullets_en": [
+      "Six bioprinting projects funded through the Horizon Europe call (HORIZON-HLTH-2024-TOOL-11-02) have formed a Bioprinting Cluster.",
+      "The cluster includes KeratOPrinter (cornea), LUMINATE (knee cartilage and bone), and micro2MACRO (load-bearing implants).",
+      "It also includes NEOLIVER (liver), STRONG-UR (urethra), and TENTACLE (colon).",
+      "The projects teamed up to address three shared hurdles, including keeping printed cells alive and working and producing tissue reliably."
+    ],
+    "summary_bullets_cs": [
+      "Šest projektů biotisku financovaných z výzvy Horizon Europe (HORIZON-HLTH-2024-TOOL-11-02) vytvořilo společný Bioprinting Cluster.",
+      "Do klastru patří projekty KeratOPrinter (rohovka), LUMINATE (kolenní chrupavka a kost) a micro2MACRO (nosné implantáty).",
+      "Součástí jsou také projekty NEOLIVER (játra), STRONG-UR (močová trubice) a TENTACLE (tlusté střevo).",
+      "Projekty se spojily, aby řešily tři společné problémy, mezi něž patří udržení vytištěných buněk naživu a v chodu a spolehlivá výroba tkání."
+    ],
+    "tags": [
+      "Bioprinting",
+      "Medical",
+      "Research",
+      "Horizon Europe"
+    ],
+    "region": "EUROPE"
+  },
+  {
+    "title": "UCF získala grant 450 000 USD od NSF na vývoj solných pojiv pro keramický 3D tisk",
+    "summary": "Researchers at the University of Central Florida (UCF) have received a $450,000 grant from the U.S. National Science Foundation (NSF) to study whether ordinary salt solutions could replace the organic binders now used in ceramic binder jet 3D printing. The project is led by Ranajay Ghosh, associate professor of aerospace engineering, with Pegasus Professor Sudipta [&#8230;]",
+    "image": "https://3dprintingindustry.com/app/uploads/2026/12/Ranajay-Ghosh-1024x683.jpg",
+    "source": "3D Printing Industry",
+    "published": "2026-12-15T10:21:16+00:00",
+    "url": "https://3dprintingindustry.com/news/ucf-wins-450000-nsf-grant-to-develop-salt-based-binders-for-ceramic-3d-printing-290381/",
+    "forced_tags": [],
+    "title_en": "UCF Wins $450,000 NSF Grant to Develop Salt-Based Binders for Ceramic 3D Printing",
+    "summary_bullets_en": [
+      "Researchers at the University of Central Florida (UCF) received a $450,000 grant from the U.S. National Science Foundation (NSF).",
+      "The project aims to study whether ordinary salt solutions can replace organic binders in ceramic binder jet 3D printing.",
+      "The research is led by associate professor of aerospace engineering Ranajay Ghosh alongside Pegasus Professor Sudipta."
+    ],
+    "summary_bullets_cs": [
+      "Vědci z University of Central Florida (UCF) obdrželi grant 450 000 dolarů od americké agentury National Science Foundation (NSF).",
+      "Cílem projektu je zjistit, zda mohou běžné solné roztoky nahradit organická pojiva v keramickém 3D tisku metodou binder jetting.",
+      "Výzkum vede docent leteckého inženýrství Ranajay Ghosh ve spolupráci s profesorem Sudiptou."
+    ],
+    "tags": [
+      "Material",
+      "Binder Jetting",
+      "UCF",
+      "NSF"
+    ],
+    "region": "US"
+  },
+  {
+    "title": "Model z Penn State využívá data ze zkušebních vzorků k předpovědi, kde prasknou porézní 3D tištěné titanové díly",
+    "summary": "Researchers at Pennsylvania State University (PSU) have built a computational model that predicts the load at which a complex 3D printed metal part will fail, and where it will crack. The work appears in the journal Additive Manufacturing. It points toward part-specific rules for accepting or rejecting printed components, which would replace the one-size-fits-all porosity [&#8230;]",
+    "image": "https://3dprintingindustry.com/app/uploads/2026/12/matse-allison-beese-am-lab-6599.jpg",
+    "source": "3D Printing Industry",
+    "published": "2026-12-15T10:13:07+00:00",
+    "url": "https://3dprintingindustry.com/news/penn-state-model-uses-coupon-data-to-predict-where-porous-3d-printed-titanium-parts-will-break-290385/",
+    "forced_tags": [],
+    "title_en": "Penn State Model Uses Coupon Data to Predict Where Porous 3D Printed Titanium Parts Will Break",
+    "summary_bullets_en": [
+      "Researchers at Pennsylvania State University (PSU) developed a computational model that predicts the failure load of complex 3D printed metal parts.",
+      "The model also identifies where a porous 3D printed titanium component will crack.",
+      "The study was published in the journal Additive Manufacturing.",
+      "The findings point toward part-specific acceptance or rejection rules to replace one-size-fits-all porosity limits."
+    ],
+    "summary_bullets_cs": [
+      "Vědci z Pennsylvania State University (PSU) vytvořili výpočetní model, který předpovídá zatížení, při němž komplexní 3D tištěný kovový díl selže.",
+      "Model dokáže také určit konkrétní místo, kde na porézním titanovém dílu vznikne trhlina.",
+      "Práce byla publikována v odborném časopise Additive Manufacturing.",
+      "Výzkum směřuje k zavedení specifických pravidel pro schvalování či vyřazování tištěných součástek namísto univerzálních limitů pórovitosti."
+    ],
+    "tags": [
+      "Software",
+      "Material",
+      "Research",
+      "Metal 3D Printing",
+      "Penn State University"
+    ],
+    "region": "US"
+  },
+  {
     "title": "Croom Medical a Quintus využívají cyklus HIP k nitridaci 3D tištěných titanových kolenních implantátů",
     "summary": "Croom Medical, Quintus Technologies and Uppsala University have found a way to give 3D printed titanium a hard, wear-resistant surface without a separate coating step. The nitriding happens inside the hot isostatic pressing (HIP) cycle that printed implants already go through. Early lab results suggest the method could let titanium compete with cobalt chrome on [&#8230;]",
     "image": "https://3dprintingindustry.com/app/uploads/2026/12/In-HIP-nitriding-of-3D-printed-titanium-Case-Studies-Quintus-1-1024x768.jpg",
@@ -3585,6 +4001,31 @@
     "tags": [
       "Hardware",
       "MakerBot"
+    ],
+    "region": "WORLD"
+  },
+  {
+    "title": "Nejlepší CAD software pro všechny úrovně",
+    "summary": "Picking the right software for a 3D-printed part comes down to two things: what the part is and how complex it is. For parts that need precise dimensions, CAD (Computer-Aided Design) software is the usual choice. It lets you create,&#8230;",
+    "image": "https://www.3dnatives.com/en/wp-content/uploads/sites/2/CADSoftware_Cover.jpg",
+    "source": "3Dnatives",
+    "published": "2026-12-05T14:00:50+00:00",
+    "url": "https://www.3dnatives.com/en/top10-cad-software-180320194/",
+    "forced_tags": [],
+    "title_en": "The Top CAD Software for All Levels",
+    "summary_bullets_en": [
+      "Choosing the right software for a 3D-printed part depends on what the part is and how complex it is.",
+      "For parts that require precise dimensions, CAD (Computer-Aided Design) software is the usual choice.",
+      "The article provides an overview of top CAD software options for users of all skill levels."
+    ],
+    "summary_bullets_cs": [
+      "Výběr správného softwaru pro 3D tištěný díl závisí na typu dílu a jeho složitosti.",
+      "Pro díly vyžadující přesné rozměry je obvyklou volbou CAD (Computer-Aided Design) software.",
+      "Článek představuje přehled nejlepšího CAD softwaru pro uživatele všech úrovní pokročilosti."
+    ],
+    "tags": [
+      "Software",
+      "CAD"
     ],
     "region": "WORLD"
   },
