@@ -1,5 +1,113 @@
 [
   {
+    "title": "Croom Medical a Quintus využívají cyklus HIP k nitridaci 3D tištěných titanových kolenních implantátů",
+    "summary": "Croom Medical, Quintus Technologies and Uppsala University have found a way to give 3D printed titanium a hard, wear-resistant surface without a separate coating step. The nitriding happens inside the hot isostatic pressing (HIP) cycle that printed implants already go through. Early lab results suggest the method could let titanium compete with cobalt chrome on [&#8230;]",
+    "image": "https://3dprintingindustry.com/app/uploads/2026/12/In-HIP-nitriding-of-3D-printed-titanium-Case-Studies-Quintus-1-1024x768.jpg",
+    "source": "3D Printing Industry",
+    "published": "2026-12-15T10:02:58+00:00",
+    "url": "https://3dprintingindustry.com/news/croom-medical-and-quintus-use-hip-cycle-to-nitride-3d-printed-titanium-knee-implants-290378/",
+    "forced_tags": [],
+    "title_en": "Croom Medical and Quintus Use HIP Cycle to Nitride 3D Printed Titanium Knee Implants",
+    "summary_bullets_en": [
+      "Croom Medical, Quintus Technologies, and Uppsala University developed a method to give 3D printed titanium a hard, wear-resistant surface without a separate coating step.",
+      "The nitriding process takes place directly inside the hot isostatic pressing (HIP) cycle that printed implants already undergo.",
+      "Early lab results suggest the technique could allow titanium to compete with cobalt chrome."
+    ],
+    "summary_bullets_cs": [
+      "Společnosti Croom Medical, Quintus Technologies a Uppsalská univerzita vyvinuly způsob, jak dodat 3D tištěnému titanu tvrdý a otěruvzdorný povrch bez samostatného kroku povlakování.",
+      "Nitridace probíhá přímo během cyklu izostatického lisování za tepla (HIP), kterým tištěné implantáty již standardně procházejí.",
+      "První laboratorní výsledky naznačují, že by tato metoda mohla umožnit titanu konkurovat kobalt-chromovým slitinám."
+    ],
+    "tags": [
+      "Material",
+      "Croom Medical",
+      "Quintus Technologies",
+      "Uppsala University"
+    ],
+    "region": "EUROPE"
+  },
+  {
+    "title": "Startup z Cornellovy univerzity vyvíjející objemový 3D tisk vstoupil do inkubátoru Praxis",
+    "summary": "MAV Unlimited, a startup from Cornell University, has been admitted to the Praxis Center for Venture Development, an on-campus incubator for Cornell engineering, digital and physical science startups. The company says its volumetric additive manufacturing (VAM) process runs 50 times faster than the fastest commercial 3D printer. Praxis helps these startups become self-sufficient while raising [&#8230;]",
+    "image": "https://3dprintingindustry.com/app/uploads/2026/12/pravis-1024x576.jpg",
+    "source": "3D Printing Industry",
+    "published": "2026-12-15T09:43:32+00:00",
+    "url": "https://3dprintingindustry.com/news/cornell-startup-developing-volumetric-3d-printing-joins-praxis-incubator-290391/",
+    "forced_tags": [],
+    "title_en": "Cornell Startup Developing Volumetric 3D Printing Joins Praxis Incubator",
+    "summary_bullets_en": [
+      "MAV Unlimited, a startup from Cornell University, has been admitted to the Praxis Center for Venture Development.",
+      "The on-campus incubator helps engineering, digital, and physical science startups become self-sufficient.",
+      "The company says its volumetric additive manufacturing (VAM) process runs 50 times faster than the fastest commercial 3D printer."
+    ],
+    "summary_bullets_cs": [
+      "Startup MAV Unlimited z Cornellovy univerzity byl přijat do univerzitního inkubátoru Praxis Center for Venture Development.",
+      "Inkubátor Praxis pomáhá startupům z oblasti inženýrství, digitálních a fyzikálních věd stát se soběstačnými.",
+      "Společnost uvádí, že její proces objemové aditivní výroby (VAM) je 50krát rychlejší než nejrychlejší komerční 3D tiskárna."
+    ],
+    "tags": [
+      "Hardware",
+      "MAV Unlimited",
+      "Cornell University"
+    ],
+    "region": "US"
+  },
+  {
+    "title": "JR West bude studovat 3D tištěná vlaková nástupiště s integrovanými sloupy a základy",
+    "summary": "West Japan Railway Company (JR West) has announced the start of detailed studies into 3D printed railway platforms, working with JR West Innovations and Serendix. JR West bills the effort as a world first. No site or construction date has been set. The project extends the partners&#8217; use of 3D printing from station buildings to [&#8230;]",
+    "image": "https://3dprintingindustry.com/app/uploads/2026/12/261210n01-1024x690.jpg",
+    "source": "3D Printing Industry",
+    "published": "2026-12-15T09:32:30+00:00",
+    "url": "https://3dprintingindustry.com/news/jr-west-to-study-3d-printed-train-platforms-with-integrated-columns-and-foundations-290396/",
+    "forced_tags": [],
+    "title_en": "JR West to Study 3D Printed Train Platforms With Integrated Columns and Foundations",
+    "summary_bullets_en": [
+      "West Japan Railway Company (JR West) has started detailed studies into 3D printed railway platforms.",
+      "The company is collaborating on the project with JR West Innovations and Serendix.",
+      "JR West describes the initiative as a world first, with no site or construction date set yet.",
+      "The project extends the partners' use of 3D printing from station buildings to platforms."
+    ],
+    "summary_bullets_cs": [
+      "Společnost West Japan Railway Company (JR West) zahájila podrobné studie 3D tištěných vlakových nástupišť.",
+      "Na projektu spolupracuje se společnostmi JR West Innovations a Serendix.",
+      "JR West označuje tuto iniciativu za světové prvenství, přičemž místo ani datum výstavby zatím nebyly stanoveny.",
+      "Projekt rozšiřuje dosavadní využití 3D tisku těmito partnery z nádražních budov na nástupiště."
+    ],
+    "tags": [
+      "Construction",
+      "Services",
+      "JR West",
+      "JR West Innovations",
+      "Serendix"
+    ],
+    "region": "JP"
+  },
+  {
+    "title": "Zlomové momenty aditivní výroby #15: Palivová tryska LEAP od GE Aerospace",
+    "summary": "The development of an aerospace engine part served to switch the industry's attention back to industrial applications.",
+    "image": "https://storage.ghost.io/c/f0/da/f0da4f6a-82b1-46cf-ab14-3cc5e6b2d473/content/images/2026/12/AM---s-Defining-Moments--8-.png",
+    "source": "TCT Magazine",
+    "published": "2026-12-15T06:00:00+00:00",
+    "url": "https://www.tctmagazine.com/ams-defining-moments-15-ge-aerospaces-leap-fuel-nozzle/",
+    "forced_tags": [],
+    "title_en": "AM's Defining Moments #15: GE Aerospace's LEAP fuel nozzle",
+    "summary_bullets_en": [
+      "GE Aerospace developed the LEAP fuel nozzle as an aerospace engine part.",
+      "The component is highlighted as one of additive manufacturing's defining moments.",
+      "Its development served to switch the industry's attention back to industrial applications."
+    ],
+    "summary_bullets_cs": [
+      "Společnost GE Aerospace vyvinula palivovou trysku LEAP jako součást leteckého motoru.",
+      "Tento díl se zařadil mezi zlomové momenty aditivní výroby.",
+      "Jeho vývoj pomohl obrátit pozornost oboru zpět k průmyslovým aplikacím."
+    ],
+    "tags": [
+      "Aerospace",
+      "GE Aerospace"
+    ],
+    "region": "US"
+  },
+  {
     "title": "Nejlepší sváteční dekorace, které si můžete tuto sezónu vytisknout na 3D tiskárně",
     "summary": "The holiday season has arrived, and makers everywhere are turning their printers into their own Santa’s workshops of festive magic. The holidays feel a little more special when something handmade is part of the celebration, and 3D printing makes it&#8230;",
     "image": "https://www.3dnatives.com/en/wp-content/uploads/sites/2/2025/12/Christmas-3D-Files-cover.jpg",
