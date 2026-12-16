@@ -1,5 +1,249 @@
 [
   {
+    "title": "The Aviation AM Centre zřizuje první pobočku v USA v prostorách společnosti EOS",
+    "summary": "The two organisations hope to give US organisations 'more direct access to resources for developing and industrialising AM applications.'",
+    "image": "https://storage.ghost.io/c/f0/da/f0da4f6a-82b1-46cf-ab14-3cc5e6b2d473/content/images/2026/12/AAMC-TX-Office-Ribbon-Cutting-Ceremony.jpeg",
+    "source": "TCT Magazine",
+    "published": "2026-12-16T14:55:10+00:00",
+    "url": "https://www.tctmagazine.com/the-aviation-am-centre-establishes-first-us-location-at-eos-facility/",
+    "forced_tags": [],
+    "title_en": "The Aviation AM Centre establishes first US location at EOS facility",
+    "summary_bullets_en": [
+      "The Aviation AM Centre has established its first US location at an EOS facility.",
+      "The collaboration between the two organisations aims to support US entities.",
+      "It is intended to provide more direct access to resources for developing and industrialising AM applications."
+    ],
+    "summary_bullets_cs": [
+      "Centrum The Aviation AM Centre otevřelo svou první pobočku v USA v objektu společnosti EOS.",
+      "Spolupráce obou organizací cílí na podporu amerických firem a institucí.",
+      "Cílem je poskytnout přímější přístup ke zdrojům pro vývoj a industrializaci aplikací aditivní výroby."
+    ],
+    "tags": [
+      "Services",
+      "Aerospace",
+      "EOS",
+      "The Aviation AM Centre"
+    ],
+    "region": "US"
+  },
+  {
+    "title": "Letecký výrobce Petrawell instaluje systém Meltio Engine Blue",
+    "summary": "The company expects the deployment to open further opportunities for specialised metal components, tooling and aerospace engineering development.",
+    "image": "https://storage.ghost.io/c/f0/da/f0da4f6a-82b1-46cf-ab14-3cc5e6b2d473/content/images/2026/12/petrawell_3-1536x1152.jpg.png",
+    "source": "TCT Magazine",
+    "published": "2026-12-16T14:40:08+00:00",
+    "url": "https://www.tctmagazine.com/aerospace-manufacturer-petrawell-installs-meltio-engine-blue/",
+    "forced_tags": [],
+    "title_en": "Aerospace manufacturer Petrawell installs Meltio Engine Blue",
+    "summary_bullets_en": [
+      "Aerospace manufacturer Petrawell has installed the Meltio Engine Blue system.",
+      "The company expects the deployment to open new opportunities for specialised metal components.",
+      "It will also support tooling and aerospace engineering development."
+    ],
+    "summary_bullets_cs": [
+      "Letecký výrobce Petrawell instaloval systém Meltio Engine Blue.",
+      "Společnost očekává, že nasazení otevře nové možnosti pro výrobu specializovaných kovových dílů.",
+      "Technologie podpoří také vývoj nástrojů a leteckého inženýrství."
+    ],
+    "tags": [
+      "Hardware",
+      "Aerospace",
+      "Meltio",
+      "Petrawell"
+    ],
+    "region": "WORLD"
+  },
+  {
+    "title": "Tisková struna má nyní vlastní cenové indexy",
+    "summary": "Several websites launched in 2026 that convert spool prices into cost per kilogram. Here&#8217;s how two of them work and why they&#8217;re appearing now",
+    "image": "https://substackcdn.com/image/fetch/$s_!pcZ4!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F85a208fa-f87e-44f5-b9fa-20a9f4c9b43e_1536x1024.jpeg",
+    "source": "The 3D Printing Journal",
+    "published": "2026-12-16T14:31:13+00:00",
+    "url": "https://www.3dprintingjournal.com/p/filament-now-has-its-own-price-indexes",
+    "forced_tags": [],
+    "title_en": "Filament now has its own price indexes",
+    "summary_bullets_en": [
+      "Several websites launched in 2026 to track filament pricing.",
+      "These platforms convert spool prices into cost per kilogram.",
+      "The article explains how two of these price indexes operate and why they are emerging now."
+    ],
+    "summary_bullets_cs": [
+      "V roce 2026 vzniklo několik webových stránek zaměřených na ceny filamentů.",
+      "Tyto nástroje přepočítávají ceny cívek na cenu za kilogram.",
+      "Článek přibližuje fungování dvou z těchto cenových indexů a důvody jejich současného vzniku."
+    ],
+    "tags": [
+      "Material",
+      "Services"
+    ],
+    "region": "WORLD"
+  },
+  {
+    "title": "Nový závod GE Aerospace za 350 milionů dolarů využije kovový 3D tisk pro pokročilou výrobu motorů",
+    "summary": "The facility will be used to primarily support advanced engine production for the US military, with operations set to start in the early 2030s.",
+    "image": "https://storage.ghost.io/c/f0/da/f0da4f6a-82b1-46cf-ab14-3cc5e6b2d473/content/images/2026/12/assets_MS2054114_000001_Edison-Works1.jpg",
+    "source": "TCT Magazine",
+    "published": "2026-12-16T14:26:19+00:00",
+    "url": "https://www.tctmagazine.com/new-350m-ge-aerospace-site-to-utilise-metal-3d-printing-in-support-of-advanced-engine-production/",
+    "forced_tags": [],
+    "title_en": "New $350m GE Aerospace site to utilise metal 3D printing in support of advanced engine production",
+    "summary_bullets_en": [
+      "GE Aerospace is establishing a new $350m facility.",
+      "The site will utilise metal 3D printing.",
+      "It will primarily support advanced engine production for the US military.",
+      "Operations are scheduled to begin in the early 2030s."
+    ],
+    "summary_bullets_cs": [
+      "Společnost GE Aerospace vybuduje nový závod v hodnotě 350 milionů dolarů.",
+      "Zařízení bude využívat kovový 3D tisk.",
+      "Závod podpoří především pokročilou výrobu motorů pro americkou armádu.",
+      "Zahájení provozu je naplánováno na začátek 30. let 21. století."
+    ],
+    "tags": [
+      "GE Aerospace",
+      "Metal 3D Printing",
+      "Aerospace",
+      "Defense"
+    ],
+    "region": "US"
+  },
+  {
+    "title": "Napodobení spongiózní kosti pomocí 3D tištěných gyroidů z PLA",
+    "summary": "I hate lattices, and I&#8217;m all for Team Gyroid. There, finally, I&#8217;ve said it out loud. Let the greatest online debate since Team Edward and Team Jacob commence. Gyroids are...",
+    "image": "https://3dprint.com/wp-content/uploads/2026/12/figure2.webp",
+    "source": "3DPrint.com | Additive Manufacturing Business",
+    "published": "2026-12-16T14:00:06+00:00",
+    "url": "https://3dprint.com/338773/mimicking-cancellous-bone-using-pla-and-gyroids/",
+    "forced_tags": [],
+    "title_en": "Mimicking Cancellous Bone with 3D Printed PLA Gyroids",
+    "summary_bullets_en": [
+      "The article focuses on mimicking cancellous bone using 3D printed PLA gyroids.",
+      "The author expresses a clear preference for gyroid structures over traditional lattices.",
+      "The topic is humorously framed as a debate between lattice and gyroid supporters."
+    ],
+    "summary_bullets_cs": [
+      "Článek se zaměřuje na napodobení spongiózní kosti pomocí 3D tištěných gyroidů z materiálu PLA.",
+      "Autor vyjadřuje jasnou preferenci gyroidních struktur před klasickými mřížkovými strukturami.",
+      "Téma je uvedeno s nadsázkou jako debata mezi příznivci mřížek a gyroidů."
+    ],
+    "tags": [
+      "Material",
+      "Medical",
+      "PLA"
+    ],
+    "region": "WORLD"
+  },
+  {
+    "title": "Novinky ze světa 3D tisku, 16. prosince 2026: Kickstarter, rostlinná pryskyřice, aktualizace softwaru a další",
+    "summary": "We&#8217;re focusing on business and new products in today&#8217;s 3D Printing News Briefs! The Snapmaker U1 has reached 200,000 shipments, while Co Print raised $635,000 on Kickstarter for its Quadro...",
+    "image": "https://3dprint.com/wp-content/uploads/2026/12/2C401C58@98CFAC68.D943196B00000000-1024x576.png",
+    "source": "3DPrint.com | Additive Manufacturing Business",
+    "published": "2026-12-16T13:30:25+00:00",
+    "url": "https://3dprint.com/338727/3d-printing-news-briefs-12-16-2026/",
+    "forced_tags": [],
+    "title_en": "3D Printing News Briefs, December 16, 2026: Kickstarter, Plant-Based Resin, Software Updates, & More",
+    "summary_bullets_en": [
+      "Today's 3D Printing News Briefs focus on business and new products.",
+      "The Snapmaker U1 has reached 200,000 shipments.",
+      "Co Print raised $635,000 on Kickstarter for its Quadro.",
+      "The briefs also cover plant-based resin and software updates."
+    ],
+    "summary_bullets_cs": [
+      "Dnešní přehled novinek ze světa 3D tisku se zaměřuje na byznys a nové produkty.",
+      "Zařízení Snapmaker U1 dosáhlo milníku 200 000 dodaných kusů.",
+      "Společnost Co Print vybrala na Kickstarteru 635 000 dolarů na svůj produkt Quadro.",
+      "Souhrn se rovněž věnuje rostlinné pryskyřici a aktualizacím softwaru."
+    ],
+    "tags": [
+      "Hardware",
+      "Software",
+      "Material",
+      "Snapmaker",
+      "Co Print"
+    ],
+    "region": "WORLD"
+  },
+  {
+    "title": "3D tisk v roce 2026: uzavírání firem, restrukturalizace a druhé šance",
+    "summary": "Some of the 3D printing companies that were around at the beginning of 2026 won&#8217;t be here in 2027. Some have closed their doors, others have sold parts of their...",
+    "image": "https://3dprint.com/wp-content/uploads/2026/08/98c9cbe1-90ad-4d78-a155-43b9a2d73460.webp",
+    "source": "3DPrint.com | Additive Manufacturing Business",
+    "published": "2026-12-16T13:00:59+00:00",
+    "url": "https://3dprint.com/338650/3d-printing-in-2026-closures-restructuring-and-second-chances/",
+    "forced_tags": [],
+    "title_en": "3D Printing in 2026: Closures, Restructuring, and Second Chances",
+    "summary_bullets_en": [
+      "The article examines the state of 3D printing companies in 2026.",
+      "Some companies operating at the start of 2026 will no longer exist in 2027.",
+      "Several businesses have closed their doors, while others have sold off parts of their operations."
+    ],
+    "summary_bullets_cs": [
+      "Článek se věnuje situaci firem v oblasti 3D tisku v roce 2026.",
+      "Některé společnosti působící na začátku roku 2026 již v roce 2027 nebudou existovat.",
+      "Část firem ukončila svou činnost, zatímco jiné prodaly části svého podnikání."
+    ],
+    "tags": [
+      "Business",
+      "Market"
+    ],
+    "region": "WORLD"
+  },
+  {
+    "title": "Přehled roku 3D Printing Industry: Kam šly peníze v první polovině roku 2026",
+    "summary": "For every RMB 100 of gross profit Creality earned selling 3D printers in 2025, it earned roughly RMB 1 from a business with nearly three times the gross margin. That smaller business consisted largely of paid memberships and commissions on 3D models traded through Creality Cloud. The figures appeared in the prospectus Creality published in [&#8230;]",
+    "image": "https://3dprintingindustry.com/app/uploads/2026/09/PXL_20260824_023348409-scaled-1-360x240.jpg",
+    "source": "3D Printing Industry",
+    "published": "2026-12-16T11:52:11+00:00",
+    "url": "https://3dprintingindustry.com/news/3d-printing-industry-review-of-the-year-where-the-money-went-in-the-first-half-of-2026-290426/",
+    "forced_tags": [],
+    "title_en": "3D Printing Industry review of the year: Where the money went in the first half of 2026",
+    "summary_bullets_en": [
+      "For every RMB 100 of gross profit Creality earned selling 3D printers in 2025, it earned roughly RMB 1 from a smaller business.",
+      "That smaller business had nearly three times the gross margin compared to printer sales.",
+      "It consisted largely of paid memberships and commissions on 3D models traded through Creality Cloud.",
+      "The figures appeared in a prospectus published by Creality."
+    ],
+    "summary_bullets_cs": [
+      "Na každých 100 RMB hrubého zisku z prodeje 3D tiskáren v roce 2025 vydělala společnost Creality zhruba 1 RMB z jiného podnikání.",
+      "Tento menší segment dosahoval téměř trojnásobné hrubé marže oproti prodeji tiskáren.",
+      "Příjmy pocházely převážně z placených členství a provizí z 3D modelů obchodovaných přes Creality Cloud.",
+      "Údaje pocházejí z prospektu zveřejněného společností Creality."
+    ],
+    "tags": [
+      "Hardware",
+      "Software",
+      "Services",
+      "Creality",
+      "Creality Cloud"
+    ],
+    "region": "WORLD"
+  },
+  {
+    "title": "Snapmaker U1 překonal hranici 200 000 dodaných kusů jako první 3D tiskárna s výměnou tiskových hlav",
+    "summary": "Shenzhen company Snapmaker has shipped 200,000 U1 3D printers worldwide. The U1 is now Snapmaker&#8217;s best-selling product. To mark the milestone, the company is running a community event called &#8220;Count Yours In!&#8221; with US$30,000 in prizes for U1 owners. &#8220;Shipping 200,000 U1 printers is a major milestone for Snapmaker. It is now our best-selling product,&#8221; [&#8230;]",
+    "image": "https://3dprintingindustry.com/app/uploads/2026/12/2C401C5898CFAC68.D943196B00000000-1-360x240.jpg",
+    "source": "3D Printing Industry",
+    "published": "2026-12-16T11:22:35+00:00",
+    "url": "https://3dprintingindustry.com/news/snapmaker-u1-passes-200000-units-shipped-a-first-for-a-toolchanger-3d-printer-290274/",
+    "forced_tags": [],
+    "title_en": "Snapmaker U1 Passes 200,000 Units Shipped, a First for a Toolchanger 3D Printer",
+    "summary_bullets_en": [
+      "Shenzhen-based Snapmaker has shipped 200,000 units of its U1 3D printer worldwide.",
+      "The U1 has become Snapmaker’s best-selling product.",
+      "To celebrate the milestone, the company is hosting the “Count Yours In!” community event with US$30,000 in prizes for U1 owners."
+    ],
+    "summary_bullets_cs": [
+      "Společnost Snapmaker ze Šen-čenu dodala po celém světě již 200 000 kusů 3D tiskárny U1.",
+      "Model U1 se stal nejprodávanějším produktem značky Snapmaker.",
+      "Na oslavu tohoto milníku firma pořádá komunitní akci „Count Yours In!“ s cenami v hodnotě 30 000 USD pro majitele tiskárny U1."
+    ],
+    "tags": [
+      "Hardware",
+      "Snapmaker"
+    ],
+    "region": "WORLD"
+  },
+  {
     "title": "Klíčové momenty aditivní výroby #16: GE se mění ze zákazníka v OEM",
     "summary": "One of AM's biggest users makes two big investments.",
     "image": "https://storage.ghost.io/c/f0/da/f0da4f6a-82b1-46cf-ab14-3cc5e6b2d473/content/images/2026/12/AM---s-Defining-Moments--9--1.png",
