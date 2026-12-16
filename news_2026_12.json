@@ -1,5 +1,58 @@
 [
   {
+    "title": "Klíčové momenty aditivní výroby #16: GE se mění ze zákazníka v OEM",
+    "summary": "One of AM's biggest users makes two big investments.",
+    "image": "https://storage.ghost.io/c/f0/da/f0da4f6a-82b1-46cf-ab14-3cc5e6b2d473/content/images/2026/12/AM---s-Defining-Moments--9--1.png",
+    "source": "TCT Magazine",
+    "published": "2026-12-16T09:05:08+00:00",
+    "url": "https://www.tctmagazine.com/ams-defining-moments-16-ge-goes-from-customer-to-oem/",
+    "forced_tags": [],
+    "title_en": "AM's Defining Moments #16: GE goes from customer to OEM",
+    "summary_bullets_en": [
+      "Part of the AM's Defining Moments series (#16) by TCT Magazine.",
+      "Focuses on GE's transition from an additive manufacturing customer to an OEM.",
+      "Highlights two major investments made by one of the largest users of additive manufacturing."
+    ],
+    "summary_bullets_cs": [
+      "Součást série Klíčové momenty aditivní výroby (#16) magazínu TCT Magazine.",
+      "Zaměřuje se na přechod společnosti GE z role zákazníka aditivní výroby na OEM výrobce.",
+      "Upozorňuje na dvě velké investice jednoho z největších uživatelů aditivní výroby."
+    ],
+    "tags": [
+      "GE",
+      "Investments",
+      "Additive Manufacturing"
+    ],
+    "region": "US"
+  },
+  {
+    "title": "Výzkum samoopravných materiálů pro 4D tisk na EPFL",
+    "summary": "Researchers at Switzerland&#8217;s École Polytechnique Fédérale de Lausanne (EPFL) have looked into 4D printing materials. A team has created reconfigurable self-healing materials using an inexpensive, commercial MONO3-MZ4 DLP printer from...",
+    "image": "https://3dprint.com/wp-content/uploads/2026/12/epfl2.jpg",
+    "source": "3DPrint.com | Additive Manufacturing Business",
+    "published": "2026-12-16T07:00:50+00:00",
+    "url": "https://3dprint.com/338764/self-healing-4d-printing-materials-research-at-epfl/",
+    "forced_tags": [],
+    "title_en": "Self Healing 4D Printing Materials Research at EPFL",
+    "summary_bullets_en": [
+      "Researchers at Switzerland’s École Polytechnique Fédérale de Lausanne (EPFL) investigated 4D printing materials.",
+      "The team created reconfigurable self-healing materials.",
+      "They used an inexpensive, commercial MONO3-MZ4 DLP printer."
+    ],
+    "summary_bullets_cs": [
+      "Výzkumníci ze švýcarského institutu École Polytechnique Fédérale de Lausanne (EPFL) se zabývají materiály pro 4D tisk.",
+      "Tým vytvořil rekonfigurovatelné samoopravné materiály.",
+      "K tisku využili cenově dostupnou komerční DLP tiskárnu MONO3-MZ4."
+    ],
+    "tags": [
+      "Material",
+      "Hardware",
+      "EPFL",
+      "MONO3-MZ4"
+    ],
+    "region": "CH"
+  },
+  {
     "title": "LEGO 3D tiskne mechanismus pro své nové hodiny",
     "summary": "The Danish toy giant LEGO has added a new 3D-printed part to its collection. Following the train and the miniature piano, the clock mechanism from the new &#8220;Clock Tower&#8221; set joins the LEGO Icons series. This toy line features modular&#8230;",
     "image": "https://www.3dnatives.com/en/wp-content/uploads/sites/2/2026/12/Cover_LEGO-cover-version.jpg",
