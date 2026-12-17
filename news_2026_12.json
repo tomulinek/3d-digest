@@ -1,5 +1,84 @@
 [
   {
+    "title": "Farsoon dodal společnosti Jiuhe tři 10laserové 3D tiskárny",
+    "summary": "Chinese 3D printer manufacturer Farsoon Technologies has delivered three FS812M-U metal 3D printers based on laser powder bed fusion (LPBF) to Jiuhe Advanced Science and Technology (Zhuzhou) Co., Ltd., which is establishing an additive manufacturing facility focused on commercial space applications. Announced this month, the delivery comprises systems equipped with ten lasers each and build [&#8230;]",
+    "image": "https://3dprintingindustry.com/app/uploads/2026/12/Farsoon-FS812M-U-large-format-metal-3D-printer-360x240.jpg",
+    "source": "3D Printing Industry",
+    "published": "2026-12-17T09:52:45+00:00",
+    "url": "https://3dprintingindustry.com/news/farsoon-delivers-three-10-laser-3d-printers-to-jiuhe-290452/",
+    "forced_tags": [],
+    "title_en": "Farsoon delivers three 10-laser 3D printers to Jiuhe",
+    "summary_bullets_en": [
+      "Chinese 3D printer manufacturer Farsoon Technologies delivered three FS812M-U metal 3D printers to Jiuhe Advanced Science and Technology.",
+      "The systems are based on laser powder bed fusion (LPBF) technology and are equipped with ten lasers each.",
+      "Jiuhe is establishing an additive manufacturing facility focused on commercial space applications."
+    ],
+    "summary_bullets_cs": [
+      "Čínský výrobce 3D tiskáren Farsoon Technologies dodal tři kovové 3D tiskárny FS812M-U společnosti Jiuhe Advanced Science and Technology.",
+      "Zařízení využívají laserový 3D tisk z kovového prášku (LPBF) a každé z nich je vybaveno deseti lasery.",
+      "Společnost Jiuhe buduje závod pro aditivní výrobu zaměřený na komerční vesmírné aplikace."
+    ],
+    "tags": [
+      "Hardware",
+      "Farsoon Technologies",
+      "Jiuhe"
+    ],
+    "region": "CN"
+  },
+  {
+    "title": "BLT a VITVAST představily 103g 3D tištěné kolo pro rover",
+    "summary": "Chinese metal additive manufacturing company Bright Laser Technologies (BLT) and VITVAST Technology Company Limited have showcased a 103 g 3D printed titanium alloy wheel designed for potential lunar and planetary exploration applications at the 16th China International Aviation and Aerospace Exhibition (Airshow China 2026). Developed by VITVAST, the flexible wheel features a programmable lattice architecture [&#8230;]",
+    "image": "https://3dprintingindustry.com/app/uploads/2026/12/BLT-3D-Printed-Flexible-Wheel-DetailEFBC884EFBC89-360x240.png",
+    "source": "3D Printing Industry",
+    "published": "2026-12-17T09:50:38+00:00",
+    "url": "https://3dprintingindustry.com/news/blt-and-vitvast-showcase-103-g-3d-printed-rover-wheel-290449/",
+    "forced_tags": [],
+    "title_en": "BLT and VITVAST showcase 103 g 3D printed rover wheel",
+    "summary_bullets_en": [
+      "Bright Laser Technologies (BLT) and VITVAST showcased a 103 g 3D printed titanium alloy wheel.",
+      "The wheel was presented at the 16th China International Aviation and Aerospace Exhibition (Airshow China 2026).",
+      "Developed by VITVAST, it is designed for potential lunar and planetary exploration applications.",
+      "The flexible wheel features a programmable lattice architecture."
+    ],
+    "summary_bullets_cs": [
+      "Společnosti Bright Laser Technologies (BLT) a VITVAST představily 3D tištěné kolo z titanové slitiny o hmotnosti 103 g.",
+      "Kolo bylo vystaveno na 16. ročníku veletrhu China International Aviation and Aerospace Exhibition (Airshow China 2026).",
+      "Kolo vyvinula společnost VITVAST pro potenciální využití při průzkumu Měsíce a planet.",
+      "Pružné kolo má programovatelnou mřížkovou strukturu."
+    ],
+    "tags": [
+      "Aerospace",
+      "Material",
+      "BLT",
+      "VITVAST"
+    ],
+    "region": "CN"
+  },
+  {
+    "title": "Zásadní momenty aditivní výroby #17: Made In Space a výroba pro vesmír",
+    "summary": "One part inspires an entire industry.",
+    "image": "https://storage.ghost.io/c/f0/da/f0da4f6a-82b1-46cf-ab14-3cc5e6b2d473/content/images/2026/12/AM---s-Defining-Moments--10--1.png",
+    "source": "TCT Magazine",
+    "published": "2026-12-17T06:00:00+00:00",
+    "url": "https://www.tctmagazine.com/ams-defining-moments-17-made-in-space-and-making-for-space/",
+    "forced_tags": [],
+    "title_en": "AM's Defining Moments #17: Made In Space and making for space",
+    "summary_bullets_en": [
+      "Part 17 of the AM's Defining Moments series.",
+      "Focuses on Made In Space and manufacturing for space.",
+      "Highlights how one part inspires an entire industry."
+    ],
+    "summary_bullets_cs": [
+      "17. díl série o zásadních momentech aditivní výroby.",
+      "Zaměřuje se na Made In Space a výrobu pro vesmír.",
+      "Ukazuje, jak jeden díl inspiruje celé odvětví."
+    ],
+    "tags": [
+      "Made In Space"
+    ],
+    "region": "WORLD"
+  },
+  {
     "title": "Jak studio Wētā Workshop 3D vytisklo dokonalého manžela ve filmu Wicker",
     "summary": "In Wicker, Olivia Colman&#8217;s character orders the perfect husband. He looks hand-woven, but he&#8217;s actually made of 3D printed TPU. New Zealand studio Wētā Workshop created the character, who is played by Alexander Skarsgård. The studio has now revealed how&#8230;",
     "image": "https://www.3dnatives.com/en/wp-content/uploads/sites/2/2026/12/Wicker-Cover-cover-version.jpg",
