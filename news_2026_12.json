@@ -1,5 +1,61 @@
 [
   {
+    "title": "Čtyři velikosti, 15 barev: Seznamte se s 3D tištěnými kabelkami od nown",
+    "summary": "Love the same handbag in more than one color? nown has plenty to choose from. The Doha, Qatar-based design studio’s first collection of 3D printed handbags comes in four sizes...",
+    "image": "https://3dprint.com/wp-content/uploads/2026/12/col-denim-balcony-1600.avif",
+    "source": "3DPrint.com | Additive Manufacturing Business",
+    "published": "2026-12-20T13:00:58+00:00",
+    "url": "https://3dprint.com/339151/four-sizes-15-colors-meet-nowns-3d-printed-handbags/",
+    "forced_tags": [],
+    "title_en": "Four Sizes, 15 Colors: Meet nown’s 3D Printed Handbags",
+    "summary_bullets_en": [
+      "nown is a design studio based in Doha, Qatar.",
+      "The studio's first collection consists of 3D printed handbags.",
+      "The handbags are offered in four sizes and 15 colors."
+    ],
+    "summary_bullets_cs": [
+      "Designové studio nown sídlí v katarském Dauhá.",
+      "Jeho první kolekce zahrnuje 3D tištěné kabelky.",
+      "Kabelky jsou dostupné ve čtyřech velikostech a 15 barevných variantách."
+    ],
+    "tags": [
+      "3D Printing",
+      "Fashion",
+      "Consumer Goods",
+      "nown"
+    ],
+    "region": "QA"
+  },
+  {
+    "title": "Ve srovnání s hobby dílnou se až příliš vyptávám",
+    "summary": "Proč se vyptávám víc než hobby dílna: návrh a prototypy, výběr technologie i materiálu, opakovaná malosériová výroba i zavedení 3D tisku přímo u vás.",
+    "image": "https://blog.aditivni.cz/_astro/ADITIVNI-cz-profi-3D-tiskove-studio-2027.BtOxu6Ov.jpg",
+    "source": "Blog ADITIVNÍ.cz",
+    "published": "2026-12-20T11:00:00+00:00",
+    "url": "https://blog.aditivni.cz/blog/ve-srovnani-s-hobby-dilnou-se-vyptavam/",
+    "forced_tags": [
+      "ADITIVNI.cz"
+    ],
+    "title_en": "Compared to a hobby workshop, I ask too many questions",
+    "summary_bullets_en": [
+      "The article explains why a professional 3D printing provider asks customers for more details than a hobby workshop.",
+      "Emphasis is placed on proper design, prototyping, and selecting the right technology and material.",
+      "Services also include repeatable small-batch production.",
+      "The offering also covers implementing 3D printing directly at the customer's site."
+    ],
+    "summary_bullets_cs": [
+      "Článek vysvětluje, proč se profesionální poskytovatel 3D tisku ptá zákazníků na více detailů než hobby dílna.",
+      "Důraz je kladen na správný návrh, prototypování a výběr vhodné technologie i materiálu.",
+      "Služby zahrnují také opakovanou malosériovou výrobu.",
+      "Součástí nabídky je rovněž zavedení 3D tisku přímo u zákazníka."
+    ],
+    "tags": [
+      "Services",
+      "ADITIVNI.cz"
+    ],
+    "region": "CZ"
+  },
+  {
     "title": "Klíčové momenty aditivní výroby #20: Boom (nebo krach?) SPAC!",
     "summary": "AM companies go public in their droves... for no good reason at all.",
     "image": "https://storage.ghost.io/c/f0/da/f0da4f6a-82b1-46cf-ab14-3cc5e6b2d473/content/images/2026/12/AM---s-Defining-Moments--11-.png",
@@ -706,6 +762,34 @@
       "Business",
       "Market",
       "M&A"
+    ],
+    "region": "WORLD"
+  },
+  {
+    "title": "Pohodlné boty 3D tištěné na míru",
+    "summary": "Když přestanou vyrábět vaše oblíbené měkoučké pantofle, nebo chcete něco na míru, 3D tisk je překvapivě zajímavou volbou. Podívejte se sami.",
+    "image": "https://blog.aditivni.cz/_astro/3D-tistene-pantofle-boty-na-miru.Dz3ZculF.jpg",
+    "source": "Blog ADITIVNÍ.cz",
+    "published": "2026-12-17T11:00:00+00:00",
+    "url": "https://blog.aditivni.cz/blog/pohodlne-3d-tistene-boty-na-miru/",
+    "forced_tags": [
+      "ADITIVNI.cz"
+    ],
+    "title_en": "Comfortable custom 3D printed shoes",
+    "summary_bullets_en": [
+      "3D printing offers an interesting option for manufacturing custom footwear.",
+      "The technology can serve as a replacement when favorite soft slippers are discontinued.",
+      "The article explores the use of additive manufacturing for creating comfortable shoes."
+    ],
+    "summary_bullets_cs": [
+      "3D tisk představuje zajímavou možnost pro výrobu obuvi na míru.",
+      "Technologie může posloužit jako náhrada, pokud se přestanou vyrábět oblíbené měkké pantofle.",
+      "Článek přibližuje využití aditivní výroby pro tvorbu pohodlných bot."
+    ],
+    "tags": [
+      "3D Printing",
+      "Footwear",
+      "ADITIVNI.cz"
     ],
     "region": "WORLD"
   },
