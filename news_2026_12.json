@@ -1,5 +1,305 @@
 [
   {
+    "title": "Klíčové momenty aditivní výroby: Divoká karta – první 3D tištěný maloobchodní prvek LEGO",
+    "summary": "As chosen by Oliver Johnson, Editor, Med-Tech Insights",
+    "image": "https://storage.ghost.io/c/f0/da/f0da4f6a-82b1-46cf-ab14-3cc5e6b2d473/content/images/2026/12/AM---s-Defining-Moments--13--1.png",
+    "source": "TCT Magazine",
+    "published": "2026-12-21T14:25:43+00:00",
+    "url": "https://www.tctmagazine.com/ams-defining-moments-wildcard-choice-legos-first-3d-printed-retail-element/",
+    "forced_tags": [],
+    "title_en": "AM's Defining Moments: Wildcard Choice - LEGO’s first 3D-printed retail element",
+    "summary_bullets_en": [
+      "Feature in TCT Magazine's AM's Defining Moments series.",
+      "Highlights LEGO’s first 3D-printed retail element as a wildcard choice.",
+      "Selected by Oliver Johnson, Editor of Med-Tech Insights."
+    ],
+    "summary_bullets_cs": [
+      "Článek ze série „AM's Defining Moments“ magazínu TCT Magazine.",
+      "Jako divokou kartu vyzdvihuje první 3D tištěný maloobchodní prvek společnosti LEGO.",
+      "Výběr provedl Oliver Johnson, editor Med-Tech Insights."
+    ],
+    "tags": [
+      "Additive Manufacturing",
+      "LEGO"
+    ],
+    "region": "WORLD"
+  },
+  {
+    "title": "Předpovědi a výhled pro rok 2027: Software pro 3D tisk",
+    "summary": "With interest, investment, and deployment of AI exploding, this, also for additive manufacturing, was the year of AI. Now the bubble looks deflated. The companies in the industry would need...",
+    "image": "https://3dprint.com/wp-content/uploads/2026/10/fs1-v23-safety-room-home-1-1024x576.webp",
+    "source": "3DPrint.com | Additive Manufacturing Business",
+    "published": "2026-12-21T14:00:27+00:00",
+    "url": "https://3dprint.com/337731/2027-predictions-and-outlook-3d-printing-software/",
+    "forced_tags": [],
+    "title_en": "2027 Predictions and Outlook: 3D Printing Software",
+    "summary_bullets_en": [
+      "The article focuses on 2027 predictions and outlook for 3D printing software.",
+      "Interest, investment, and deployment of AI exploded, making it the year of AI for additive manufacturing as well.",
+      "The AI bubble now appears to be deflated, requiring companies in the industry to adapt."
+    ],
+    "summary_bullets_cs": [
+      "Článek se zaměřuje na předpovědi a výhled pro software pro 3D tisk na rok 2027.",
+      "Zájem o umělou inteligenci, investice do ní a její nasazení prudce vzrostly, což se projevilo i v aditivní výrobě.",
+      "Bublina kolem umělé inteligence nyní vypadá splaskle a firmy v oboru na to budou muset reagovat."
+    ],
+    "tags": [
+      "Software"
+    ],
+    "region": "WORLD"
+  },
+  {
+    "title": "Přehled roku podle 3D Printing Industry: leden 2026",
+    "summary": "Velo3D’s $32.6 million agreement with the US Defense Innovation Unit put a defined production problem at the centre of January’s additive manufacturing news. Working with the US Navy and a major defence contractor, the company was tasked with prototyping and qualifying components to relieve a bottleneck affecting a weapons programme. The award committed money to [&#8230;]",
+    "image": "https://3dprintingindustry.com/app/uploads/2026/01/image-8.png",
+    "source": "3D Printing Industry",
+    "published": "2026-12-21T13:59:43+00:00",
+    "url": "https://3dprintingindustry.com/news/3d-printing-industry-review-of-the-year-january-2026-290546/",
+    "forced_tags": [],
+    "title_en": "3D Printing Industry review of the year: January 2026",
+    "summary_bullets_en": [
+      "Velo3D signed a $32.6 million agreement with the US Defense Innovation Unit.",
+      "The company is tasked with prototyping and qualifying components for a weapons programme.",
+      "The project involves collaboration with the US Navy and a major defence contractor.",
+      "The award aims to relieve a production bottleneck using additive manufacturing."
+    ],
+    "summary_bullets_cs": [
+      "Společnost Velo3D uzavřela dohodu v hodnotě 32,6 milionu dolarů s americkou organizací Defense Innovation Unit.",
+      "Firma má za úkol prototypovat a kvalifikovat komponenty pro zbrojní program.",
+      "Projekt probíhá ve spolupráci s americkým námořnictvem a významným dodavatelem v oblasti obrany.",
+      "Cílem zakázky je odstranit výrobní úzké hrdlo pomocí aditivní výroby."
+    ],
+    "tags": [
+      "Hardware",
+      "Services",
+      "Velo3D",
+      "Defense"
+    ],
+    "region": "US"
+  },
+  {
+    "title": "50. prodaný systém DPS od výrobce AM elektroniky XTPL míří do Fraunhofer IKTS",
+    "summary": "China and the US appear to be in the process of creating more formidable barriers between their respective chip supply chains (it would certainly be hard to create less formidable...",
+    "image": "https://3dprint.com/wp-content/uploads/2026/12/DPS_TPL_2-1024x714.jpg",
+    "source": "3DPrint.com | Additive Manufacturing Business",
+    "published": "2026-12-21T13:30:45+00:00",
+    "url": "https://3dprint.com/339096/am-electronics-oem-xtpls-50th-dps-system-sold-goes-to-fraunhofer-ikts/",
+    "forced_tags": [],
+    "title_en": "AM Electronics OEM XTPL’s 50th DPS System Sold Goes to Fraunhofer IKTS",
+    "summary_bullets_en": [
+      "AM electronics OEM XTPL has sold its 50th DPS system.",
+      "The 50th system is going to Fraunhofer IKTS.",
+      "The article also mentions China and the US creating barriers between their chip supply chains."
+    ],
+    "summary_bullets_cs": [
+      "Výrobce elektroniky pro aditivní výrobu (AM) XTPL prodal svůj 50. systém DPS.",
+      "Zařízení bylo prodáno institutu Fraunhofer IKTS.",
+      "Text se rovněž zmiňuje o vytváření bariér mezi dodavatelskými řetězci čipů v Číně a USA."
+    ],
+    "tags": [
+      "Hardware",
+      "XTPL",
+      "Fraunhofer IKTS"
+    ],
+    "region": "DE"
+  },
+  {
+    "title": "Zlomové momenty aditivní výroby #21: Bambu Lab mění pravidla hry",
+    "summary": "Chinese desktop machines dominate sales.",
+    "image": "https://storage.ghost.io/c/f0/da/f0da4f6a-82b1-46cf-ab14-3cc5e6b2d473/content/images/2026/12/AM---s-Defining-Moments--11--1.png",
+    "source": "TCT Magazine",
+    "published": "2026-12-21T13:02:49+00:00",
+    "url": "https://www.tctmagazine.com/ams-defining-moments-21-bambu-lab-changes-the-game/",
+    "forced_tags": [],
+    "title_en": "AM's Defining Moments #21: Bambu Lab changes the game",
+    "summary_bullets_en": [
+      "The article from the AM's Defining Moments series focuses on Bambu Lab.",
+      "Chinese desktop machines dominate sales.",
+      "Bambu Lab is changing the game in the market."
+    ],
+    "summary_bullets_cs": [
+      "Článek ze série o zlomových momentech aditivní výroby se zaměřuje na značku Bambu Lab.",
+      "Čínské stolní stroje dominují prodejům.",
+      "Bambu Lab zásadně mění situaci na trhu."
+    ],
+    "tags": [
+      "Hardware",
+      "Bambu Lab"
+    ],
+    "region": "CN"
+  },
+  {
+    "title": "Výzkumníci nastínili uzavřený 2PP biotisk pomocí endoskopu přímo v těle",
+    "summary": "A new paper in Advanced Science by researchers Amirbahador Zeynali, Mangirdas Malinauskas, and Giuseppe Chirico outlines how to 3D print tissue inside the body. As explained in &#8220;Closing the Loop: High-Precision...",
+    "image": "https://3dprint.com/wp-content/uploads/2026/12/wow4-1024x805.jpg",
+    "source": "3DPrint.com | Additive Manufacturing Business",
+    "published": "2026-12-21T13:00:33+00:00",
+    "url": "https://3dprint.com/338964/closed-loop-2pp-bioprinting-via-an-endoscope-in-the-body/",
+    "forced_tags": [],
+    "title_en": "Researchers Outline Closed Loop 2PP Bioprinting Via an Endoscope In the Body",
+    "summary_bullets_en": [
+      "A new paper published in Advanced Science outlines how to 3D print tissue inside the body.",
+      "The research was authored by Amirbahador Zeynali, Mangirdas Malinauskas, and Giuseppe Chirico.",
+      "The approach focuses on closed-loop 2PP bioprinting delivered via an endoscope."
+    ],
+    "summary_bullets_cs": [
+      "Nová studie v časopise Advanced Science popisuje způsob 3D tisku tkáně uvnitř těla.",
+      "Autory výzkumu jsou Amirbahador Zeynali, Mangirdas Malinauskas a Giuseppe Chirico.",
+      "Metoda využívá dvoufotonovou polymerizaci (2PP) v uzavřené smyčce prostřednictvím endoskopu."
+    ],
+    "tags": [
+      "Bioprinting",
+      "2PP",
+      "Research",
+      "Medical"
+    ],
+    "region": "WORLD"
+  },
+  {
+    "title": "Instruct3D získává financování od ARIA na ukrytí kryptografických podpisů do kovových 3D tištěných dílů",
+    "summary": "UK metal additive manufacturing specialist Instruct3D has secured funding from the Advanced Research and Invention Agency (ARIA) for Project INSIGNIA, an 18-month effort to make laser powder bed fusion (LPBF) parts carry their own proof of authenticity inside the metal. The company plans to engineer the internal microstructure of printed components so that each one [&#8230;]",
+    "image": "https://3dprintingindustry.com/app/uploads/2026/09/IMG_5112-scaled-1-360x240.jpg",
+    "source": "3D Printing Industry",
+    "published": "2026-12-21T11:51:46+00:00",
+    "url": "https://3dprintingindustry.com/news/instruct3d-wins-aria-funding-to-hide-cryptographic-signatures-inside-metal-3d-printed-parts-290527/",
+    "forced_tags": [],
+    "title_en": "Instruct3D wins ARIA funding to hide cryptographic signatures inside metal 3D printed parts",
+    "summary_bullets_en": [
+      "UK metal additive manufacturing specialist Instruct3D secured funding from the Advanced Research and Invention Agency (ARIA).",
+      "The funding supports Project INSIGNIA, an 18-month research effort.",
+      "The goal is to make laser powder bed fusion (LPBF) parts carry their own proof of authenticity inside the metal.",
+      "Instruct3D plans to engineer the internal microstructure of printed components to embed cryptographic signatures."
+    ],
+    "summary_bullets_cs": [
+      "Britský specialista na aditivní výrobu kovů Instruct3D získal financování od agentury ARIA (Advanced Research and Invention Agency).",
+      "Prostředky jsou určeny pro 18měsíční projekt INSIGNIA.",
+      "Cílem je zajistit, aby díly vyrobené laserovým 3D tiskem z kovového prášku (LPBF) nesly vlastní důkaz pravosti přímo uvnitř kovu.",
+      "Společnost plánuje upravit vnitřní mikrostrukturu tištěných komponent tak, aby obsahovala kryptografické podpisy."
+    ],
+    "tags": [
+      "LPBF",
+      "Metal AM",
+      "Research",
+      "Instruct3D",
+      "ARIA"
+    ],
+    "region": "GB"
+  },
+  {
+    "title": "Jižní Korea vybrala Čondžu pro výzkumné centrum 3D tisku potravin za 10,5 miliardy KRW",
+    "summary": "South Korea&#8217;s Ministry of Agriculture, Food and Rural Affairs (MAFRA) has chosen the city of Jeonju to host a new food tech research support center focused on 3D food printing. The project has a total budget of KRW 10.5 billion, with half of it, KRW 5.25 billion, coming from national funds. The building is scheduled [&#8230;]",
+    "image": "https://3dprintingindustry.com/app/uploads/2026/12/d55444e8-71a1-41ce-b06d-11f99265d2be-360x240.jpg",
+    "source": "3D Printing Industry",
+    "published": "2026-12-21T11:43:27+00:00",
+    "url": "https://3dprintingindustry.com/news/south-korea-selects-jeonju-for-krw-10-5-billion-3d-food-printing-research-center-290516/",
+    "forced_tags": [],
+    "title_en": "South Korea selects Jeonju for KRW 10.5 billion 3D food printing research center",
+    "summary_bullets_en": [
+      "South Korea’s Ministry of Agriculture, Food and Rural Affairs (MAFRA) selected Jeonju for a new food tech research support center.",
+      "The new center will focus on 3D food printing.",
+      "The project has a total budget of KRW 10.5 billion.",
+      "Half of the funding, KRW 5.25 billion, comes from national funds."
+    ],
+    "summary_bullets_cs": [
+      "Jihokorejské ministerstvo zemědělství, potravinářství a venkova (MAFRA) vybralo město Čondžu pro nové výzkumné centrum potravinářských technologií.",
+      "Nové podpůrné centrum se zaměří na 3D tisk potravin.",
+      "Celkový rozpočet projektu činí 10,5 miliardy KRW.",
+      "Polovina rozpočtu, tedy 5,25 miliardy KRW, pochází ze státních fondů."
+    ],
+    "tags": [
+      "3D Food Printing",
+      "Research",
+      "MAFRA"
+    ],
+    "region": "KR"
+  },
+  {
+    "title": "Massivit přináší digitální výrobu nástrojů RapidWings do Indie prostřednictvím aliance s Lohia",
+    "summary": "Israeli industrial technology company Massivit has made Lohia Aerospace Systems its first manufacturing partner in India. The deal gives Lohia, based in Kanpur, the rights to produce Massivit&#8217;s 3D printed tooling for aerospace and defense programs, both for Indian customers and for export. Lohia becomes a Joint Manufacturing Alliance (JMA) partner under Massivit&#8217;s RapidWings platform [&#8230;]",
+    "image": "https://3dprintingindustry.com/app/uploads/2026/12/Lohia-Facility-Kanpur-India-1-1-360x240.jpg",
+    "source": "3D Printing Industry",
+    "published": "2026-12-21T11:27:33+00:00",
+    "url": "https://3dprintingindustry.com/news/massivit-brings-rapidwings-digital-tooling-to-india-through-lohia-alliance-290448/",
+    "forced_tags": [],
+    "title_en": "Massivit Brings RapidWings Digital Tooling to India Through Lohia Alliance",
+    "summary_bullets_en": [
+      "Israeli industrial technology company Massivit has named Lohia Aerospace Systems as its first manufacturing partner in India.",
+      "Kanpur-based Lohia receives the rights to produce Massivit’s 3D printed tooling for aerospace and defense programs.",
+      "The agreement covers production for both Indian customers and export markets.",
+      "Lohia joins as a Joint Manufacturing Alliance (JMA) partner under Massivit’s RapidWings platform."
+    ],
+    "summary_bullets_cs": [
+      "Izraelská průmyslová technologická společnost Massivit si vybrala firmu Lohia Aerospace Systems jako svého prvního výrobního partnera v Indii.",
+      "Společnost Lohia se sídlem v Kánpuru získává práva na výrobu 3D tištěných nástrojů Massivit pro letecké a obranné programy.",
+      "Dohoda pokrývá výrobu jak pro indické zákazníky, tak pro export.",
+      "Lohia se tak stává partnerem programu Joint Manufacturing Alliance (JMA) v rámci platformy RapidWings."
+    ],
+    "tags": [
+      "Services",
+      "Hardware",
+      "Aerospace",
+      "Defense",
+      "Massivit",
+      "Lohia Aerospace Systems"
+    ],
+    "region": "IN"
+  },
+  {
+    "title": "NASA nabízí až 225 000 dolarů na tisk kovových leteckých a kosmických dílů větších než jeden metr kombinací LPBF a DED",
+    "summary": "NASA is funding small businesses to develop hybrid metal additive manufacturing (metal AM) methods for high-precision aerospace parts that measure more than one meter. The call is part of a Small Business Innovation Research (SBIR) Phase I solicitation. Each selected project can receive up to $225,000 and has six months to finish. The subtopic, ENABLE.01.27A, [&#8230;]",
+    "image": "https://3dprintingindustry.com/app/uploads/2026/08/NASA2.jpg",
+    "source": "3D Printing Industry",
+    "published": "2026-12-21T11:18:31+00:00",
+    "url": "https://3dprintingindustry.com/news/nasa-offers-up-to-225000-to-print-metal-aerospace-parts-larger-than-one-meter-by-combining-lpbf-and-ded-290496/",
+    "forced_tags": [],
+    "title_en": "NASA Offers Up to $225,000 to Print Metal Aerospace Parts Larger Than One Meter by Combining LPBF and DED",
+    "summary_bullets_en": [
+      "NASA is funding small businesses to develop hybrid metal additive manufacturing methods.",
+      "The goal is to produce high-precision aerospace parts larger than one meter by combining LPBF and DED.",
+      "The call is part of a Small Business Innovation Research (SBIR) Phase I solicitation under subtopic ENABLE.01.27A.",
+      "Each selected project can receive up to $225,000 and has six months to complete."
+    ],
+    "summary_bullets_cs": [
+      "NASA financuje malé firmy na vývoj hybridních metod kovové aditivní výroby.",
+      "Cílem jsou vysoce přesné letecké a kosmické díly větší než jeden metr kombinující technologie LPBF a DED.",
+      "Výzva je součástí programu Small Business Innovation Research (SBIR) Phase I pod tématem ENABLE.01.27A.",
+      "Každý vybraný projekt může získat až 225 000 dolarů a má na dokončení šest měsíců."
+    ],
+    "tags": [
+      "Hardware",
+      "NASA"
+    ],
+    "region": "US"
+  },
+  {
+    "title": "Lincsolution a Hanwha Ocean budou 3D tisknout již nevyráběné díly pro námořní lodě a ponorky",
+    "summary": "South Korean 3D printing company Lincsolution and shipbuilder Hanwha Ocean have agreed to work together on applying additive manufacturing (AM) to the maintenance, repair, and overhaul (MRO) of naval ships and submarines. The memorandum of understanding (MOU) was signed on December 11 and announced on December 15. The agreement addresses a supply problem in naval [&#8230;]",
+    "image": "https://3dprintingindustry.com/app/uploads/2026/12/naval-parts-360x240.jpg",
+    "source": "3D Printing Industry",
+    "published": "2026-12-21T11:10:11+00:00",
+    "url": "https://3dprintingindustry.com/news/lincsolution-and-hanwha-ocean-to-3d-print-discontinued-parts-for-naval-ships-and-submarines-290491/",
+    "forced_tags": [],
+    "title_en": "Lincsolution and Hanwha Ocean to 3D Print Discontinued Parts for Naval Ships and Submarines",
+    "summary_bullets_en": [
+      "South Korean 3D printing company Lincsolution and shipbuilder Hanwha Ocean agreed to collaborate on additive manufacturing.",
+      "The partnership focuses on applying AM to the maintenance, repair, and overhaul (MRO) of naval ships and submarines.",
+      "The memorandum of understanding (MOU) was signed on December 11 and announced on December 15.",
+      "The agreement addresses supply chain challenges for discontinued parts in the naval sector."
+    ],
+    "summary_bullets_cs": [
+      "Jihokorejská společnost Lincsolution zabývající se 3D tiskem a loděnice Hanwha Ocean se dohodly na spolupráci v oblasti aditivní výroby.",
+      "Partnerství se zaměřuje na využití 3D tisku při údržbě, opravách a generálních opravách (MRO) námořních lodí a ponorek.",
+      "Memorandum o porozumění (MOU) bylo podepsáno 11. prosince a veřejně oznámeno 15. prosince.",
+      "Dohoda řeší problémy se zásobováním již nevyráběných náhradních dílů v námořním sektoru."
+    ],
+    "tags": [
+      "Services",
+      "Lincsolution",
+      "Hanwha Ocean"
+    ],
+    "region": "KR"
+  },
+  {
     "title": "Vánoční speciál: TOP 7 trendů na trhu aditivní výroby v roce 2026",
     "summary": "The 3D printing market continues to grow, but more brands are disappearing. China and the defence industry captured most of it.",
     "image": "https://substackcdn.com/image/fetch/$s_!ktJJ!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F348f7e96-70ad-45c9-a3e4-316b1739cd0a_1536x1024.jpeg",
