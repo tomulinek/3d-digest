@@ -1,5 +1,110 @@
 [
   {
+    "title": "Vánoční speciál: TOP 7 trendů na trhu aditivní výroby v roce 2026",
+    "summary": "The 3D printing market continues to grow, but more brands are disappearing. China and the defence industry captured most of it.",
+    "image": "https://substackcdn.com/image/fetch/$s_!ktJJ!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F348f7e96-70ad-45c9-a3e4-316b1739cd0a_1536x1024.jpeg",
+    "source": "The 3D Printing Journal",
+    "published": "2026-12-21T09:01:44+00:00",
+    "url": "https://www.3dprintingjournal.com/p/the-christmas-special-top-7-am-market",
+    "forced_tags": [],
+    "title_en": "The Christmas Special: TOP 7 AM market trends of 2026",
+    "summary_bullets_en": [
+      "The 3D printing market continues to grow.",
+      "However, more brands are disappearing from the market.",
+      "China and the defence industry captured most of the market."
+    ],
+    "summary_bullets_cs": [
+      "Trh s 3D tiskem nadále roste.",
+      "Zároveň však z trhu mizí stále více značek.",
+      "Největší podíl na trhu si přisvojila Čína a obranný průmysl."
+    ],
+    "tags": [
+      "Market",
+      "Additive Manufacturing"
+    ],
+    "region": "WORLD"
+  },
+  {
+    "title": "Dvoumetrový systém Nikon SLM Solutions NXG vyvíjený pro DOW by mohl být šířeji dostupný",
+    "summary": "Nikon Advanced Manufacturing is developing multiple two-metre Z-height Nikon SLM Solutions laser powder bed fusion systems to support the production of Tomahawk Land Attack Missile (TLAM) mid-bodies.",
+    "image": "https://storage.ghost.io/c/f0/da/f0da4f6a-82b1-46cf-ab14-3cc5e6b2d473/content/images/2026/12/7-questions-wp-lp.png",
+    "source": "TCT Magazine",
+    "published": "2026-12-21T09:00:00+00:00",
+    "url": "https://www.tctmagazine.com/two-metre-nikon-slm-solutions-nxg-system-being-developed-for-dow-may-be-made-more-widely-available/",
+    "forced_tags": [],
+    "title_en": "Two-metre Nikon SLM Solutions NXG system being developed for DOW may be made more widely available",
+    "summary_bullets_en": [
+      "Nikon Advanced Manufacturing is developing multiple two-metre Z-height Nikon SLM Solutions systems.",
+      "The machines utilize laser powder bed fusion (LPBF) technology.",
+      "The systems are designed to support the production of Tomahawk Land Attack Missile (TLAM) mid-bodies.",
+      "The two-metre NXG system being developed for DOW may be made more widely available."
+    ],
+    "summary_bullets_cs": [
+      "Společnost Nikon Advanced Manufacturing vyvíjí několik systémů Nikon SLM Solutions s výškou v ose Z dva metry.",
+      "Zařízení využívají technologii laserového 3D tisku z kovového prášku (LPBF).",
+      "Systémy mají podpořit výrobu středních částí střel Tomahawk Land Attack Missile (TLAM).",
+      "Vyvíjený dvoumetrový systém NXG by mohl být v budoucnu dostupný i pro širší trh."
+    ],
+    "tags": [
+      "Hardware",
+      "LPBF",
+      "Nikon SLM Solutions",
+      "Nikon Advanced Manufacturing"
+    ],
+    "region": "US"
+  },
+  {
+    "title": "Společnost Instruct3D získala financování od agentury Advanced Research and Invention Agency",
+    "summary": "\"The aim of Project INSIGNIA is to transform how industries verify the authenticity and provenance of their critical components.\"",
+    "image": "https://storage.ghost.io/c/f0/da/f0da4f6a-82b1-46cf-ab14-3cc5e6b2d473/content/images/2026/12/instruct3d_insignia_ebsd_square_stacked-2-1.jpeg",
+    "source": "TCT Magazine",
+    "published": "2026-12-21T08:00:00+00:00",
+    "url": "https://www.tctmagazine.com/instruct3d-secures-funding-from-advanced-research-and-invention-agency/",
+    "forced_tags": [],
+    "title_en": "Instruct3D secures funding from Advanced Research and Invention Agency",
+    "summary_bullets_en": [
+      "Instruct3D has secured funding from the Advanced Research and Invention Agency.",
+      "The funding supports Project INSIGNIA.",
+      "Project INSIGNIA aims to transform how industries verify the authenticity and provenance of their critical components."
+    ],
+    "summary_bullets_cs": [
+      "Společnost Instruct3D získala finanční podporu od agentury Advanced Research and Invention Agency.",
+      "Financování je určeno pro projekt INSIGNIA.",
+      "Cílem projektu INSIGNIA je změnit způsob, jakým průmyslová odvětví ověřují pravost a původ svých kritických komponentů."
+    ],
+    "tags": [
+      "Services",
+      "Instruct3D",
+      "Advanced Research and Invention Agency"
+    ],
+    "region": "GB"
+  },
+  {
+    "title": "Čínský boom 3D tisku v číslech",
+    "summary": "China&#8217;s 3D printer exports grew 90% year over year in the first eight months of 2026, reaching about 5.02 million units, according to figures Chitu Systems shared with 3DPrint.com. The...",
+    "image": "https://3dprint.com/wp-content/uploads/2026/12/aa7ddbed-cb34-4ffd-b8f8-0dda09feddfb-e1797612813954.webp",
+    "source": "3DPrint.com | Additive Manufacturing Business",
+    "published": "2026-12-21T07:00:27+00:00",
+    "url": "https://3dprint.com/338920/chinas-3d-printing-boom-by-the-numbers/",
+    "forced_tags": [],
+    "title_en": "China’s 3D Printing Boom, by the Numbers",
+    "summary_bullets_en": [
+      "China's 3D printer exports grew 90% year-over-year in the first eight months of 2026.",
+      "Total exports reached approximately 5.02 million units during this period.",
+      "The figures were shared with 3DPrint.com by Chitu Systems."
+    ],
+    "summary_bullets_cs": [
+      "Čínský export 3D tiskáren vzrostl v prvních osmi měsících roku 2026 meziročně o 90 %.",
+      "Celkový objem vývozu dosáhl za toto období přibližně 5,02 milionu kusů.",
+      "Údaje poskytla portálu 3DPrint.com společnost Chitu Systems."
+    ],
+    "tags": [
+      "Hardware",
+      "Chitu Systems"
+    ],
+    "region": "CN"
+  },
+  {
     "title": "Tripo AI: Jak chce generativní umělá inteligence překlenout mezeru mezi nápadem a 3D výtiskem",
     "summary": "For years, 3D printing hasn’t been held back by the printer, but the file. How do you get a print-ready model as quickly and easily as possible when you have little design experience? At Formnext 2026, we met with Xinli&#8230;",
     "image": "https://www.3dnatives.com/en/wp-content/uploads/sites/2/2026/12/Tripo_cover-1.jpg",
