@@ -1,5 +1,250 @@
 [
   {
+    "title": "AMinsider: Garrett Hawkins z VulcanForms o přechodu od jednoho stroje ke stovkám",
+    "summary": "Has the same recipe ever turned out differently in another oven? Garrett Hawkins sees exactly the same challenge in metal additive manufacturing. Getting consistent results means controlling every ingredient. In the latest episode of AMinsider, hosts Justin Hopkins and Ryan&#8230;",
+    "image": "https://www.3dnatives.com/en/wp-content/uploads/sites/2/2026/12/AMINSIDER-Podcast-Banner-Cover-Email-Article-E.3-EN.jpg",
+    "source": "3Dnatives",
+    "published": "2026-12-22T14:00:30+00:00",
+    "url": "https://www.3dnatives.com/en/aminsider-vulcanforms-garrett-hawkins-aminsider-22122026/",
+    "forced_tags": [],
+    "title_en": "AMinsider: VulcanForms’ Garrett Hawkins on Going from One Machine to Hundreds",
+    "summary_bullets_en": [
+      "Garrett Hawkins from VulcanForms discusses scaling metal additive manufacturing from one machine to hundreds.",
+      "He compares achieving consistent results to following a recipe where every ingredient must be controlled.",
+      "The topic is featured in the latest episode of the AMinsider podcast hosted by Justin Hopkins and Ryan."
+    ],
+    "summary_bullets_cs": [
+      "Garrett Hawkins ze společnosti VulcanForms hovoří o škálování aditivní výroby kovů z jednoho stroje na stovky.",
+      "Dosažení konzistentních výsledků přirovnává k pečení podle receptu, kde je nutné kontrolovat každou ingredienci.",
+      "Téma je předmětem nejnovější epizody podcastu AMinsider, který moderují Justin Hopkins a Ryan."
+    ],
+    "tags": [
+      "Hardware",
+      "Services",
+      "VulcanForms",
+      "AMinsider"
+    ],
+    "region": "US"
+  },
+  {
+    "title": "Výhled a předpovědi pro rok 2027: Průmyslová aditivní výroba kovů",
+    "summary": "Metal 3D printing is in the driver&#8217;s seat right now. Especially laser powder bed fusion (LPBF), with record orders, is growing quickly. Orders for dozens of machines abound, and several...",
+    "image": "https://3dprint.com/wp-content/uploads/2026/11/VulcanForms-Production-Floor-in-Devens-Massachusetts-1024x819.png",
+    "source": "3DPrint.com | Additive Manufacturing Business",
+    "published": "2026-12-22T14:00:00+00:00",
+    "url": "https://3dprint.com/337737/2027-outlook-predictions-industrial-metal-additive-manufacturing/",
+    "forced_tags": [],
+    "title_en": "2027 Outlook & Predictions: Industrial Metal Additive Manufacturing",
+    "summary_bullets_en": [
+      "Metal 3D printing is currently in a leading position.",
+      "Laser powder bed fusion (LPBF) is growing quickly with record orders.",
+      "Orders for dozens of machines are becoming common."
+    ],
+    "summary_bullets_cs": [
+      "Kovový 3D tisk je v současnosti v čele odvětví.",
+      "Laserový 3D tisk z kovového prášku (LPBF) rychle roste díky rekordním objednávkám.",
+      "Objednávky na desítky strojů jsou v současnosti běžné."
+    ],
+    "tags": [
+      "Hardware",
+      "Material"
+    ],
+    "region": "WORLD"
+  },
+  {
+    "title": "Aditivní výroba a obrana v roce 2027: To už by stačilo!",
+    "summary": "You&#8217;ve had a good run, defense tech bubble. But the word is that it&#8217;s getting to be about time you popped. The additive manufacturing (AM) industry, for one, certainly appreciated...",
+    "image": "https://3dprint.com/wp-content/uploads/2026/12/955e14dfee80e6022b1744580b6996cd435c6153-9761952-512x1024.avif",
+    "source": "3DPrint.com | Additive Manufacturing Business",
+    "published": "2026-12-22T13:30:21+00:00",
+    "url": "https://3dprint.com/338770/am-defense-in-2027-ok-thats-quite-enough/",
+    "forced_tags": [],
+    "title_en": "AM & Defense in 2027: OK, That’s Quite Enough!",
+    "summary_bullets_en": [
+      "The article addresses the defense tech bubble and suggests it may be nearing its end.",
+      "It examines the relationship between the defense sector and additive manufacturing heading into 2027.",
+      "The additive manufacturing industry has benefited from the defense tech boom."
+    ],
+    "summary_bullets_cs": [
+      "Článek se věnuje bublině v oblasti obranných technologií a naznačuje, že se blíží její konec.",
+      "Zaměřuje se na vztah mezi obranným sektorem a aditivní výrobou s výhledem na rok 2027.",
+      "Odvětví aditivní výroby z dosavadního rozmachu obranných technologií těžilo."
+    ],
+    "tags": [
+      "Defense",
+      "Market",
+      "Business"
+    ],
+    "region": "WORLD"
+  },
+  {
+    "title": "Projekt DISCMAM ověřuje přístup k opravám na místě a výrobě náhradních dílů pro evropský obranný sektor",
+    "summary": "Earlier this month, the partners gathered at Fieldmade's facilities in Oslo, Norway, to present their results and perform a live demonstration of their end-to-end digital approach to component repair and spare parts manufacturing.",
+    "image": "https://storage.ghost.io/c/f0/da/f0da4f6a-82b1-46cf-ab14-3cc5e6b2d473/content/images/2026/12/DISCMAM-Project-Final-Meeting-2048x1536.png",
+    "source": "TCT Magazine",
+    "published": "2026-12-22T13:07:38+00:00",
+    "url": "https://www.tctmagazine.com/discmam-project-validates-on-site-repair-spare-parts-approach-for-european-defence-sector/",
+    "forced_tags": [],
+    "title_en": "DISCMAM project validates on-site repair & spare parts approach for European defence sector",
+    "summary_bullets_en": [
+      "Partners of the DISCMAM project gathered at Fieldmade's facilities in Oslo, Norway.",
+      "They presented the results of the project aimed at the European defence sector.",
+      "The event included a live demonstration of their end-to-end digital approach to component repair and spare parts manufacturing."
+    ],
+    "summary_bullets_cs": [
+      "Partneři projektu DISCMAM se sešli v prostorách společnosti Fieldmade v norském Oslu.",
+      "Prezentovali výsledky projektu zaměřeného na evropský obranný sektor.",
+      "Součástí setkání byla živá ukázka komplexního digitálního přístupu k opravám komponentů a výrobě náhradních dílů."
+    ],
+    "tags": [
+      "Services",
+      "Fieldmade",
+      "DISCMAM",
+      "Defence"
+    ],
+    "region": "EUROPE"
+  },
+  {
+    "title": "Rocket Lab dokončil akvizici společnosti Iridium za 8 miliard dolarů a vytváří nového rivala pro SpaceX",
+    "summary": "Updated December 22, 2026: Rocket Lab officially completed its acquisition of Iridium on December 17, ahead of the anticipated closing in 2027. Iridium will operate as Iridium, a Rocket Lab...",
+    "image": "https://3dprint.com/wp-content/uploads/2025/02/54317589039_502174c3f4_o-1024x683.jpg",
+    "source": "3DPrint.com | Additive Manufacturing Business",
+    "published": "2026-12-22T13:00:39+00:00",
+    "url": "https://3dprint.com/327865/rocket-lab-buys-iridium-in-8-billion-deal-creating-a-new-spacex-rival/",
+    "forced_tags": [],
+    "title_en": "Rocket Lab Completes $8 Billion Iridium Acquisition, Creating a New SpaceX Rival",
+    "summary_bullets_en": [
+      "Rocket Lab has officially completed its $8 billion acquisition of Iridium.",
+      "The deal closed on December 17, ahead of the originally anticipated 2027 timeline.",
+      "The acquisition creates a new rival to SpaceX.",
+      "Iridium will operate as Iridium under Rocket Lab."
+    ],
+    "summary_bullets_cs": [
+      "Společnost Rocket Lab oficiálně dokončila akvizici firmy Iridium v hodnotě 8 miliard dolarů.",
+      "Transakce byla uzavřena 17. prosince, tedy dříve než původně očekávaný termín v roce 2027.",
+      "Spojením obou společností vzniká nový konkurent pro SpaceX.",
+      "Iridium bude nadále působit pod názvem Iridium jako součást Rocket Lab."
+    ],
+    "tags": [
+      "Aerospace",
+      "Rocket Lab",
+      "Iridium",
+      "SpaceX"
+    ],
+    "region": "US"
+  },
+  {
+    "title": "ASTRO America získala zakázku na podporu zavedení velkoformátové aditivní výroby v americké armádě",
+    "summary": "The project marks the culmination of several years of work by both ASTRO and the Army to develop and deliver large-scale metal additive manufacturing technology for key military applications.",
+    "image": "https://storage.ghost.io/c/f0/da/f0da4f6a-82b1-46cf-ab14-3cc5e6b2d473/content/images/2026/12/ASTRO-1.png",
+    "source": "TCT Magazine",
+    "published": "2026-12-22T12:33:57+00:00",
+    "url": "https://www.tctmagazine.com/astro-america-awarded-contract-to-support-us-army-adoption-of-large-scale-additive-manufacturing/",
+    "forced_tags": [],
+    "title_en": "ASTRO America awarded contract to support US Army adoption of large-scale additive manufacturing",
+    "summary_bullets_en": [
+      "ASTRO America has been awarded a contract to support the US Army in adopting large-scale additive manufacturing.",
+      "The project marks the culmination of several years of joint work between ASTRO and the Army.",
+      "The initiative focuses on developing and delivering large-scale metal additive manufacturing technology.",
+      "The developed technology is intended for key military applications."
+    ],
+    "summary_bullets_cs": [
+      "Organizace ASTRO America získala zakázku na podporu americké armády při zavádění velkoformátové aditivní výroby.",
+      "Projekt představuje vyvrcholení několikaleté spolupráce mezi ASTRO a armádou.",
+      "Cílem je vývoj a dodání velkoformátové technologie aditivní výroby kovů.",
+      "Technologie je určena pro klíčové vojenské aplikace."
+    ],
+    "tags": [
+      "Hardware",
+      "Services",
+      "ASTRO America",
+      "US Army"
+    ],
+    "region": "US"
+  },
+  {
+    "title": "SWISSto12 úspěšně prošla kritickým přezkoumáním návrhu pro satelit NEASTAR-1 společnosti Astrum Space",
+    "summary": "SWISSto12 has completed the system Critical Design Review (CDR) for NEASTAR-1, the high-power geostationary transmission satellite it is building for Astrum Space. The milestone  closes the design phase and moves the program into manufacturing, assembly, integration and testing. The review finished on schedule after SWISSto12&#8217;s engineering and program management teams closed out the remaining technical [&#8230;]",
+    "image": "https://3dprintingindustry.com/app/uploads/2026/12/December-17-PR-Cover-Photo-2048x1154-1-360x240.jpg",
+    "source": "3D Printing Industry",
+    "published": "2026-12-22T11:06:25+00:00",
+    "url": "https://3dprintingindustry.com/news/swissto12-clears-critical-design-review-for-astrum-spaces-neastar-1-satellite-290571/",
+    "forced_tags": [],
+    "title_en": "SWISSto12 Clears Critical Design Review for Astrum Space’s NEASTAR-1 Satellite",
+    "summary_bullets_en": [
+      "SWISSto12 completed the system Critical Design Review (CDR) for the NEASTAR-1 satellite.",
+      "The high-power geostationary transmission satellite is being built for Astrum Space.",
+      "The milestone closes the design phase and moves the program into manufacturing, assembly, integration, and testing.",
+      "The review finished on schedule after SWISSto12 teams closed out remaining technical items."
+    ],
+    "summary_bullets_cs": [
+      "Společnost SWISSto12 dokončila systémové kritické přezkoumání návrhu (CDR) pro satelit NEASTAR-1.",
+      "Vysoce výkonný geostacionární přenosový satelit staví pro společnost Astrum Space.",
+      "Tento milník uzavírá fázi návrhu a posouvá program do výroby, montáže, integrace a testování.",
+      "Přezkoumání skončilo podle plánu po vyřešení zbývajících technických záležitostí týmy SWISSto12."
+    ],
+    "tags": [
+      "Aerospace",
+      "Hardware",
+      "SWISSto12",
+      "Astrum Space"
+    ],
+    "region": "CH"
+  },
+  {
+    "title": "Chemik z UT Austin Zak Page získal cenu Norman Hackerman Award 2027 za chemii vícevlnového 3D tisku",
+    "summary": "The Welch Foundation has named Zachariah Page, associate professor of chemistry at The University of Texas at Austin, as the winner of the 2027 Norman Hackerman Award in Chemical Research. The prize includes $100,000 and a commemorative bronze sculpture. The foundation is honoring Page for his work on the design and photochemical synthesis of polymers. [&#8230;]",
+    "image": "https://3dprintingindustry.com/app/uploads/2026/12/page_16x9.png-360x240.jpg",
+    "source": "3D Printing Industry",
+    "published": "2026-12-22T10:39:33+00:00",
+    "url": "https://3dprintingindustry.com/news/ut-austin-chemist-zak-page-wins-2027-norman-hackerman-award-for-multi-wavelength-3d-printing-chemistry-290524/",
+    "forced_tags": [],
+    "title_en": "UT Austin chemist Zak Page wins 2027 Norman Hackerman Award for multi-wavelength 3D printing chemistry",
+    "summary_bullets_en": [
+      "The Welch Foundation named Zachariah Page, associate professor of chemistry at The University of Texas at Austin, as the winner of the 2027 Norman Hackerman Award in Chemical Research.",
+      "The prize includes $100,000 and a commemorative bronze sculpture.",
+      "The foundation is honoring Page for his work on the design and photochemical synthesis of polymers for multi-wavelength 3D printing."
+    ],
+    "summary_bullets_cs": [
+      "Nadace Welch Foundation jmenovala Zachariaha Page, docenta chemie na Texaské univerzitě v Austinu, vítězem ceny 2027 Norman Hackerman Award v oblasti chemického výzkumu.",
+      "Ocenění zahrnuje finanční odměnu 100 000 dolarů a pamětní bronzovou sochu.",
+      "Nadace ocenila Page za jeho práci na návrhu a fotochemické syntéze polymerů pro vícevlnový 3D tisk."
+    ],
+    "tags": [
+      "Material",
+      "Research",
+      "The University of Texas at Austin",
+      "The Welch Foundation"
+    ],
+    "region": "US"
+  },
+  {
+    "title": "Senátor Cotton vyzývá DOE k zákazu čínských 3D tiskáren v době, kdy vstupují v platnost omezení Pentagonu pro aditivní výrobu",
+    "summary": "U.S. Senator Tom Cotton (R-Arkansas) has asked Energy Secretary Chris Wright to ban Chinese-made 3D printers from Department of Energy (DOE) facilities, including the national laboratories that maintain the U.S. nuclear weapons stockpile. Cotton sent the letter on December 18, 2026, the same day Section 849 of the Fiscal Year 2026 National Defense Authorization Act [&#8230;]",
+    "image": "https://3dprintingindustry.com/app/uploads/2025/07/The-Pentagon.-Photo-via-the-United-States-Department-of-Defense.png",
+    "source": "3D Printing Industry",
+    "published": "2026-12-22T10:25:58+00:00",
+    "url": "https://3dprintingindustry.com/news/senator-cotton-urges-doe-to-ban-chinese-made-3d-printers-as-pentagon-am-restrictions-take-effect-290520/",
+    "forced_tags": [],
+    "title_en": "Senator Cotton urges DOE to ban Chinese-made 3D printers as Pentagon AM restrictions take effect",
+    "summary_bullets_en": [
+      "U.S. Senator Tom Cotton has asked Energy Secretary Chris Wright to ban Chinese-made 3D printers from Department of Energy (DOE) facilities.",
+      "The proposed ban would include national laboratories that maintain the U.S. nuclear weapons stockpile.",
+      "Cotton sent the letter on December 18, 2026, coinciding with the effective date of Section 849 of the Fiscal Year 2026 National Defense Authorization Act."
+    ],
+    "summary_bullets_cs": [
+      "Americký senátor Tom Cotton požádal ministra energetiky Chrise Wrighta o zákaz 3D tiskáren vyrobených v Číně v zařízeních Ministerstva energetiky (DOE).",
+      "Zákaz by se měl vztahovat i na národní laboratoře, které spravují americký arzenál jaderných zbraní.",
+      "Cotton odeslal dopis 18. prosince 2026, v den, kdy vstoupil v platnost paragraf 849 zákona o národní obraně pro fiskální rok 2026."
+    ],
+    "tags": [
+      "Hardware",
+      "Policy",
+      "Defense"
+    ],
+    "region": "US"
+  },
+  {
     "title": "Lithoz představí konferenci AM Ceramics USA na konferenci AMUG 2027 v New Jersey",
     "summary": "The 2027 Additive Manufacturing Users Group (AMUG) Conference will feature six sessions and a workshop dedicated to ceramics 3D printing in partnership with Lithoz.",
     "image": "https://storage.ghost.io/c/f0/da/f0da4f6a-82b1-46cf-ab14-3cc5e6b2d473/content/images/2026/12/AM-Ceramics-USAxAMUG_-2027_Announcement.png",
