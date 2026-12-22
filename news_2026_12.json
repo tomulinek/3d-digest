@@ -1,5 +1,249 @@
 [
   {
+    "title": "Lithoz představí konferenci AM Ceramics USA na konferenci AMUG 2027 v New Jersey",
+    "summary": "The 2027 Additive Manufacturing Users Group (AMUG) Conference will feature six sessions and a workshop dedicated to ceramics 3D printing in partnership with Lithoz.",
+    "image": "https://storage.ghost.io/c/f0/da/f0da4f6a-82b1-46cf-ab14-3cc5e6b2d473/content/images/2026/12/AM-Ceramics-USAxAMUG_-2027_Announcement.png",
+    "source": "TCT Magazine",
+    "published": "2026-12-22T10:02:41+00:00",
+    "url": "https://www.tctmagazine.com/events/lithoz-to-premiere-am-ceramics-usa-conference-at-2027-amug-conference-in-new-jersey/",
+    "forced_tags": [],
+    "title_en": "Lithoz to premiere AM Ceramics USA conference at 2027 AMUG Conference in New Jersey",
+    "summary_bullets_en": [
+      "Lithoz will premiere the AM Ceramics USA conference in partnership with the 2027 AMUG Conference.",
+      "The event will take place in New Jersey.",
+      "The program will feature six sessions and one workshop dedicated to ceramics 3D printing."
+    ],
+    "summary_bullets_cs": [
+      "Společnost Lithoz ve spolupráci s konferencí AMUG 2027 uvede premiéru akce AM Ceramics USA.",
+      "Konference se uskuteční v americkém státě New Jersey.",
+      "Součástí programu bude šest přednášek a jeden workshop zaměřený na 3D tisk keramiky."
+    ],
+    "tags": [
+      "Material",
+      "Lithoz",
+      "AMUG"
+    ],
+    "region": "US"
+  },
+  {
+    "title": "Přehled roku 3D Printing Industry: únor 2026",
+    "summary": "Nikon’s near-¥90 billion impairment charge, mostly against its additive manufacturing business, put the financial assumptions behind industrial metal printing under scrutiny in February. Revised cash-flow expectations no longer supported the carrying values of goodwill and intangible assets following its acquisition of SLM Solutions. The adjustment was non-cash, but recorded a substantial reduction in the value [&#8230;]",
+    "image": "https://3dprintingindustry.com/app/uploads/2026/12/Nikon-SLM-Solutions-launch-the-Mach-X-at-Formnext-2026.-Photo-by-Michael-Petch-360x240.jpg",
+    "source": "3D Printing Industry",
+    "published": "2026-12-22T09:30:00+00:00",
+    "url": "https://3dprintingindustry.com/news/3d-printing-industry-review-of-the-year-february-2026-290548/",
+    "forced_tags": [],
+    "title_en": "3D Printing Industry review of the year: February 2026",
+    "summary_bullets_en": [
+      "Nikon recorded a near-¥90 billion impairment charge, mostly against its additive manufacturing business.",
+      "The financial assumptions behind industrial metal printing came under scrutiny in February.",
+      "Revised cash-flow expectations no longer supported the carrying values of goodwill and intangible assets after acquiring SLM Solutions.",
+      "The non-cash adjustment marked a substantial reduction in asset value."
+    ],
+    "summary_bullets_cs": [
+      "Společnost Nikon zaúčtovala odpis téměř 90 miliard jenů, převážně u své divize aditivní výroby.",
+      "Finanční předpoklady průmyslového 3D tisku z kovů se v únoru dostaly pod drobnohled.",
+      "Revidovaná očekávání peněžních toků již nepodporovala účetní hodnoty goodwillu a nehmotných aktiv po akvizici SLM Solutions.",
+      "Šlo o nepeněžní úpravu, která však znamenala výrazné snížení účetní hodnoty."
+    ],
+    "tags": [
+      "Hardware",
+      "Nikon",
+      "SLM Solutions"
+    ],
+    "region": "JP"
+  },
+  {
+    "title": "KONGSBERG nasazuje software od amsight pro data o kvalitě kovového 3D tisku před rozšířením výroby",
+    "summary": "Norwegian technology group KONGSBERG is managing quality records from its metal 3D printing operation with software from Hamburg-based amsight, following a six-month trial. The company, which develops defense, aerospace, seabed, and surveillance technology, has recently invested in more production capacity and plans to reach 10 in-house metal additive manufacturing (AM) systems in the coming years. [&#8230;]",
+    "image": "https://3dprintingindustry.com/app/uploads/2026/12/Captura-de-pantalla-2026-12-21-a-las-2.34.40-p.m-360x240.png",
+    "source": "3D Printing Industry",
+    "published": "2026-12-22T07:47:25+00:00",
+    "url": "https://3dprintingindustry.com/news/kongsberg-turns-to-amsight-for-metal-3d-printing-quality-data-ahead-of-fleet-expansion-290598/",
+    "forced_tags": [],
+    "title_en": "KONGSBERG Turns to amsight for Metal 3D Printing Quality Data Ahead of Fleet Expansion",
+    "summary_bullets_en": [
+      "Norwegian technology group KONGSBERG is managing quality records for its metal 3D printing operations with software from Hamburg-based amsight.",
+      "The adoption follows a six-month trial period.",
+      "The defense, aerospace, seabed, and surveillance technology company plans to reach 10 in-house metal additive manufacturing systems in the coming years."
+    ],
+    "summary_bullets_cs": [
+      "Norská technologická skupina KONGSBERG spravuje záznamy o kvalitě svého kovového 3D tisku pomocí softwaru od hamburské společnosti amsight.",
+      "Nasazení řešení následuje po šestiměsíčním zkušebním provozu.",
+      "Společnost vyvíjející technologie pro obranu, letectví, mořské dno a dohledové systémy plánuje v příštích letech dosáhnout deseti interních systémů pro aditivní výrobu z kovů."
+    ],
+    "tags": [
+      "Software",
+      "KONGSBERG",
+      "amsight"
+    ],
+    "region": "EUROPE"
+  },
+  {
+    "title": "Společnost Ursa Major sama financovala vysokorychlostní letový test raketového systému HAVOC",
+    "summary": "Weapons and space systems company Ursa Major completed a high-speed flight test on December 8, 2026, advancing development of its HAVOC Missile System. The flight launched from NASA&#8217;s Wallops Flight Facility on Virginia&#8217;s Eastern Shore, which provided the launch and range infrastructure. HAVOC is being developed as a long-range, high-speed weapon for the United States [&#8230;]",
+    "image": "https://3dprintingindustry.com/app/uploads/2026/12/aHR0cHM6Ly9naWVjZG4uYmxvYi5jb3JlLndpbmRvd3MubmV0L2ZpbGV1cGxvYWRzL2ltYWdlLzIwMjYvMDIvMjQvYXVyX3dlYi0wMGItMS5qcGc.RI_SnjXjbqk-360x240.jpg",
+    "source": "3D Printing Industry",
+    "published": "2026-12-22T07:42:23+00:00",
+    "url": "https://3dprintingindustry.com/news/ursa-major-self-funds-high-speed-flight-test-for-havoc-missile-system-290602/",
+    "forced_tags": [],
+    "title_en": "Ursa Major Self-Funds High-Speed Flight Test for HAVOC Missile System",
+    "summary_bullets_en": [
+      "Ursa Major completed a high-speed flight test on December 8, 2026, advancing development of its HAVOC Missile System.",
+      "The test was self-funded by the weapons and space systems company.",
+      "The flight launched from NASA’s Wallops Flight Facility in Virginia, which provided the launch and range infrastructure.",
+      "HAVOC is being developed as a long-range, high-speed weapon for the United States."
+    ],
+    "summary_bullets_cs": [
+      "Společnost Ursa Major dokončila 8. prosince 2026 vysokorychlostní letový test, který posouvá vývoj raketového systému HAVOC.",
+      "Test si tato zbrojní a kosmická společnost financovala sama.",
+      "Let odstartoval ze základny NASA Wallops Flight Facility ve Virginii, která poskytla startovací a střeleckou infrastrukturu.",
+      "Systém HAVOC je vyvíjen jako vysokorychlostní zbraň dlouhého doletu pro Spojené státy."
+    ],
+    "tags": [
+      "Aerospace",
+      "Defense",
+      "Ursa Major"
+    ],
+    "region": "US"
+  },
+  {
+    "title": "RX150 od Repentium tiskne třemi velikostmi trysek v jedné úloze: technické specifikace a cena",
+    "summary": "Salzburg-based manufacturer Repentium has introduced the RX150, an industrial fused filament fabrication (FFF) 3D printer that switches between three nozzle diameters within a single job. The system processes technical and high-performance polymers, including PEEK, PEKK, and PEI, and is intended for series production of large parts in sectors such as automotive, rail, aerospace, and oil [&#8230;]",
+    "image": "https://3dprintingindustry.com/app/uploads/2026/12/images-25-360x240.jpeg",
+    "source": "3D Printing Industry",
+    "published": "2026-12-22T07:30:19+00:00",
+    "url": "https://3dprintingindustry.com/news/repentiums-rx150-prints-with-three-nozzle-sizes-in-one-job-technical-specifications-and-pricing-290606/",
+    "forced_tags": [],
+    "title_en": "Repentium’s RX150 Prints with Three Nozzle Sizes in One Job: Technical Specifications and Pricing",
+    "summary_bullets_en": [
+      "Salzburg-based manufacturer Repentium has introduced the RX150 industrial FFF 3D printer.",
+      "The machine can switch between three different nozzle diameters within a single print job.",
+      "It processes technical and high-performance polymers, including PEEK, PEKK, and PEI.",
+      "The system targets series production of large parts in the automotive, rail, aerospace, and oil sectors."
+    ],
+    "summary_bullets_cs": [
+      "Salcburský výrobce Repentium představil průmyslovou FFF 3D tiskárnu RX150.",
+      "Tiskárna dokáže během jedné tiskové úlohy přepínat mezi třemi různými průměry trysek.",
+      "Systém zpracovává technické a vysoce výkonné polymery včetně PEEK, PEKK a PEI.",
+      "Zařízení je určeno pro sériovou výrobu velkých dílů v automobilovém, železničním, leteckém a ropném průmyslu."
+    ],
+    "tags": [
+      "Hardware",
+      "Material",
+      "Repentium"
+    ],
+    "region": "AT"
+  },
+  {
+    "title": "Kovový 3D tisk by mohl v jednom dílu vytvořit magnetické zóny",
+    "summary": "Most metal 3D printed parts leave the machine with uniform properties from end to end. In a Perspective article published in Nature, researchers from Monash University and the University of Cambridge argue that metal additive manufacturing (metal AM) could assign different properties to different areas of a single component, combining strength, toughness, and added functions [&#8230;]",
+    "image": "https://3dprintingindustry.com/app/uploads/2026/12/1797440958741-360x240.jpeg",
+    "source": "3D Printing Industry",
+    "published": "2026-12-22T07:05:18+00:00",
+    "url": "https://3dprintingindustry.com/news/metal-3d-printing-could-put-magnetic-zones-in-one-part-290612/",
+    "forced_tags": [],
+    "title_en": "Metal 3D Printing Could Put Magnetic Zones in One Part",
+    "summary_bullets_en": [
+      "Most metal 3D printed parts currently leave the machine with uniform properties throughout.",
+      "Researchers from Monash University and the University of Cambridge published a Perspective article in Nature.",
+      "They argue that metal additive manufacturing could assign different properties to different areas of a single component.",
+      "This approach could combine strength, toughness, and added functions such as magnetic zones in one part."
+    ],
+    "summary_bullets_cs": [
+      "Většina kovových dílů z 3D tisku má v současnosti po celém objemu jednotné vlastnosti.",
+      "Výzkumníci z Monash University a University of Cambridge publikovali v časopise Nature odborný pohled na nové možnosti kovové aditivní výroby.",
+      "Tvrdí, že kovová aditivní výroba by mohla různým částem jediné součástky přiřadit odlišné vlastnosti.",
+      "Tento přístup by umožnil v jednom dílu kombinovat pevnost, houževnatost a přidané funkce, například magnetické zóny."
+    ],
+    "tags": [
+      "Material",
+      "Metal AM",
+      "Monash University",
+      "University of Cambridge"
+    ],
+    "region": "WORLD"
+  },
+  {
+    "title": "Čínská společnost EasyMFG získala téměř 15 milionů dolarů na škálování kovového binder jettingu",
+    "summary": "Chinese metal 3D printer manufacturer EasyMFG, also known as Wuhan Yizhi Technology, has raised nearly RMB 100 million (roughly $15 million) in a Series B funding round as it prepares...",
+    "image": "https://3dprint.com/wp-content/uploads/2026/12/aL7BaR3rbRCjKzZWls5MDnSYd_K4FAEEG8ApRvrYoeOTI_PgQ4SlGV3mpY-nAW3M8mblkoqsJGM9DjjhzojfG-IEwNE4O1DbsQKUGivvLOzL_SFQso__PQsyqAd7uVjhzoBc-IP9LU_N09AbjW0c-fz8GhQz8p5AAs7F6EcOfWTRGViJFIGsJ2PO8wEQ-scaled.jpg",
+    "source": "3DPrint.com | Additive Manufacturing Business",
+    "published": "2026-12-22T07:00:50+00:00",
+    "url": "https://3dprint.com/339275/chinas-easymfg-raises-nearly-15-million-to-scale-metal-binder-jetting/",
+    "forced_tags": [],
+    "title_en": "China’s EasyMFG Raises Nearly $15 Million to Scale Metal Binder Jetting",
+    "summary_bullets_en": [
+      "Chinese metal 3D printer manufacturer EasyMFG, also known as Wuhan Yizhi Technology, raised nearly RMB 100 million (roughly $15 million).",
+      "The capital was secured in a Series B funding round.",
+      "The company is using the funding as it prepares to scale its metal binder jetting technology."
+    ],
+    "summary_bullets_cs": [
+      "Čínský výrobce kovových 3D tiskáren EasyMFG, známý také jako Wuhan Yizhi Technology, získal téměř 100 milionů jüanů (zhruba 15 milionů dolarů).",
+      "Investice pochází z kola financování Series B.",
+      "Společnost získané prostředky využije k přípravě na škálování své technologie kovového binder jettingu."
+    ],
+    "tags": [
+      "Hardware",
+      "EasyMFG",
+      "Wuhan Yizhi Technology",
+      "Binder Jetting"
+    ],
+    "region": "CN"
+  },
+  {
+    "title": "Nejlepší stolní pryskyřičné 3D tiskárny roku 2026: nominace na 3D Printing Industry Awards 2026",
+    "summary": "Which desktop resin 3D printers stand out in 2026? This year&#8217;s Desktop non-FFF 3D Printer of the Year shortlist brings together machines for miniatures and modelling alongside systems aimed at dental, engineering and production applications. The finalists differ in more than screen resolution. Temperature control, layer separation, material compatibility and washing and curing workflows all [&#8230;]",
+    "image": "https://3dprintingindustry.com/app/uploads/2026/11/2026-3DPI-Awards-Vote-Now-360x240.png",
+    "source": "3D Printing Industry",
+    "published": "2026-12-22T06:55:49+00:00",
+    "url": "https://3dprintingindustry.com/news/the-best-desktop-resin-3d-printers-of-2026-2026-3d-printing-industry-awards-shortlist-290581/",
+    "forced_tags": [],
+    "title_en": "The Best Desktop resin 3D printers of 2026: 2026 3D Printing Industry Awards shortlist",
+    "summary_bullets_en": [
+      "The 2026 Desktop non-FFF 3D Printer of the Year shortlist highlights standout desktop resin 3D printers.",
+      "Featured machines range from systems for miniatures and modelling to dental, engineering, and production applications.",
+      "Finalists vary beyond screen resolution, differing in temperature control, layer separation, and material compatibility.",
+      "Washing and curing workflows are also key factors distinguishing the shortlisted printers."
+    ],
+    "summary_bullets_cs": [
+      "Užší výběr v kategorii stolních ne-FFF 3D tiskáren roku 2026 představuje stroje pro tisk miniatur i modelování.",
+      "Nominace zahrnuje také systémy určené pro stomatologii, strojírenství a průmyslovou výrobu.",
+      "Finalisté se kromě rozlišení displeje liší i řízením teploty, oddělováním vrstev a kompatibilitou materiálů.",
+      "Důležitou roli při hodnocení hrají také pracovní postupy pro mytí a vytvrzování výtisků."
+    ],
+    "tags": [
+      "Hardware",
+      "3D Printing Industry Awards"
+    ],
+    "region": "WORLD"
+  },
+  {
+    "title": "Klíčové momenty aditivní výroby č. 22: Align Technology dosahuje milionu dílů denně",
+    "summary": "Work is now ongoing to develop a safe and performant end-use 3D-printed aligner.",
+    "image": "https://storage.ghost.io/c/f0/da/f0da4f6a-82b1-46cf-ab14-3cc5e6b2d473/content/images/2026/12/AM---s-Defining-Moments--12-.png",
+    "source": "TCT Magazine",
+    "published": "2026-12-22T06:00:00+00:00",
+    "url": "https://www.tctmagazine.com/ams-defining-moments-22-align-technology-hits-one-million-parts-per-day/",
+    "forced_tags": [],
+    "title_en": "AM's Defining Moments #22: Align Technology hits one million parts per day",
+    "summary_bullets_en": [
+      "Align Technology has reached a milestone of one million parts produced per day.",
+      "The article is part of a series highlighting defining moments in additive manufacturing.",
+      "Work is currently ongoing to develop a safe and performant end-use 3D-printed aligner."
+    ],
+    "summary_bullets_cs": [
+      "Společnost Align Technology dosáhla milníku jednoho milionu vyrobených dílů denně.",
+      "Článek je součástí série věnované klíčovým momentům aditivní výroby.",
+      "V současnosti probíhají práce na vývoji bezpečných a výkonných 3D tištěných rovnátek pro přímé použití."
+    ],
+    "tags": [
+      "Services",
+      "Align Technology"
+    ],
+    "region": "US"
+  },
+  {
     "title": "Jak 3D tisk oživil monstrózní zombie ze série Resident Evil",
     "summary": "'Yeah! 3D printing!'",
     "image": "https://storage.ghost.io/c/f0/da/f0da4f6a-82b1-46cf-ab14-3cc5e6b2d473/content/images/2026/12/Screenshot-2026-12-21-at-15.32.13.png",
