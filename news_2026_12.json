@@ -1,5 +1,376 @@
 [
   {
+    "title": "Čínský 3D tisk v roce 2026: Od exportu zařízení k sériové výrobě",
+    "summary": "In 2026, a central question for China’s 3D printing industry has shifted from whether it can manufacture complex parts to whether it can deliver products consistently, reliably, and economically. I...",
+    "image": "https://3dprint.com/wp-content/uploads/2026/12/image3.png",
+    "source": "3DPrint.com | Additive Manufacturing Business",
+    "published": "2026-12-23T14:30:41+00:00",
+    "url": "https://3dprint.com/339216/chinas-3d-printing-in-2026-from-equipment-exports-to-production-at-scale/",
+    "forced_tags": [],
+    "title_en": "China’s 3D Printing in 2026: From Equipment Exports to Production at Scale",
+    "summary_bullets_en": [
+      "In 2026, China's 3D printing industry is shifting its focus from equipment exports to production at scale.",
+      "The central question is no longer whether it can manufacture complex parts.",
+      "The industry now focuses on whether it can deliver products consistently, reliably, and economically."
+    ],
+    "summary_bullets_cs": [
+      "Čínský průmysl 3D tisku se v roce 2026 zaměřuje na přechod od exportu zařízení k sériové výrobě.",
+      "Hlavní otázkou již není, zda dokáže vyrábět složité díly.",
+      "Odvětví nyní řeší, zda dokáže dodávat produkty konzistentně, spolehlivě a ekonomicky."
+    ],
+    "tags": [
+      "Hardware",
+      "Services",
+      "Market"
+    ],
+    "region": "CN"
+  },
+  {
+    "title": "Vědci navrhují samonastavitelný laser pro 3D tisk implantátů přímo v těle",
+    "summary": "Researchers from Vilnius University (VU), the University of Stuttgart and the University of Milano-Bicocca have proposed a control framework that would let a laser adjust itself in real time while 3D printing implants directly inside living tissue. Published in Advanced Science, the perspective article sets out what still has to be solved before the process [&#8230;]",
+    "image": "https://3dprintingindustry.com/app/uploads/2026/12/Mangirdas_Malinauskas_1403884362-360x240.jpg",
+    "source": "3D Printing Industry",
+    "published": "2026-12-23T14:04:04+00:00",
+    "url": "https://3dprintingindustry.com/news/researchers-propose-self-adjusting-laser-for-3d-printing-implants-inside-the-body-290648/",
+    "forced_tags": [],
+    "title_en": "Researchers Propose Self-Adjusting Laser for 3D Printing Implants Inside the Body",
+    "summary_bullets_en": [
+      "Researchers from Vilnius University, the University of Stuttgart, and the University of Milano-Bicocca proposed a control framework for 3D printing implants.",
+      "The system would allow a laser to adjust itself in real time while printing directly inside living tissue.",
+      "Published in Advanced Science, the perspective article outlines what still needs to be solved before the process can be implemented."
+    ],
+    "summary_bullets_cs": [
+      "Výzkumníci z Vilnius University, University of Stuttgart a University of Milano-Bicocca navrhli řídicí rámec pro laserový 3D tisk implantátů.",
+      "Navrhovaný systém by umožnil laseru automaticky se upravovat v reálném čase během tisku přímo uvnitř živé tkáně.",
+      "Perspektivní článek publikovaný v časopise Advanced Science shrnuje, co je před zavedením tohoto procesu ještě nutné vyřešit."
+    ],
+    "tags": [
+      "Research",
+      "Medical",
+      "Hardware"
+    ],
+    "region": "EUROPE"
+  },
+  {
+    "title": "Kam zapadá aditivní výroba v investičním cyklu fyzické AI? Část II",
+    "summary": "Earlier this month, I wrote about where additive manufacturing (AM) fits amidst the rotation into physical AI investment currently taking hold in the global business cycle. This was prompted by...",
+    "image": "https://3dprint.com/wp-content/uploads/2026/12/werDavf_cd5J2nMOoDod4eTnFLu-9tmH13AdBRy-Ceao5J6saFGZ0VIZ9o0HU4AjA4Yul0uZbWR66HaUSMNYsnS4Ged0RHCGZ6yzDpWUhf-a9shBC9DJ_lvqcGIGMGbMb59ob6Hclba7BuNJ0Fd6Bj6KPmW3624merszMrIppt11eT9srqHEnS7Ww.jpg",
+    "source": "3DPrint.com | Additive Manufacturing Business",
+    "published": "2026-12-23T14:00:15+00:00",
+    "url": "https://3dprint.com/339120/where-does-additive-manufacturing-fit-into-the-physical-ai-investment-cycle-pt-2/",
+    "forced_tags": [],
+    "title_en": "Where Does AM Fit into the Physical AI Investment Cycle? Part II",
+    "summary_bullets_en": [
+      "The article continues a series examining the role of additive manufacturing (AM) in the physical AI investment cycle.",
+      "It addresses the current rotation into physical AI investment taking hold in the global business cycle.",
+      "This is the second part of the author's analysis on the topic."
+    ],
+    "summary_bullets_cs": [
+      "Článek navazuje na předchozí text o roli aditivní výroby (AM) v investičním cyklu fyzické AI.",
+      "Věnuje se současnému přesunu investic směrem k fyzické AI v globálním hospodářském cyklu.",
+      "Jde o druhou část autorovy analýzy na toto téma."
+    ],
+    "tags": [
+      "Additive Manufacturing",
+      "Investment",
+      "Physical AI",
+      "Business"
+    ],
+    "region": "WORLD"
+  },
+  {
+    "title": "Novinky ze světa 3D tisku, 23. prosince 2026: biofabrikace v místě péče, fitness náramek a další",
+    "summary": "In today&#8217;s 3D Printing News Briefs, we&#8217;re talking about printed electronics, and then moving on to bioprinting research. We&#8217;ll end with consumer goods. Read on for all the details, and...",
+    "image": "https://3dprint.com/wp-content/uploads/2026/12/loctite-eci-4010.jpg",
+    "source": "3DPrint.com | Additive Manufacturing Business",
+    "published": "2026-12-23T13:30:59+00:00",
+    "url": "https://3dprint.com/339282/3d-printing-news-briefs-12-23-2026/",
+    "forced_tags": [],
+    "title_en": "3D Printing News Briefs, December 23, 2026: Point-of-Care Biofabrication, Fitness Tracker, & More",
+    "summary_bullets_en": [
+      "Overview of recent developments in printed electronics.",
+      "Updates on bioprinting research, including point-of-care biofabrication.",
+      "Coverage of consumer goods applications, featuring a fitness tracker."
+    ],
+    "summary_bullets_cs": [
+      "Přehled aktuálních novinek v oblasti tištěné elektroniky.",
+      "Informace o výzkumu biotisku, včetně biofabrikace v místě péče.",
+      "Zprávy o využití ve spotřebním zboží, například u fitness náramku."
+    ],
+    "tags": [
+      "Bioprinting",
+      "Printed Electronics",
+      "Consumer Goods"
+    ],
+    "region": "WORLD"
+  },
+  {
+    "title": "ABB Robotics a Meltio rozšiřují partnerství v USA, chtějí zkrátit výrobu kovových dílů ze tří dnů na tři hodiny",
+    "summary": "ABB Robotics and metal additive manufacturing (metal AM) company Meltio are building on their partnership to help American manufacturers print and repair metal components at their own sites, so they rely less on overseas supply chains. The effort centers on the U.S.-assembled Meltio Robot Cell, which pairs Meltio&#8217;s wire-laser metal 3D printing technology with an [&#8230;]",
+    "image": "https://3dprintingindustry.com/app/uploads/2026/09/image.jpeg",
+    "source": "3D Printing Industry",
+    "published": "2026-12-23T13:29:34+00:00",
+    "url": "https://3dprintingindustry.com/news/abb-robotics-and-meltio-expand-u-s-partnership-to-cut-metal-part-production-from-three-days-to-three-hours-290595/",
+    "forced_tags": [],
+    "title_en": "ABB Robotics and Meltio Expand U.S. Partnership to Cut Metal Part Production From Three Days to Three Hours",
+    "summary_bullets_en": [
+      "ABB Robotics and metal AM company Meltio are expanding their partnership in the United States.",
+      "The effort aims to help American manufacturers print and repair metal components at their own sites.",
+      "This approach reduces reliance on overseas supply chains and cuts metal part production from three days to three hours.",
+      "The initiative centers on the U.S.-assembled Meltio Robot Cell, pairing Meltio's wire-laser metal 3D printing technology with ABB robotics."
+    ],
+    "summary_bullets_cs": [
+      "ABB Robotics a společnost Meltio rozšiřují své partnerství ve Spojených státech.",
+      "Cílem je pomoci americkým výrobcům tisknout a opravovat kovové komponenty přímo v jejich vlastních provozech.",
+      "Řešení má snížit závislost na zámořských dodavatelských řetězcích a zkrátit výrobu dílů ze tří dnů na tři hodiny.",
+      "Spolupráce se soustředí na v USA sestavovanou buňku Meltio Robot Cell, která spojuje drátově-laserovou technologii 3D tisku kovu od Meltio s robotikou ABB."
+    ],
+    "tags": [
+      "Hardware",
+      "ABB Robotics",
+      "Meltio"
+    ],
+    "region": "US"
+  },
+  {
+    "title": "Testuji Claude 3D Builds!",
+    "summary": "Anthropic has delivered early Christmas present to the 3D printing industry",
+    "image": "https://substackcdn.com/image/fetch/$s_!oj9o!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F0e2b1e04-14d5-4abc-bb00-7378819849c4_1536x1024.jpeg",
+    "source": "The 3D Printing Journal",
+    "published": "2026-12-23T13:02:36+00:00",
+    "url": "https://www.3dprintingjournal.com/p/im-testing-claude-3d-builds",
+    "forced_tags": [],
+    "title_en": "I’m testing Claude 3D Builds!",
+    "summary_bullets_en": [
+      "The author of the article is testing Claude 3D Builds.",
+      "Anthropic has delivered an early Christmas present to the 3D printing industry.",
+      "The news focuses on the use of Anthropic's new tool in the 3D printing sector."
+    ],
+    "summary_bullets_cs": [
+      "Autor článku testuje nástroj Claude 3D Builds.",
+      "Společnost Anthropic přinesla předčasný vánoční dárek pro odvětví 3D tisku.",
+      "Zpráva se zaměřuje na využití nového nástroje od Anthropic v oblasti 3D tisku."
+    ],
+    "tags": [
+      "Software",
+      "Anthropic",
+      "Claude"
+    ],
+    "region": "WORLD"
+  },
+  {
+    "title": "AML3D podepsala dohodu se společností DEFENSE MARITIME SOLUTIONS o aditivní výrobě technologií WAAM",
+    "summary": "Australian wire arc additive manufacturing firm AML3D has signed a deal with DEFENSE MARITIME SOLUTIONS (DMS). AML3D offers some services in WAAM, but mainly sells containerized WAAM units with localized...",
+    "image": "https://3dprint.com/wp-content/uploads/2026/12/aml3d3-1024x1024.jpg",
+    "source": "3DPrint.com | Additive Manufacturing Business",
+    "published": "2026-12-23T13:00:10+00:00",
+    "url": "https://3dprint.com/339303/aml3d-signs-deal-with-defense-maritime-solutions/",
+    "forced_tags": [],
+    "title_en": "AML3D Signs Agreement with DEFENSE MARITIME SOLUTIONS for Wire Arc Additive Manufacturing",
+    "summary_bullets_en": [
+      "Australian wire arc additive manufacturing firm AML3D has signed a deal with DEFENSE MARITIME SOLUTIONS (DMS).",
+      "AML3D offers some services in the field of WAAM.",
+      "The company mainly focuses on selling containerized WAAM units."
+    ],
+    "summary_bullets_cs": [
+      "Australská společnost AML3D, zaměřená na drátovou obloukovou aditivní výrobu, uzavřela dohodu se společností DEFENSE MARITIME SOLUTIONS (DMS).",
+      "AML3D nabízí některé služby v oblasti technologie WAAM.",
+      "Hlavní činností firmy AML3D je však prodej kontejnerových jednotek WAAM."
+    ],
+    "tags": [
+      "Hardware",
+      "Services",
+      "WAAM",
+      "AML3D",
+      "DEFENSE MARITIME SOLUTIONS"
+    ],
+    "region": "AU"
+  },
+  {
+    "title": "3D tisk udržuje sváteční vláček v provozu v zoo v Honolulu",
+    "summary": "Oceanit used 3D scanning to digitise the original key and within a few hours, was able to 3D print a set of spares to make sure the train keeps running.",
+    "image": "https://storage.ghost.io/c/f0/da/f0da4f6a-82b1-46cf-ab14-3cc5e6b2d473/content/images/2026/12/Train-Keys.jpg",
+    "source": "TCT Magazine",
+    "published": "2026-12-23T12:54:50+00:00",
+    "url": "https://www.tctmagazine.com/3d-printing-keeps-festive-train-running-at-honolulu-zoo/",
+    "forced_tags": [],
+    "title_en": "3D printing keeps festive train running at Honolulu Zoo",
+    "summary_bullets_en": [
+      "Oceanit used 3D scanning to digitise the original key.",
+      "Within a few hours, the company 3D printed a set of spare keys.",
+      "The spare parts ensured the festive train at Honolulu Zoo could keep running."
+    ],
+    "summary_bullets_cs": [
+      "Společnost Oceanit použila 3D skenování k digitalizaci původního klíče.",
+      "Během několika hodin dokázala pomocí 3D tisku vyrobit sadu náhradních kusů.",
+      "Náhradní klíče zajistily, že sváteční vláček v zoo v Honolulu mohl zůstat v provozu."
+    ],
+    "tags": [
+      "Services",
+      "3D Scanning",
+      "Oceanit"
+    ],
+    "region": "US"
+  },
+  {
+    "title": "AM Ceramics 2027",
+    "summary": "Rewrite the rules of ceramics on 29-30 September 2027.",
+    "image": "https://storage.ghost.io/c/f0/da/f0da4f6a-82b1-46cf-ab14-3cc5e6b2d473/content/images/2026/12/AMceramics-TCT.png",
+    "source": "TCT Magazine",
+    "published": "2026-12-23T11:56:16+00:00",
+    "url": "https://www.tctmagazine.com/events/am-ceramics-2027/",
+    "forced_tags": [],
+    "title_en": "AM Ceramics 2027",
+    "summary_bullets_en": [
+      "AM Ceramics 2027 will take place on 29–30 September 2027.",
+      "The event focuses on additive manufacturing in the field of ceramics.",
+      "It is promoted under the tagline \"Rewrite the rules of ceramics\"."
+    ],
+    "summary_bullets_cs": [
+      "Akce AM Ceramics 2027 se uskuteční ve dnech 29. až 30. září 2027.",
+      "Událost se zaměřuje na aditivní výrobu v oblasti keramiky.",
+      "Pořadatelé ji prezentují pod mottem „Rewrite the rules of ceramics“."
+    ],
+    "tags": [
+      "Material",
+      "Events",
+      "AM Ceramics"
+    ],
+    "region": "WORLD"
+  },
+  {
+    "title": "Přehled roku 3D Printing Industry: březen 2026",
+    "summary": "BASF’s start-up of a production plant for 3D printed catalysts in Ludwigshafen gave March one of its clearest examples of additive manufacturing entering an established industrial process. The chemical group had already supplied printed catalysts to internal and external customers for years. Its new facility was intended to widen access to the technology and accelerate [&#8230;]",
+    "image": "https://3dprintingindustry.com/app/uploads/2026/12/Tripo-AI-has-a-strong-presence-across-global-events.-Photo-by-Michael-Petch-360x240.jpg",
+    "source": "3D Printing Industry",
+    "published": "2026-12-23T11:30:00+00:00",
+    "url": "https://3dprintingindustry.com/news/3d-printing-industry-review-of-the-year-march-2026-290566/",
+    "forced_tags": [],
+    "title_en": "3D Printing Industry review of the year: March 2026",
+    "summary_bullets_en": [
+      "BASF started up a production plant for 3D printed catalysts in Ludwigshafen in March.",
+      "The launch highlighted additive manufacturing entering an established industrial process.",
+      "The chemical group had already supplied printed catalysts to internal and external customers for years.",
+      "The new facility was intended to widen access to the technology."
+    ],
+    "summary_bullets_cs": [
+      "Společnost BASF spustila v březnu v Ludwigshafenu výrobní závod na 3D tištěné katalyzátory.",
+      "Tento krok ukázal pronikání aditivní výroby do zavedených průmyslových procesů.",
+      "Chemická skupina dodávala tištěné katalyzátory interním i externím zákazníkům již řadu let.",
+      "Nové zařízení má rozšířit přístup k této technologii."
+    ],
+    "tags": [
+      "Material",
+      "BASF"
+    ],
+    "region": "DE"
+  },
+  {
+    "title": "Mastrex a Autodesk spolupracují na zjednodušení pracovních postupů pro kovový 3D tisk",
+    "summary": "Metal additive manufacturing company Mastrex has announced a collaboration with design and manufacturing software developer Autodesk to introduce Fusion and Netfabb compatibility across its MX Series laser powder bed fusion (LPBF) 3D printers. Announced during Formnext 2026, the collaboration aims to simplify the transition from digital design to metal part production, reducing software-related barriers to [&#8230;]",
+    "image": "https://3dprintingindustry.com/app/uploads/2026/12/image-4183ce2c-360x240.png",
+    "source": "3D Printing Industry",
+    "published": "2026-12-23T10:54:40+00:00",
+    "url": "https://3dprintingindustry.com/news/mastrex-and-autodesk-collaborate-to-simplify-metal-3d-printing-workflows-290191/",
+    "forced_tags": [],
+    "title_en": "Mastrex and Autodesk collaborate to simplify metal 3D printing workflows",
+    "summary_bullets_en": [
+      "Mastrex announced a collaboration with Autodesk to introduce Fusion and Netfabb compatibility.",
+      "The integration covers Mastrex's MX Series laser powder bed fusion (LPBF) 3D printers.",
+      "Announced at Formnext 2026, the partnership aims to simplify the transition from digital design to metal part production."
+    ],
+    "summary_bullets_cs": [
+      "Společnost Mastrex oznámila spolupráci s firmou Autodesk na zavedení kompatibility se softwarem Fusion a Netfabb.",
+      "Propojení se týká 3D tiskáren řady MX využívajících laserový 3D tisk z kovového prášku (LPBF).",
+      "Partnerství představené na veletrhu Formnext 2026 má zjednodušit přechod od digitálního návrhu k výrobě kovových dílů."
+    ],
+    "tags": [
+      "Hardware",
+      "Software",
+      "Mastrex",
+      "Autodesk"
+    ],
+    "region": "DE"
+  },
+  {
+    "title": "Icarus Medical uvádí 3D tištěnou kyčelní ortézu pro Trendelenburgovu chůzi",
+    "summary": "Charlottesville, Virginia-based Icarus Medical has released Hypnos, a 3D printed nylon hip brace for people who limp, sway or use a cane because their hip abductor muscles are weak. Most hip braces work by holding the joint still. Hypnos instead applies an assist force in line with the gluteus medius and minimus, and the wearer [&#8230;]",
+    "image": "https://3dprintingindustry.com/app/uploads/2026/12/The-Hypnos-Hip-Brace-360x240.jpg",
+    "source": "3D Printing Industry",
+    "published": "2026-12-23T10:40:14+00:00",
+    "url": "https://3dprintingindustry.com/news/icarus-medical-launches-3d-printed-hip-brace-for-trendelenburg-gait-290589/",
+    "forced_tags": [],
+    "title_en": "Icarus Medical Launches 3D Printed Hip Brace for Trendelenburg Gait",
+    "summary_bullets_en": [
+      "Charlottesville, Virginia-based Icarus Medical has released Hypnos, a 3D printed nylon hip brace.",
+      "The brace is designed for people who limp, sway, or use a cane due to weak hip abductor muscles.",
+      "Unlike most hip braces that hold the joint still, Hypnos applies an assist force in line with the gluteus medius and minimus."
+    ],
+    "summary_bullets_cs": [
+      "Společnost Icarus Medical ze Charlottesville ve Virginii představila 3D tištěnou nylonovou kyčelní ortézu Hypnos.",
+      "Ortéza je určena pro osoby, které kulhají, kývají se nebo používají hůl kvůli oslabeným abduktorům kyčle.",
+      "Na rozdíl od běžných ortéz, které kloub pouze znehybňují, vyvíjí Hypnos asistenční sílu v ose středního a malého svalu hýžďového."
+    ],
+    "tags": [
+      "Medical",
+      "Icarus Medical",
+      "Nylon"
+    ],
+    "region": "US"
+  },
+  {
+    "title": "Přehled ukázal, že 3D tištěný katalyzátor zvýšil produkci vodíku z biomasy, ale škálování zůstává nevyřešeno",
+    "summary": "Researchers in Romania and Ecuador have reviewed how catalysts made through additive manufacturing (AM) perform when turning plant matter and other renewable organic material into fuels and chemicals. The team, from the National University of Science and Technology POLITEHNICA Bucharest and Universidad ECOTEC, found gains in several reactions, along with cases where printed versions underperformed. [&#8230;]",
+    "image": "https://3dprintingindustry.com/app/uploads/2026/12/42004_2025_1835_Figa_HTML-360x240.jpg",
+    "source": "3D Printing Industry",
+    "published": "2026-12-23T10:30:03+00:00",
+    "url": "https://3dprintingindustry.com/news/review-finds-3d-printed-catalyst-raised-hydrogen-output-from-biomass-but-scale-up-remains-unresolved-290663/",
+    "forced_tags": [],
+    "title_en": "Review Finds 3D Printed Catalyst Raised Hydrogen Output From Biomass, but Scale-Up Remains Unresolved",
+    "summary_bullets_en": [
+      "Researchers in Romania and Ecuador reviewed the performance of additively manufactured catalysts in converting biomass into fuels and chemicals.",
+      "The study was conducted by teams from the National University of Science and Technology POLITEHNICA Bucharest and Universidad ECOTEC.",
+      "The review found gains in hydrogen output in several reactions, alongside cases where 3D printed catalysts underperformed.",
+      "Scaling up the technology for broader application remains an unresolved challenge."
+    ],
+    "summary_bullets_cs": [
+      "Vědci z Rumunska a Ekvádoru zkoumali výkon katalyzátorů vyrobených aditivní výrobou při přeměně biomasy na paliva a chemikálie.",
+      "Na studii se podílely týmy z National University of Science and Technology POLITEHNICA Bucharest a Universidad ECOTEC.",
+      "Přehled zaznamenal nárůst produkce vodíku u několika reakcí, ale i případy, kdy tištěné katalyzátory dosahovaly horších výsledků.",
+      "Otázka širšího nasazení a škálování této technologie zůstává zatím nevyřešena."
+    ],
+    "tags": [
+      "Material"
+    ],
+    "region": "WORLD"
+  },
+  {
+    "title": "Memorandum Pentagonu blokuje nákupy určitých 3D tiskáren napojených na zahraničí, se třemi výjimkami",
+    "summary": "The U.S. Department of War (DOW) has told its contracting officers how to apply the ban on 3D printers tied to China, Russia, Iran, or North Korea. A memo signed on December 16, 2026, halts covered purchases immediately and requires any office seeking an exception to identify it in its requirements package. The document turns [&#8230;]",
+    "image": "https://3dprintingindustry.com/app/uploads/2026/12/1000w_q95-360x240.jpg",
+    "source": "3D Printing Industry",
+    "published": "2026-12-23T10:20:28+00:00",
+    "url": "https://3dprintingindustry.com/news/pentagon-memo-blocks-purchases-of-certain-foreign-linked-3d-printers-with-three-exceptions-290653/",
+    "forced_tags": [],
+    "title_en": "Pentagon Memo Blocks Purchases of Certain Foreign-Linked 3D Printers, With Three Exceptions",
+    "summary_bullets_en": [
+      "The U.S. Department of War (DOW) has instructed its contracting officers on how to apply the ban on 3D printers tied to China, Russia, Iran, or North Korea.",
+      "A memo signed on December 16, 2026, immediately halts covered purchases.",
+      "Any office seeking an exception is required to identify it in its requirements package."
+    ],
+    "summary_bullets_cs": [
+      "Americké ministerstvo války (DOW) vydalo pokyny pro své smluvní úředníky ohledně uplatňování zákazu 3D tiskáren spojených s Čínou, Ruskem, Íránem nebo Severní Koreou.",
+      "Memorandum podepsané 16. prosince 2026 okamžitě zastavuje dotčené nákupy.",
+      "Každý úřad, který žádá o výjimku, ji musí uvést ve svém balíčku požadavků."
+    ],
+    "tags": [
+      "Hardware",
+      "Defense",
+      "Policy"
+    ],
+    "region": "US"
+  },
+  {
     "title": "Parallax kupuje dvě tiskárny Velo3D Sapphire XC pro výrobu plynových turbín pro AI datová centra",
     "summary": "Parallax, a California energy start-up building gas turbines to power AI data centers on site, has bought two Velo3D Sapphire XC large-format metal 3D printers to develop and manufacture critical turbine components. For now, the printers will stay at Velo3D&#8217;s own facility, where Velo3D will run them on Parallax&#8217;s behalf. Velo3D has set up one [&#8230;]",
     "image": "https://3dprintingindustry.com/app/uploads/2022/06/The-Sapphire-XC-1MZ.-Photo-via-Velo3D.png",
@@ -370,6 +741,34 @@
       "Společnost Lithoz ve spolupráci s konferencí AMUG 2027 uvede premiéru akce AM Ceramics USA.",
       "Konference se uskuteční v americkém státě New Jersey.",
       "Součástí programu bude šest přednášek a jeden workshop zaměřený na 3D tisk keramiky."
+    ],
+    "tags": [
+      "Material",
+      "Lithoz",
+      "AMUG"
+    ],
+    "region": "US"
+  },
+  {
+    "title": "Lithoz uvede premiéru konference AM Ceramics USA na konferenci AMUG 2027 v New Jersey",
+    "summary": "The 2027 Additive Manufacturing Users Group (AMUG) Conference will feature six sessions and a workshop dedicated to ceramics 3D printing in partnership with Lithoz.",
+    "image": "https://storage.ghost.io/c/f0/da/f0da4f6a-82b1-46cf-ab14-3cc5e6b2d473/content/images/2026/12/AM-Ceramics-USAxAMUG_-2027_Announcement.png",
+    "source": "TCT Magazine",
+    "published": "2026-12-22T10:02:41+00:00",
+    "url": "https://www.tctmagazine.com/lithoz-to-premiere-am-ceramics-usa-conference-at-2027-amug-conference-in-new-jersey/",
+    "forced_tags": [],
+    "title_en": "Lithoz to premiere AM Ceramics USA conference at 2027 AMUG Conference in New Jersey",
+    "summary_bullets_en": [
+      "Lithoz will premiere the AM Ceramics USA conference at the 2027 AMUG Conference.",
+      "The event will take place in New Jersey.",
+      "The program will feature six sessions and one workshop dedicated to ceramics 3D printing.",
+      "The ceramics track is organized in partnership with Lithoz."
+    ],
+    "summary_bullets_cs": [
+      "Společnost Lithoz uvede premiéru konference AM Ceramics USA v rámci akce AMUG Conference 2027.",
+      "Konference se uskuteční v americkém státě New Jersey.",
+      "Program nabídne šest přednášek a jeden workshop zaměřený na 3D tisk keramiky.",
+      "Tato část programu vzniká ve spolupráci se společností Lithoz."
     ],
     "tags": [
       "Material",
