@@ -1,5 +1,61 @@
 [
   {
+    "title": "Parallax kupuje dvě tiskárny Velo3D Sapphire XC pro výrobu plynových turbín pro AI datová centra",
+    "summary": "Parallax, a California energy start-up building gas turbines to power AI data centers on site, has bought two Velo3D Sapphire XC large-format metal 3D printers to develop and manufacture critical turbine components. For now, the printers will stay at Velo3D&#8217;s own facility, where Velo3D will run them on Parallax&#8217;s behalf. Velo3D has set up one [&#8230;]",
+    "image": "https://3dprintingindustry.com/app/uploads/2022/06/The-Sapphire-XC-1MZ.-Photo-via-Velo3D.png",
+    "source": "3D Printing Industry",
+    "published": "2026-12-23T06:16:54+00:00",
+    "url": "https://3dprintingindustry.com/news/parallax-buys-two-velo3d-sapphire-xc-printers-to-build-gas-turbines-for-ai-data-centers-290568/",
+    "forced_tags": [],
+    "title_en": "Parallax Buys Two Velo3D Sapphire XC Printers to Build Gas Turbines for AI Data Centers",
+    "summary_bullets_en": [
+      "California energy start-up Parallax has purchased two Velo3D Sapphire XC large-format metal 3D printers.",
+      "The printers will be used to develop and manufacture critical components for gas turbines powering AI data centers on site.",
+      "For now, the machines will remain at Velo3D’s facility, where Velo3D will operate them on Parallax’s behalf."
+    ],
+    "summary_bullets_cs": [
+      "Kalifornský energetický start-up Parallax zakoupil dvě velkoformátové kovové 3D tiskárny Velo3D Sapphire XC.",
+      "Tiskárny poslouží k vývoji a výrobě klíčových komponent plynových turbín pro lokální napájení datových center umělé inteligence.",
+      "Zařízení zatím zůstanou v závodě společnosti Velo3D, která je bude pro Parallax provozovat."
+    ],
+    "tags": [
+      "Hardware",
+      "Services",
+      "Velo3D",
+      "Parallax"
+    ],
+    "region": "US"
+  },
+  {
+    "title": "Klíčové momenty aditivní výroby #23: Konsolidace odvětví přináší ságu fúzí a akvizic",
+    "summary": "Stratasys tries to acquire Desktop Metal, Nano Dimension tries to acquire Stratasys, 3D Systems tries to get in on the act, and in the end, Desktop Metal ends up a Nano business.",
+    "image": "https://storage.ghost.io/c/f0/da/f0da4f6a-82b1-46cf-ab14-3cc5e6b2d473/content/images/2026/12/AM---s-Defining-Moments--13-.png",
+    "source": "TCT Magazine",
+    "published": "2026-12-23T06:00:00+00:00",
+    "url": "https://www.tctmagazine.com/ams-defining-moments-23-industry-consolidation-brings-about-an-m-a-saga/",
+    "forced_tags": [],
+    "title_en": "AM's Defining Moments #23: Industry consolidation brings about an M&A saga",
+    "summary_bullets_en": [
+      "Stratasys attempts to acquire Desktop Metal.",
+      "Nano Dimension tries to acquire Stratasys.",
+      "3D Systems attempts to get involved in the M&A activity.",
+      "Ultimately, Desktop Metal ends up as a Nano Dimension business."
+    ],
+    "summary_bullets_cs": [
+      "Společnost Stratasys se pokouší o akvizici firmy Desktop Metal.",
+      "Nano Dimension se snaží převzít společnost Stratasys.",
+      "Do dění se pokouší zapojit i společnost 3D Systems.",
+      "Nakonec se Desktop Metal stává součástí skupiny Nano Dimension."
+    ],
+    "tags": [
+      "Stratasys",
+      "Desktop Metal",
+      "Nano Dimension",
+      "3D Systems"
+    ],
+    "region": "WORLD"
+  },
+  {
     "title": "Co kdyby 3D tisk pomohl odhalit virus dengue za 15 minut?",
     "summary": "Since it&#8217;s December, mosquitoes are probably one of the last things on your mind right now. But in Brazil, where summer is approaching and bringing perfect conditions for these insects to thrive, the situation is different. That&#8217;s why today we&#8230;",
     "image": "https://www.3dnatives.com/en/wp-content/uploads/sites/2/2026/12/mosquito-Cover-cover-version.jpg",
