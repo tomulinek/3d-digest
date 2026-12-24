@@ -1,5 +1,194 @@
 [
   {
+    "title": "TH Köln a Poly-IQ cílí na průmyslový 3D tisk s recyklovanými polymery",
+    "summary": "Germany’s TH Köln, University of Applied Sciences, and plastics specialist Poly-IQ are developing recycled polymer filaments and compounds for industrial 3D printing through a joint research project supported by approximately €220,000 (US$239,000) from Germany’s Federal Ministry for Economic Affairs and Energy (BMWE). The project, named naTHan, is funded through the Central Innovation Program for SMEs [&#8230;]",
+    "image": "https://3dprintingindustry.com/app/uploads/2026/12/Researcher-inspecting-a-3D-printed-component-TH-Koln-360x240.jpg",
+    "source": "3D Printing Industry",
+    "published": "2026-12-24T06:30:49+00:00",
+    "url": "https://3dprintingindustry.com/news/th-koln-and-poly-iq-target-industrial-3d-printing-with-recycled-polymers-290710/",
+    "forced_tags": [],
+    "title_en": "TH Köln and Poly-IQ target industrial 3D printing with recycled polymers",
+    "summary_bullets_en": [
+      "TH Köln and plastics specialist Poly-IQ are jointly developing recycled polymer filaments and compounds for industrial 3D printing.",
+      "The joint research project, named naTHan, is supported by approximately €220,000 (US$239,000).",
+      "Funding comes from Germany’s Federal Ministry for Economic Affairs and Energy (BMWE) through the Central Innovation Program for SMEs."
+    ],
+    "summary_bullets_cs": [
+      "Německá univerzita TH Köln a specialista na plasty Poly-IQ společně vyvíjejí recyklované polymerní tiskové struny a směsi pro průmyslový 3D tisk.",
+      "Společný výzkumný projekt s názvem naTHan získal podporu přibližně 220 000 eur (239 000 USD).",
+      "Financování zajišťuje německé Spolkové ministerstvo hospodářství a energetiky (BMWE) prostřednictvím Ústředního inovačního programu pro malé a střední podniky."
+    ],
+    "tags": [
+      "Material",
+      "TH Köln",
+      "Poly-IQ"
+    ],
+    "region": "DE"
+  },
+  {
+    "title": "TU Graz uvádí do provozu mikroskopické systémy za 8 milionů eur pro výzkum nanovýroby",
+    "summary": "Graz University of Technology (TU Graz) has commissioned two high-performance microscopes with a combined market value of approximately €8 million (US$8.7 million), expanding its capabilities in atomic-scale materials characterization and nanofabrication. One of the instruments, MYRIAD, supports additive and subtractive fabrication using electron and ion beams, enabling research into functional nanostructures. Announced on December 1, [&#8230;]",
+    "image": "https://3dprintingindustry.com/app/uploads/2026/12/TuGraz-360x240.jpg",
+    "source": "3D Printing Industry",
+    "published": "2026-12-24T06:23:43+00:00",
+    "url": "https://3dprintingindustry.com/news/tu-graz-commissions-e8m-microscopy-systems-for-nanofabrication-research-290715/",
+    "forced_tags": [],
+    "title_en": "TU Graz commissions €8M microscopy systems for nanofabrication research",
+    "summary_bullets_en": [
+      "Graz University of Technology (TU Graz) commissioned two high-performance microscopes valued at roughly €8 million (US$8.7 million).",
+      "The systems expand capabilities in atomic-scale materials characterization and nanofabrication.",
+      "One instrument, MYRIAD, supports both additive and subtractive fabrication using electron and ion beams.",
+      "The setup enables research into functional nanostructures."
+    ],
+    "summary_bullets_cs": [
+      "Technická univerzita ve Štýrském Hradci (TU Graz) uvedla do provozu dva vysoce výkonné mikroskopy v hodnotě přibližně 8 milionů eur.",
+      "Nové přístroje rozšiřují možnosti univerzity v oblasti charakterizace materiálů na atomární úrovni a nanovýroby.",
+      "Jeden ze systémů s názvem MYRIAD podporuje aditivní i subtraktivní výrobu pomocí elektronových a iontových svazků.",
+      "Technologie umožní výzkum funkčních nanostruktur."
+    ],
+    "tags": [
+      "Hardware",
+      "TU Graz",
+      "MYRIAD"
+    ],
+    "region": "AT"
+  },
+  {
+    "title": "3D tištěná plniva zvyšují tuhost silikonu až 12,8krát",
+    "summary": "Researchers at Finland’s Tampere University and Åbo Akademi University have used 3D printed reinforcing particles to produce silicone composites up to 12.8 times as stiff as unfilled silicone. The approach uses the geometry of individual filler particles as an additional design variable for controlling the mechanical properties of soft composites. Led by Tampere University postdoctoral [&#8230;]",
+    "image": "https://3dprintingindustry.com/app/uploads/2026/12/aboakademi_fillers_to_scaffold_labelled-1536x902-1-360x240.jpg",
+    "source": "3D Printing Industry",
+    "published": "2026-12-24T06:20:31+00:00",
+    "url": "https://3dprintingindustry.com/news/3d-printed-fillers-make-silicone-up-to-12-8-times-stiffer-290719/",
+    "forced_tags": [],
+    "title_en": "3D Printed Fillers Make Silicone Up to 12.8 Times Stiffer",
+    "summary_bullets_en": [
+      "Researchers at Finland’s Tampere University and Åbo Akademi University developed silicone composites using 3D printed reinforcing particles.",
+      "The resulting composites are up to 12.8 times stiffer than unfilled silicone.",
+      "The approach uses the geometry of individual filler particles as a design variable to control the mechanical properties of soft composites."
+    ],
+    "summary_bullets_cs": [
+      "Vědci z finských univerzit Tampere University a Åbo Akademi University vyvinuli silikonové kompozity s 3D tištěnými výztužnými částicemi.",
+      "Nový přístup dokáže zvýšit tuhost silikonu až 12,8krát ve srovnání s neplněným silikonem.",
+      "Metoda využívá geometrii jednotlivých částic plniva jako proměnnou pro řízení mechanických vlastností měkkých kompozitů."
+    ],
+    "tags": [
+      "Material",
+      "Tampere University",
+      "Åbo Akademi University"
+    ],
+    "region": "FI"
+  },
+  {
+    "title": "ExOne kupuje CASTFAST pro rozšíření digitální slévárenské sítě",
+    "summary": "Industrial binder jetting specialist ExOne Global Holdings has acquired CASTFAST, a digital procurement platform for industrial castings, extending its additive manufacturing services from 3D printed sand molds and cores to finished cast components. Announced on December 9, 2026, the acquisition is intended to increase demand for 3D printed molds and cores by expanding CASTFAST’s existing [&#8230;]",
+    "image": "https://3dprintingindustry.com/app/uploads/2026/12/X1_Parts_Impeller_Sand_Casted_END4652_1920x1280-360x240.jpg",
+    "source": "3D Printing Industry",
+    "published": "2026-12-24T06:17:48+00:00",
+    "url": "https://3dprintingindustry.com/news/exone-acquires-castfast-to-expand-digital-casting-network-290724/",
+    "forced_tags": [],
+    "title_en": "ExOne acquires CASTFAST to expand digital casting network",
+    "summary_bullets_en": [
+      "Industrial binder jetting specialist ExOne Global Holdings has acquired CASTFAST, a digital procurement platform for industrial castings.",
+      "The acquisition extends ExOne's additive manufacturing services from 3D printed sand molds and cores to finished cast components.",
+      "Announced on December 9, 2026, the deal aims to increase demand for 3D printed molds and cores."
+    ],
+    "summary_bullets_cs": [
+      "Specialista na průmyslový binder jetting ExOne Global Holdings získal digitální nákupní platformu pro průmyslové odlitky CASTFAST.",
+      "Akvizice rozšiřuje služby aditivní výroby společnosti od 3D tištěných pískových forem a jader až po hotové lité díly.",
+      "Cílem transakce oznámené 9. prosince 2026 je zvýšit poptávku po 3D tištěných formách a jádrech."
+    ],
+    "tags": [
+      "Services",
+      "Software",
+      "ExOne",
+      "CASTFAST"
+    ],
+    "region": "US"
+  },
+  {
+    "title": "Millworks otevře centrum aditivní výroby v Bengalúru",
+    "summary": "Indian precision engineering manufacturer Millworks Technologies is set to inaugurate its Centre of Excellence for Additive Manufacturing in Bengaluru on December 16, 2026. Developed in collaboration with industrial 3D printer manufacturer Markforged and technology provider Monotech Systems Limited, through its 3D Monotech division, the center will integrate additive manufacturing with Millworks’ existing precision engineering operations. [&#8230;]",
+    "image": "https://3dprintingindustry.com/app/uploads/2026/12/mark-two-360x240.jpg",
+    "source": "3D Printing Industry",
+    "published": "2026-12-24T06:14:54+00:00",
+    "url": "https://3dprintingindustry.com/news/millworks-to-open-additive-manufacturing-center-in-bengaluru-290728/",
+    "forced_tags": [],
+    "title_en": "Millworks to open additive manufacturing center in Bengaluru",
+    "summary_bullets_en": [
+      "Indian precision engineering manufacturer Millworks Technologies will inaugurate its Centre of Excellence for Additive Manufacturing in Bengaluru on December 16, 2026.",
+      "The center was developed in collaboration with industrial 3D printer manufacturer Markforged and Monotech Systems Limited through its 3D Monotech division.",
+      "The facility will integrate additive manufacturing with Millworks' existing precision engineering operations."
+    ],
+    "summary_bullets_cs": [
+      "Indický výrobce v oblasti přesného strojírenství Millworks Technologies otevře 16. prosince 2026 v Bengalúru své Centrum excelence pro aditivní výrobu.",
+      "Centrum vzniklo ve spolupráci s výrobcem průmyslových 3D tiskáren Markforged a technologickým dodavatelem Monotech Systems Limited prostřednictvím jeho divize 3D Monotech.",
+      "Nové pracoviště propojí aditivní výrobu se stávajícími provozy přesného strojírenství společnosti Millworks."
+    ],
+    "tags": [
+      "Services",
+      "Hardware",
+      "Millworks Technologies",
+      "Markforged",
+      "Monotech Systems",
+      "3D Monotech"
+    ],
+    "region": "IN"
+  },
+  {
+    "title": "TNO oznamuje nizozemské prvenství v oblasti 3D tištěných léků",
+    "summary": "The Netherlands Organisation for Applied Scientific Research (TNO) has announced that a patient in the Netherlands has become the first in the country to be prescribed personalized 3D printed medication as part of routine healthcare. Developed by TNO, Erasmus MC, and other partners, the pharmaceutical 3D printer is installed at Maasstad Hospital in Rotterdam, where [&#8230;]",
+    "image": "https://3dprintingindustry.com/app/uploads/2026/12/3d_printer-360x240.jpg",
+    "source": "3D Printing Industry",
+    "published": "2026-12-24T06:11:50+00:00",
+    "url": "https://3dprintingindustry.com/news/tno-marks-dutch-first-for-3d-printed-medicine-290731/",
+    "forced_tags": [],
+    "title_en": "TNO marks Dutch first for 3D printed medicine",
+    "summary_bullets_en": [
+      "TNO announced that a patient in the Netherlands has become the first in the country to be prescribed personalized 3D printed medication in routine healthcare.",
+      "The pharmaceutical 3D printer was developed by TNO, Erasmus MC, and other partners.",
+      "The 3D printer is installed at Maasstad Hospital in Rotterdam."
+    ],
+    "summary_bullets_cs": [
+      "Organizace TNO oznámila, že pacient v Nizozemsku jako první v zemi dostal předepsané personalizované 3D tištěné léky v rámci běžné zdravotní péče.",
+      "Farmaceutickou 3D tiskárnu vyvinula organizace TNO ve spolupráci s Erasmus MC a dalšími partnery.",
+      "Zařízení je instalováno v nemocnici Maasstad Hospital v Rotterdamu."
+    ],
+    "tags": [
+      "Hardware",
+      "Healthcare",
+      "TNO",
+      "Erasmus MC"
+    ],
+    "region": "NL"
+  },
+  {
+    "title": "Rozhodující okamžiky aditivní výroby #24: Poslední obranná linie",
+    "summary": "AM technologies find a place in defence.",
+    "image": "https://storage.ghost.io/c/f0/da/f0da4f6a-82b1-46cf-ab14-3cc5e6b2d473/content/images/2026/12/AM---s-Defining-Moments--12--2.png",
+    "source": "TCT Magazine",
+    "published": "2026-12-24T06:00:00+00:00",
+    "url": "https://www.tctmagazine.com/ams-defining-moments-24-last-line-of-defence/",
+    "forced_tags": [],
+    "title_en": "AM's Defining Moments #24: Last line of defence",
+    "summary_bullets_en": [
+      "Additive manufacturing technologies are finding a place in the defence sector.",
+      "The article is part of the AM's Defining Moments series by TCT Magazine.",
+      "It focuses on the role of additive manufacturing in defence."
+    ],
+    "summary_bullets_cs": [
+      "Technologie aditivní výroby nacházejí uplatnění v obranném sektoru.",
+      "Článek je součástí série magazínu TCT Magazine.",
+      "Zaměřuje se na roli aditivní výroby v oblasti obrany."
+    ],
+    "tags": [
+      "Additive Manufacturing",
+      "Defence",
+      "TCT Magazine"
+    ],
+    "region": "WORLD"
+  },
+  {
     "title": "DEEP DIVES | Přehled finančních výsledků a obchodů v aditivní výrobě za 3. čtvrtletí 2026",
     "summary": "How VulcanForms intends to spend the $500m raised in its latest financing round, and a look at the Q3 2026 results of AM's public companies.",
     "image": "https://storage.ghost.io/c/f0/da/f0da4f6a-82b1-46cf-ab14-3cc5e6b2d473/content/images/2026/12/TCT-Deep-Dives-template-2.png",
