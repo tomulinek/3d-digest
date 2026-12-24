@@ -1,5 +1,193 @@
 [
   {
+    "title": "XTPL prodává systém ODRA v Německu, aditivní výroba elektroniky má nakročeno k růstu",
+    "summary": "We can only guess at this point what&#8217;s gonna happen with the semiconductor capital equipment (semicap) supply chain in 2027. The US Congress recently passed legislation to tighten export controls related...",
+    "image": "https://3dprint.com/wp-content/uploads/2026/12/foto_SEM_wymiary_tpl-03.webp",
+    "source": "3DPrint.com | Additive Manufacturing Business",
+    "published": "2026-12-24T14:00:58+00:00",
+    "url": "https://3dprint.com/339357/xtpl-sells-odra-system-in-germany-as-am-electronics-looks-poised-for-growth/",
+    "forced_tags": [],
+    "title_en": "XTPL Sells ODRA System in Germany as AM Electronics Looks Poised for Growth",
+    "summary_bullets_en": [
+      "XTPL has sold its ODRA system in Germany.",
+      "The additive manufacturing (AM) electronics sector looks poised for growth.",
+      "The US Congress recently passed legislation to tighten export controls, creating uncertainty for the semiconductor capital equipment supply chain in 2027."
+    ],
+    "summary_bullets_cs": [
+      "Společnost XTPL prodala svůj systém ODRA v Německu.",
+      "Oblast aditivní výroby elektroniky má podle zprávy nakročeno k růstu.",
+      "Americký Kongres nedávno schválil legislativu zpřísňující kontrolu exportu v dodavatelském řetězci polovodičových zařízení, což vyvolává nejistotu ohledně vývoje v roce 2027."
+    ],
+    "tags": [
+      "Hardware",
+      "Electronics",
+      "XTPL",
+      "ODRA"
+    ],
+    "region": "DE"
+  },
+  {
+    "title": "Jacobs Institute získal schválení FDA pro 3D tištěné anatomické modely",
+    "summary": "The Jacobs Institute (JI), a nonprofit medical device innovation center based in Buffalo, New York, has received US Food and Drug Administration (FDA) 510(k) clearance for its patient-specific 3D printed anatomical models. The models are intended for diagnostic purposes in cardiovascular and neurological anatomy. Announced on December 1, the clearance marks the institute’s first FDA [&#8230;]",
+    "image": "https://3dprintingindustry.com/app/uploads/2026/12/The-Jacobs-Institute-360x240.jpg",
+    "source": "3D Printing Industry",
+    "published": "2026-12-24T13:55:00+00:00",
+    "url": "https://3dprintingindustry.com/news/jacobs-institute-receives-fda-clearance-for-3d-printed-anatomical-models-290683/",
+    "forced_tags": [],
+    "title_en": "Jacobs Institute receives FDA clearance for 3D printed anatomical models",
+    "summary_bullets_en": [
+      "The Jacobs Institute (JI), a nonprofit medical device innovation center in Buffalo, New York, has received FDA 510(k) clearance.",
+      "The clearance covers patient-specific 3D printed anatomical models.",
+      "The models are intended for diagnostic purposes in cardiovascular and neurological anatomy.",
+      "Announced on December 1, this marks the institute's first FDA clearance."
+    ],
+    "summary_bullets_cs": [
+      "Neziskové centrum pro inovace zdravotnických prostředků Jacobs Institute (JI) v Buffalu ve státě New York získalo schválení FDA 510(k).",
+      "Schválení se týká pacientům přizpůsobených 3D tištěných anatomických modelů.",
+      "Modely jsou určeny pro diagnostické účely v oblasti kardiovaskulární a neurologické anatomie.",
+      "Oznámení z 1. prosince představuje první schválení FDA pro tento institut."
+    ],
+    "tags": [
+      "Medical",
+      "Jacobs Institute",
+      "FDA"
+    ],
+    "region": "US"
+  },
+  {
+    "title": "DARPA uděluje 6,4 milionu dolarů na vývoj pryskyřic pro 3D tisk rostlinného původu",
+    "summary": "A research consortium led by Pennsylvania State University (Penn State) has received a $6.4 million multi-year funding agreement from the Defense Advanced Research Projects Agency (DARPA) to develop plant-derived resins for 3D printing and reduce reliance on petroleum-based chemicals in defense manufacturing. According to a university announcement updated December 1, 2026, the research forms part [&#8230;]",
+    "image": "https://3dprintingindustry.com/app/uploads/2026/12/PennState-360x240.jpg",
+    "source": "3D Printing Industry",
+    "published": "2026-12-24T13:50:00+00:00",
+    "url": "https://3dprintingindustry.com/news/darpa-awards-6-4m-to-develop-plant-derived-3d-printing-resins-290705/",
+    "forced_tags": [],
+    "title_en": "DARPA awards $6.4M to develop plant-derived 3D printing resins",
+    "summary_bullets_en": [
+      "A research consortium led by Pennsylvania State University (Penn State) received a $6.4 million multi-year funding agreement from DARPA.",
+      "The project aims to develop plant-derived resins for 3D printing.",
+      "The initiative seeks to reduce reliance on petroleum-based chemicals in defense manufacturing."
+    ],
+    "summary_bullets_cs": [
+      "Výzkumné konsorcium vedené Pennsylvania State University (Penn State) získalo od agentury DARPA víceletý grant ve výši 6,4 milionu dolarů.",
+      "Cílem projektu je vyvinout pryskyřice pro 3D tisk rostlinného původu.",
+      "Iniciativa má snížit závislost na chemikáliích z ropy v obranné výrobě."
+    ],
+    "tags": [
+      "Material",
+      "DARPA",
+      "Penn State"
+    ],
+    "region": "US"
+  },
+  {
+    "title": "Dohoda společnosti Babcock na údržbu ponorek za 8 miliard liber: jakou roli hraje aditivní výroba",
+    "summary": "The UK Ministry of Defence has awarded Babcock an £8 billion agreement covering submarine maintenance, engineering and naval base support at Devonport and Clyde. Announced on November 26, the five-year Gateway Agreement introduces incentives to accelerate maintenance and return submarines to operational service. Additive manufacturing (AM) is already being used to address component shortages in [&#8230;]",
+    "image": "https://3dprintingindustry.com/app/uploads/2026/12/Astute-Class-Submarine-arriving-into-HMNB-Devonport-360x240.jpg",
+    "source": "3D Printing Industry",
+    "published": "2026-12-24T13:45:00+00:00",
+    "url": "https://3dprintingindustry.com/news/babcocks-8-billion-submarine-maintenance-deal-where-additive-manufacturing-fits-290173/",
+    "forced_tags": [],
+    "title_en": "Babcock’s £8 billion submarine maintenance deal: where additive manufacturing fits",
+    "summary_bullets_en": [
+      "The UK Ministry of Defence awarded Babcock an £8 billion, five-year Gateway Agreement for submarine maintenance, engineering, and naval base support at Devonport and Clyde.",
+      "Announced on November 26, the agreement introduces incentives to accelerate maintenance and return submarines to operational service.",
+      "Additive manufacturing is already being used to address component shortages."
+    ],
+    "summary_bullets_cs": [
+      "Britské ministerstvo obrany udělilo společnosti Babcock pětiletou smlouvu v hodnotě 8 miliard liber na údržbu ponorek, inženýring a podporu námořních základen v Devonportu a Clyde.",
+      "Dohoda Gateway Agreement oznámená 26. listopadu zavádí pobídky k urychlení údržby a návratu ponorek do operační služby.",
+      "Aditivní výroba se v rámci tohoto programu již využívá k řešení nedostatku komponentů."
+    ],
+    "tags": [
+      "Services",
+      "Defense",
+      "Babcock"
+    ],
+    "region": "GB"
+  },
+  {
+    "title": "Autonomní válčení, část 1: Současný stav",
+    "summary": "In 2020, I started a 17-part series on Drone Swarms. Two years before Russia&#8217;s invasion of Ukraine proved the thesis that drone swarms would forever change war, we detailed the...",
+    "image": "https://3dprint.com/wp-content/uploads/2026/10/drone3.png",
+    "source": "3DPrint.com | Additive Manufacturing Business",
+    "published": "2026-12-24T13:30:04+00:00",
+    "url": "https://3dprint.com/335828/autonomous-warfare-part-1-state-of-art/",
+    "forced_tags": [],
+    "title_en": "Autonomous Warfare Part 1: State of Art",
+    "summary_bullets_en": [
+      "The author started a 17-part series on drone swarms in 2020.",
+      "The series was published two years before Russia’s invasion of Ukraine.",
+      "The invasion proved the thesis that drone swarms would forever change warfare."
+    ],
+    "summary_bullets_cs": [
+      "Autor v roce 2020 zahájil 17dílnou sérii článků o rojích dronů.",
+      "Série byla publikována dva roky před ruskou invazí na Ukrajinu.",
+      "Ruská invaze na Ukrajinu potvrdila tezi, že roje dronů navždy změní vedení války."
+    ],
+    "tags": [
+      "Defense",
+      "Drones",
+      "Autonomous Warfare"
+    ],
+    "region": "WORLD"
+  },
+  {
+    "title": "Continuous Composites přibližuje 3D tisk z vláken průmyslové výrobě",
+    "summary": "Designing lightweight, high-performance composite components doesn&#8217;t necessarily mean they will be easy or affordable to manufacture. Idaho-based Continuous Composites has been tackling this problem with its own 3D printing technology....",
+    "image": "https://3dprint.com/wp-content/uploads/2026/12/Software_on-Desktop.webp",
+    "source": "3DPrint.com | Additive Manufacturing Business",
+    "published": "2026-12-24T13:00:51+00:00",
+    "url": "https://3dprint.com/339208/continuous-composites-brings-fiber-3d-printing-closer-to-industrial-production/",
+    "forced_tags": [],
+    "title_en": "Continuous Composites Brings Fiber 3D Printing Closer to Industrial Production",
+    "summary_bullets_en": [
+      "Designing lightweight, high-performance composite components does not necessarily make them easy or affordable to manufacture.",
+      "Idaho-based Continuous Composites is tackling this manufacturing challenge with its own 3D printing technology.",
+      "The company is working to bring fiber 3D printing closer to industrial production."
+    ],
+    "summary_bullets_cs": [
+      "Navrhování lehkých a vysoce výkonných kompozitních dílů neznamená, že je lze snadno nebo levně vyrobit.",
+      "Společnost Continuous Composites z amerického Idaha tento problém řeší pomocí vlastní technologie 3D tisku.",
+      "Firma se snaží přiblížit 3D tisk s využitím vláken průmyslové výrobě."
+    ],
+    "tags": [
+      "Hardware",
+      "Material",
+      "Continuous Composites"
+    ],
+    "region": "US"
+  },
+  {
+    "title": "Přehled roku podle 3D Printing Industry: duben 2026",
+    "summary": "EOS took full ownership of Austrian powder manufacturer Metalpine in April, bringing its patented atomisation technology more directly into the industrial printer maker’s business. The completed acquisition followed several years of investment and gave EOS greater control over a material input that influences both part performance and the work required to qualify a manufacturing process. [&#8230;]",
+    "image": "https://3dprintingindustry.com/app/uploads/2026/11/Marie_Niehaus-Langer_CEO_of_EOS_Kevin_Kassekert_CEO_of_VulcanForms_and_Joachim_Zettler_CTO_of_EOS_at_Formnext_2026-360x240.png",
+    "source": "3D Printing Industry",
+    "published": "2026-12-24T11:30:00+00:00",
+    "url": "https://3dprintingindustry.com/news/3d-printing-industry-review-of-the-year-april-2026-290579/",
+    "forced_tags": [],
+    "title_en": "3D Printing Industry review of the year: April 2026",
+    "summary_bullets_en": [
+      "EOS took full ownership of Austrian powder manufacturer Metalpine in April.",
+      "The acquisition brings Metalpine's patented atomisation technology more directly into the industrial printer maker's business.",
+      "The completed deal followed several years of investment and gave EOS greater control over a material input.",
+      "This material input influences both part performance and the work required to qualify a manufacturing process."
+    ],
+    "summary_bullets_cs": [
+      "Společnost EOS převzala v dubnu plné vlastnictví rakouského výrobce prášků Metalpine.",
+      "Akvizice začleňuje patentovanou technologii atomizace přímo do podnikání výrobce průmyslových tiskáren.",
+      "Dokončení transakce navázalo na několik let investic a dalo EOS větší kontrolu nad vstupním materiálem.",
+      "Tento materiál ovlivňuje jak výkonnost dílů, tak práci potřebnou ke kvalifikaci výrobního procesu."
+    ],
+    "tags": [
+      "Material",
+      "Hardware",
+      "EOS",
+      "Metalpine"
+    ],
+    "region": "EUROPE"
+  },
+  {
     "title": "TH Köln a Poly-IQ cílí na průmyslový 3D tisk s recyklovanými polymery",
     "summary": "Germany’s TH Köln, University of Applied Sciences, and plastics specialist Poly-IQ are developing recycled polymer filaments and compounds for industrial 3D printing through a joint research project supported by approximately €220,000 (US$239,000) from Germany’s Federal Ministry for Economic Affairs and Energy (BMWE). The project, named naTHan, is funded through the Central Innovation Program for SMEs [&#8230;]",
     "image": "https://3dprintingindustry.com/app/uploads/2026/12/Researcher-inspecting-a-3D-printed-component-TH-Koln-360x240.jpg",
