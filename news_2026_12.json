@@ -1,5 +1,107 @@
 [
   {
+    "title": "Kovová tiskárna za 5 000 dolarů a příští americká garážová revoluce",
+    "summary": "My best friend and I have spent the better part of the past ten years praying to whatever manufacturing gods will listen for a metal 3D printer that costs less...",
+    "image": "https://3dprint.com/wp-content/uploads/2026/12/ML-fabricating-wind-generator-1024x768.jpg",
+    "source": "3DPrint.com | Additive Manufacturing Business",
+    "published": "2026-12-28T15:00:25+00:00",
+    "url": "https://3dprint.com/339355/the-5000-metal-printer-and-the-next-american-garage-revolution/",
+    "forced_tags": [],
+    "title_en": "The $5,000 Metal Printer and the Next American Garage Revolution",
+    "summary_bullets_en": [
+      "The author and their best friend have spent nearly ten years hoping for an affordable metal 3D printer.",
+      "The article focuses on the prospect of a metal 3D printer costing under $5,000.",
+      "It connects low-cost metal 3D printing to the potential for the next American garage manufacturing revolution."
+    ],
+    "summary_bullets_cs": [
+      "Autor a jeho nejlepší přítel strávili téměř deset let čekáním na cenově dostupnou kovovou 3D tiskárnu.",
+      "Článek se zaměřuje na možnost pořízení kovové 3D tiskárny v cenové relaci pod 5 000 dolarů.",
+      "Téma spojuje dostupný 3D tisk kovů s potenciálem pro další americkou garážovou revoluci ve výrobě."
+    ],
+    "tags": [
+      "Hardware",
+      "Metal 3D Printing"
+    ],
+    "region": "US"
+  },
+  {
+    "title": "Rok 2026 v aditivní výrobě: ohlédnutí za rokem a předpovědi pro rok 2027",
+    "summary": "Essentially, 2026 was initially a year of stasis, worry, and uncertainty. Strong gains in desktop 3D printing and a surge in military manufacturing turned into a flood of money, orders,...",
+    "image": "https://3dprint.com/wp-content/uploads/2026/11/Cutout-Product-Images-Side-e1797996394321-1024x905.jpg",
+    "source": "3DPrint.com | Additive Manufacturing Business",
+    "published": "2026-12-28T14:00:49+00:00",
+    "url": "https://3dprint.com/339230/2026-in-additive-manufacturing-a-year-in-review-predictions-for-2027/",
+    "forced_tags": [],
+    "title_en": "2026 In Additive Manufacturing: A Year in Review, & Predictions for 2027",
+    "summary_bullets_en": [
+      "2026 initially began as a year of stasis, worry, and uncertainty in additive manufacturing.",
+      "Strong gains in desktop 3D printing and a surge in military manufacturing led to a flood of money and orders.",
+      "The article reviews 2026 industry developments and offers predictions for 2027."
+    ],
+    "summary_bullets_cs": [
+      "Rok 2026 začal v aditivní výrobě obdobím stagnace, obav a nejistoty.",
+      "Silný růst v oblasti stolního 3D tisku a nárůst vojenské výroby však přinesly příliv financí a zakázek.",
+      "Článek shrnuje vývoj trhu v roce 2026 a přináší předpovědi pro rok 2027."
+    ],
+    "tags": [
+      "Hardware",
+      "Market",
+      "Defense"
+    ],
+    "region": "WORLD"
+  },
+  {
+    "title": "Kontrariánský pohled na zpomalení datových center a proč to prospěje aditivní výrobě",
+    "summary": "I wouldn&#8217;t use the term &#8220;brainwashed&#8221; lightly, but it is nonetheless, in some contexts, apt. Certainly one of those contexts has to do with how Americans tend to view regulation....",
+    "image": "https://3dprint.com/wp-content/uploads/2026/12/Figure-2D-web.png",
+    "source": "3DPrint.com | Additive Manufacturing Business",
+    "published": "2026-12-28T13:30:57+00:00",
+    "url": "https://3dprint.com/338584/a-contrarian-take-on-the-data-center-slowdown-why-it-will-benefit-am/",
+    "forced_tags": [],
+    "title_en": "A Contrarian Take on the Data Center Slowdown & Why It Will Benefit AM",
+    "summary_bullets_en": [
+      "The article offers a contrarian perspective on the data center slowdown.",
+      "The author explains why this slowdown could benefit additive manufacturing (AM).",
+      "The text also touches upon how Americans tend to view regulation."
+    ],
+    "summary_bullets_cs": [
+      "Článek nabízí kontrariánský pohled na zpomalení v oblasti datových center.",
+      "Autor vysvětluje, proč by toto zpomalení mohlo být přínosné pro aditivní výrobu (AM).",
+      "Text se rovněž dotýká toho, jak Američané vnímají regulace."
+    ],
+    "tags": [
+      "Additive Manufacturing",
+      "Market",
+      "Business"
+    ],
+    "region": "US"
+  },
+  {
+    "title": "3DPOD 326: Udržitelné materiály s Ravim Toorem ze společnosti Filamentive",
+    "summary": "Ravi Toor has been working on Filamentive for over 11 years. In that time, he&#8217;s seen mostly bad filament become mostly OK filament. There was the rise of Chinese firms,...",
+    "image": "https://3dprint.com/wp-content/uploads/2021/12/3DPOD-Eecutive-Editor.jpg",
+    "source": "3DPrint.com | Additive Manufacturing Business",
+    "published": "2026-12-28T13:00:50+00:00",
+    "url": "https://3dprint.com/337853/3dpod-326-sustainable-materials-with-ravi-toor-filamentive/",
+    "forced_tags": [],
+    "title_en": "3DPOD 326: Sustainable Materials with Ravi Toor, Filamentive",
+    "summary_bullets_en": [
+      "Ravi Toor has been working on Filamentive for over 11 years.",
+      "He has seen the market evolve from mostly bad filament to mostly OK filament.",
+      "The podcast episode focuses on sustainable materials and the rise of Chinese firms."
+    ],
+    "summary_bullets_cs": [
+      "Ravi Toor působí ve společnosti Filamentive již více než 11 let.",
+      "Za tu dobu sledoval posun od převážně nekvalitních tiskových strun k převážně přijatelným filamentům.",
+      "Epizoda podcastu se zaměřuje na udržitelné materiály a vzestup čínských firem."
+    ],
+    "tags": [
+      "Material",
+      "Filamentive"
+    ],
+    "region": "WORLD"
+  },
+  {
     "title": "Carl Deckard a paradox zakladatele – vzpomínka na velkého inovátora",
     "summary": "He invented SLS, co-founded DTM and left the industry in 1993. The technology moved on without him.",
     "image": "https://substackcdn.com/image/fetch/$s_!hjWv!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff832a741-55e8-4095-bc5c-a336f985d85d_1536x1024.jpeg",
