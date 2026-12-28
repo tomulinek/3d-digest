@@ -1,5 +1,33 @@
 [
   {
+    "title": "Carl Deckard a paradox zakladatele – vzpomínka na velkého inovátora",
+    "summary": "He invented SLS, co-founded DTM and left the industry in 1993. The technology moved on without him.",
+    "image": "https://substackcdn.com/image/fetch/$s_!hjWv!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff832a741-55e8-4095-bc5c-a336f985d85d_1536x1024.jpeg",
+    "source": "The 3D Printing Journal",
+    "published": "2026-12-28T09:01:56+00:00",
+    "url": "https://www.3dprintingjournal.com/p/carl-deckard-and-the-founders-paradox",
+    "forced_tags": [],
+    "title_en": "Carl Deckard and the Founder’s Paradox - remembering a great innovator",
+    "summary_bullets_en": [
+      "Carl Deckard invented selective laser sintering (SLS).",
+      "He co-founded the company DTM.",
+      "He left the industry in 1993.",
+      "The technology moved on without him."
+    ],
+    "summary_bullets_cs": [
+      "Carl Deckard vynalezl technologii selektivního laserového spékání (SLS).",
+      "Spoluzaložil společnost DTM.",
+      "V roce 1993 odvětví opustil.",
+      "Technologie se následně vyvíjela dál bez něj."
+    ],
+    "tags": [
+      "Hardware",
+      "SLS",
+      "DTM"
+    ],
+    "region": "US"
+  },
+  {
     "title": "3D tisk na Silvestra: Jemné 3D rozlišení, lepší novoroční předsevzetí",
     "summary": "It&#8217;s almost a new year, which means we&#8217;ve been busy sharing our thoughts and predictions for 2027. But first, we have to put away the Christmas tree, finish the leftovers,...",
     "image": "https://3dprint.com/wp-content/uploads/2026/12/2027-organizer-1024x768.webp",
@@ -76,6 +104,31 @@
       "Bambu Lab"
     ],
     "region": "WORLD"
+  },
+  {
+    "title": "Přehled roku 3D Printing Industry: květen 2026",
+    "summary": "Rocket Lab completed its 1,000th Rutherford rocket engine at Long Beach, California, 3DPI reported in May. Each Electron launch vehicle uses ten of them, nine on the first stage and a vacuum version on the second. That design gives the production line a repeat order of unusual size for orbital propulsion. Rutherford first reached orbit [&#8230;]",
+    "image": "https://3dprintingindustry.com/app/uploads/2026/05/April-2026-Beehive-Awarded-29.webp",
+    "source": "3D Printing Industry",
+    "published": "2026-12-25T11:30:00+00:00",
+    "url": "https://3dprintingindustry.com/news/3d-printing-industry-review-of-the-year-may-2026-290585/",
+    "forced_tags": [],
+    "title_en": "3D Printing Industry review of the year: May 2026",
+    "summary_bullets_en": [
+      "Rocket Lab completed its 1,000th Rutherford rocket engine in Long Beach, California, as reported in May.",
+      "Each Electron launch vehicle uses ten engines, with nine on the first stage and a vacuum version on the second.",
+      "The design provides the production line with an unusually large repeat order for orbital propulsion."
+    ],
+    "summary_bullets_cs": [
+      "Společnost Rocket Lab dokončila svůj 1 000. raketový motor Rutherford v kalifornském Long Beach, jak bylo oznámeno v květnu.",
+      "Každá nosná raketa Electron využívá deset těchto motorů, devět na prvním stupni a vakuovou verzi na druhém.",
+      "Tato konstrukce zajišťuje výrobní lince neobvykle velkou opakovanou zakázku pro orbitální pohon."
+    ],
+    "tags": [
+      "Aerospace",
+      "Rocket Lab"
+    ],
+    "region": "US"
   },
   {
     "title": "HeyGears na veletrhu Formnext představuje stolní plnobarevnou tiskárnu G1X a model A3D pro zubní laboratoře",
