@@ -1,5 +1,59 @@
 [
   {
+    "title": "OENOFIL: Tisková struna pro 3D tisk, která dává zbytkům z vinařství druhý život",
+    "summary": "In southwestern France, not far from Bordeaux, the French company METAY 3D transforms grape pomace from estates into 3D printing filament. Its OENOFIL brand is produced variety by variety, and estate by estate, through an entirely French supply chain. They&#8230;",
+    "image": "https://www.3dnatives.com/en/wp-content/uploads/sites/2/2026/12/Oenofil_cover.jpg",
+    "source": "3Dnatives",
+    "published": "2026-12-28T16:34:36+00:00",
+    "url": "https://www.3dnatives.com/en/oenofil-the-3d-printing-filament-that-gives-winemaking-leftovers-a-second-life/",
+    "forced_tags": [],
+    "title_en": "OENOFIL: The 3D Printing Filament That Gives Winemaking Leftovers a Second Life",
+    "summary_bullets_en": [
+      "French company METAY 3D, located in southwestern France near Bordeaux, transforms grape pomace from wine estates into 3D printing filament.",
+      "The OENOFIL brand is produced variety by variety and estate by estate.",
+      "The material is manufactured through an entirely French supply chain."
+    ],
+    "summary_bullets_cs": [
+      "Francouzská společnost METAY 3D sídlící v jihozápadní Francii nedaleko Bordeaux přeměňuje hroznové výlisky z vinařství na filament pro 3D tisk.",
+      "Značka OENOFIL se vyrábí jednotlivě podle odrůd i konkrétních vinařských usedlostí.",
+      "Celý výrobní a dodavatelský řetězec tohoto materiálu je kompletně francouzský."
+    ],
+    "tags": [
+      "Material",
+      "METAY 3D",
+      "OENOFIL"
+    ],
+    "region": "FR"
+  },
+  {
+    "title": "Přehled roku 3D Printing Industry: červen 2026",
+    "summary": "Beehive Industries committed US$50 million to buy 30 EOS M4 ONYX metal printers in June, before its Frenzy 8 jet engine had completed qualification. Installation in Colorado and Tennessee was to take place over the following 12 months, bringing Beehive’s EOS fleet to 50 machines. The order put a price on Beehive’s decision to expand [&#8230;]",
+    "image": "https://3dprintingindustry.com/app/uploads/2026/06/Frenzy-Profile-View-2-1.jpg",
+    "source": "3D Printing Industry",
+    "published": "2026-12-28T16:30:00+00:00",
+    "url": "https://3dprintingindustry.com/news/3d-printing-industry-review-of-the-year-june-2026-290791/",
+    "forced_tags": [],
+    "title_en": "3D Printing Industry review of the year: June 2026",
+    "summary_bullets_en": [
+      "Beehive Industries committed US$50 million in June to buy 30 EOS M4 ONYX metal 3D printers.",
+      "The order was placed before its Frenzy 8 jet engine had completed qualification.",
+      "Installation in Colorado and Tennessee was scheduled over the following 12 months.",
+      "The purchase brings Beehive’s total EOS fleet to 50 machines."
+    ],
+    "summary_bullets_cs": [
+      "Společnost Beehive Industries vyčlenila v červnu 50 milionů USD na nákup 30 kovových 3D tiskáren EOS M4 ONYX.",
+      "Objednávka byla zadána ještě před dokončením kvalifikace jejího proudového motoru Frenzy 8.",
+      "Instalace strojů v Coloradu a Tennessee byla naplánována na následujících 12 měsíců.",
+      "Tímto nákupem se celkový počet tiskáren EOS ve flotile společnosti Beehive zvýší na 50 kusů."
+    ],
+    "tags": [
+      "Hardware",
+      "EOS",
+      "Beehive Industries"
+    ],
+    "region": "US"
+  },
+  {
     "title": "Kovová tiskárna za 5 000 dolarů a příští americká garážová revoluce",
     "summary": "My best friend and I have spent the better part of the past ten years praying to whatever manufacturing gods will listen for a metal 3D printer that costs less...",
     "image": "https://3dprint.com/wp-content/uploads/2026/12/ML-fabricating-wind-generator-1024x768.jpg",
