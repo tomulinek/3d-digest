@@ -1,5 +1,117 @@
 [
   {
+    "title": "ASTRO America získala armádní subdodávku na kvalifikaci velkoformátových 3D tištěných dílů pro údržbu vrtulníků",
+    "summary": "The Applied Science and Technology Research Organization of America (ASTRO America), a nonprofit research institute and think tank, has received a subcontract to adapt large-scale metal additive manufacturing (metal AM) for U.S. Army helicopter sustainment. The National Center for Defense Manufacturing and Machining (NCDMM) administers the Indefinite Delivery, Indefinite Quantity (IDIQ) contract behind the award [&#8230;]",
+    "image": "https://3dprintingindustry.com/app/uploads/2026/12/images-23-360x240.jpeg",
+    "source": "3D Printing Industry",
+    "published": "2026-12-29T08:00:11+00:00",
+    "url": "https://3dprintingindustry.com/news/astro-america-wins-army-subcontract-to-qualify-large-scale-3d-printed-parts-for-helicopter-sustainment-290812/",
+    "forced_tags": [],
+    "title_en": "ASTRO America Wins Army Subcontract to Qualify Large-Scale 3D Printed Parts for Helicopter Sustainment",
+    "summary_bullets_en": [
+      "Nonprofit research institute ASTRO America received a subcontract to adapt large-scale metal additive manufacturing.",
+      "The project focuses on qualifying large-scale 3D printed parts for U.S. Army helicopter sustainment.",
+      "The underlying Indefinite Delivery, Indefinite Quantity (IDIQ) contract is administered by the National Center for Defense Manufacturing and Machining (NCDMM)."
+    ],
+    "summary_bullets_cs": [
+      "Neziskový výzkumný institut ASTRO America získal subdodávku na adaptaci velkoformátové kovové aditivní výroby.",
+      "Cílem projektu je podpora a údržba vrtulníků americké armády (U.S. Army).",
+      "Zakázku typu IDIQ (Indefinite Delivery, Indefinite Quantity) spravuje organizace NCDMM (National Center for Defense Manufacturing and Machining)."
+    ],
+    "tags": [
+      "Services",
+      "Metal AM",
+      "Defense",
+      "Aerospace",
+      "ASTRO America",
+      "NCDMM"
+    ],
+    "region": "US"
+  },
+  {
+    "title": "Obranný projekt EU zkrátil dobu oprav dílů o 64 % pomocí robotického 3D tisku kovů",
+    "summary": "The European Union-funded DISCMAM project has validated metal additive manufacturing (AM) systems intended for repairing equipment and producing spare parts during defense field operations. In one repair demonstration, the consortium reported cutting overall repair time by approximately 64% compared with a conventional manual workflow. By moving production and quality checks closer to where parts are [&#8230;]",
+    "image": "https://3dprintingindustry.com/app/uploads/2026/12/DISCMAM-Project-Final-Meeting-2048x1536-1-360x240.jpg",
+    "source": "3D Printing Industry",
+    "published": "2026-12-29T07:42:29+00:00",
+    "url": "https://3dprintingindustry.com/news/eu-defense-project-cuts-part-repair-time-by-64-with-robotic-metal-3d-printing-290814/",
+    "forced_tags": [],
+    "title_en": "EU Defense Project Cuts Part Repair Time by 64% With Robotic Metal 3D Printing",
+    "summary_bullets_en": [
+      "The EU-funded DISCMAM project validated metal additive manufacturing systems for defense field operations.",
+      "The systems are designed for repairing equipment and producing spare parts closer to where they are needed.",
+      "In a repair demonstration, the consortium cut overall repair time by approximately 64% compared to a conventional manual workflow."
+    ],
+    "summary_bullets_cs": [
+      "Projekt DISCMAM financovaný EU ověřil systémy aditivní výroby kovů pro polní obranné operace.",
+      "Systémy jsou určeny k opravám vybavení a výrobě náhradních dílů přímo v místě potřeby.",
+      "Při ukázkové opravě konsorcium zkrátilo celkový čas opravy přibližně o 64 % oproti běžnému ručnímu postupu."
+    ],
+    "tags": [
+      "Hardware",
+      "Metal 3D Printing",
+      "Defense",
+      "DISCMAM"
+    ],
+    "region": "EUROPE"
+  },
+  {
+    "title": "Americké letectvo testuje 3D tištěný bunkr na ochranu vojáků během spánku",
+    "summary": "The Air Force Civil Engineer Center (AFCEC) has set off a large, controlled explosion a few feet from a 3D printed concrete shelter at Tyndall Air Force Base, Florida, to simulate an enemy attack. The structure, called Blast Resistant Integrated Sleeping Quarters (BRISQ), showed little cracking or spalling, according to Lt. Col. Brian Vickers of [&#8230;]",
+    "image": "https://3dprintingindustry.com/app/uploads/2026/12/604x340_q95-1-360x240.jpg",
+    "source": "3D Printing Industry",
+    "published": "2026-12-29T07:17:59+00:00",
+    "url": "https://3dprintingindustry.com/news/us-air-force-tests-3d-printed-bunker-to-protect-troops-while-they-sleep-290819/",
+    "forced_tags": [],
+    "title_en": "US Air Force Tests 3D Printed Bunker to Protect Troops While They Sleep",
+    "summary_bullets_en": [
+      "The Air Force Civil Engineer Center (AFCEC) conducted a large, controlled explosion near a 3D printed concrete shelter.",
+      "The test took place at Tyndall Air Force Base in Florida to simulate an enemy attack.",
+      "The structure, named Blast Resistant Integrated Sleeping Quarters (BRISQ), showed minimal cracking or spalling."
+    ],
+    "summary_bullets_cs": [
+      "Středisko AFCEC provedlo velký řízený výbuch v blízkosti 3D tištěného betonového krytu.",
+      "Test se uskutečnil na letecké základně Tyndall na Floridě s cílem simulovat nepřátelský útok.",
+      "Konstrukce s názvem Blast Resistant Integrated Sleeping Quarters (BRISQ) vykázala jen malé praskání nebo odlupování."
+    ],
+    "tags": [
+      "Construction",
+      "Defense",
+      "Material",
+      "US Air Force",
+      "AFCEC"
+    ],
+    "region": "US"
+  },
+  {
+    "title": "3D tištěné čelistní implantáty v laboratorních testech často překonávají standardní náhrady, přínos pro pacienty však zůstává neprokázaný",
+    "summary": "Titanium jaw and facial implants 3D printed for individual patients often fit better and perform better mechanically than standard devices, according to a systematic review of preclinical research by The University of Hong Kong published in 3D Printing in Medicine. The tests behind those findings, however, have not been shown to reliably predict how patients [&#8230;]",
+    "image": "https://3dprintingindustry.com/app/uploads/2020/10/3d-systems-jaw-material-mockup-sls-and-titanium-300ppi-scaled.jpg",
+    "source": "3D Printing Industry",
+    "published": "2026-12-29T07:09:55+00:00",
+    "url": "https://3dprintingindustry.com/news/3d-printed-jaw-implants-often-outperform-standard-devices-in-lab-tests-but-patient-benefit-remains-unproven-290824/",
+    "forced_tags": [],
+    "title_en": "3D Printed Jaw Implants Often Outperform Standard Devices in Lab Tests, but Patient Benefit Remains Unproven",
+    "summary_bullets_en": [
+      "A systematic review of preclinical research by The University of Hong Kong examined custom 3D printed titanium jaw and facial implants.",
+      "Published in 3D Printing in Medicine, the study found that these implants often fit better and perform better mechanically than standard devices.",
+      "However, the preclinical tests behind these findings have not been shown to reliably predict actual patient outcomes."
+    ],
+    "summary_bullets_cs": [
+      "Systematický přehled preklinického výzkumu z The University of Hong Kong se zaměřil na titanové čelistní a obličejové implantáty tištěné na míru pacientům.",
+      "Studie publikovaná v časopise 3D Printing in Medicine ukazuje, že tyto 3D tištěné implantáty často lépe sedí a mají lepší mechanické vlastnosti než standardní zařízení.",
+      "Dosavadní laboratorní testy však podle závěrů spolehlivě nepředpovídají skutečný klinický přínos pro pacienty."
+    ],
+    "tags": [
+      "Material",
+      "Medical",
+      "Healthcare",
+      "Titanium",
+      "The University of Hong Kong"
+    ],
+    "region": "HK"
+  },
+  {
     "title": "Nejlepší STL soubory roku 2026",
     "summary": "Ending the year comes with its rituals. At 3Dnatives, one of ours is reviewing our favorite 3D printable STL files. Our 2026 selection includes games, decor and small everyday solutions. Some designs are simple. Others require a little patience and&#8230;",
     "image": "https://www.3dnatives.com/en/wp-content/uploads/sites/2/2026/12/2026-3D-Files-cover-1.jpg",
