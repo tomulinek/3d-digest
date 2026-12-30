@@ -1,5 +1,250 @@
 [
   {
+    "title": "AIRION upravil systém pro úlevu pilotů U-2 za dva týdny pomocí 3D tisku",
+    "summary": "AIRION has used 3D printing to adapt an in-flight bladder relief system for U-2 pilots, returning a revised version to Beale Air Force Base, California, about two weeks after an initial two-day evaluation. Female pilots at the base are now assessing the equipment. The Advanced Inflight Relief Urination System (AIRUS) is being tailored to the [&#8230;]",
+    "image": "https://3dprintingindustry.com/app/uploads/2026/12/260715-F-IE966-1525-360x240.jpg",
+    "source": "3D Printing Industry",
+    "published": "2026-12-30T16:27:06+00:00",
+    "url": "https://3dprintingindustry.com/news/airion-reworks-u-2-pilot-relief-system-in-two-weeks-with-3d-printing-290772/",
+    "forced_tags": [],
+    "title_en": "AIRION Reworks U-2 Pilot Relief System in Two Weeks with 3D Printing",
+    "summary_bullets_en": [
+      "AIRION used 3D printing to adapt the Advanced Inflight Relief Urination System (AIRUS) for U-2 pilots.",
+      "A revised version was returned to Beale Air Force Base, California, about two weeks after an initial two-day evaluation.",
+      "Female pilots at the base are currently assessing the equipment."
+    ],
+    "summary_bullets_cs": [
+      "Společnost AIRION využila 3D tisk k úpravě palubního systému pro úlevu močového měchýře (AIRUS) pro piloty letounů U-2.",
+      "Upravená verze se vrátila na leteckou základnu Beale v Kalifornii přibližně dva týdny po úvodním dvoudenním testování.",
+      "Zařízení nyní na základně posuzují pilotky."
+    ],
+    "tags": [
+      "Aerospace",
+      "Defense",
+      "AIRION",
+      "AIRUS"
+    ],
+    "region": "US"
+  },
+  {
+    "title": "3D tištěné lapače mlhy zachytí sedmkrát více vody než plochý design",
+    "summary": "Researchers at Jeonbuk National University in South Korea have developed a 3D printing method that gives one object both water-repelling and water-attracting regions without a physical mask. Spherical and cylindrical fog harvesters made this way collected roughly seven times more water than a comparable flat design, with the sphere reaching 3,158 mg/cm² in simulated fog. [&#8230;]",
+    "image": "https://3dprintingindustry.com/app/uploads/2026/12/Jeonbuk-National-University-Infographics-360x240.jpg",
+    "source": "3D Printing Industry",
+    "published": "2026-12-30T16:21:29+00:00",
+    "url": "https://3dprintingindustry.com/news/3d-printed-fog-harvesters-collect-seven-times-more-water-than-flat-design-290800/",
+    "forced_tags": [],
+    "title_en": "3D Printed Fog Harvesters Collect Seven Times More Water Than Flat Design",
+    "summary_bullets_en": [
+      "Researchers at Jeonbuk National University in South Korea developed a new 3D printing method.",
+      "The method creates both water-repelling and water-attracting regions on a single object without a physical mask.",
+      "Spherical and cylindrical fog harvesters made this way collected about seven times more water than a comparable flat design.",
+      "The spherical harvester reached 3,158 mg/cm² in simulated fog."
+    ],
+    "summary_bullets_cs": [
+      "Výzkumníci z Jeonbuk National University v Jižní Koreji vyvinuli novou metodu 3D tisku.",
+      "Metoda vytváří na jednom objektu vodoodpudivé i vodu přitahující oblasti bez použití fyzické masky.",
+      "Kulové a válcové lapače mlhy vyrobené tímto způsobem zachytily zhruba sedmkrát více vody než srovnatelný plochý design.",
+      "Kulový lapač dosáhl v simulované mlze hodnoty 3 158 mg/cm²."
+    ],
+    "tags": [
+      "Research",
+      "Material",
+      "Jeonbuk National University"
+    ],
+    "region": "KR"
+  },
+  {
+    "title": "ICON dokončil čtyři 3D tištěné domy ze své soutěže o bydlení za 99 000 dolarů",
+    "summary": "Construction technology company ICON has built and furnished four 3D printed homes at Community First! Village in Austin, Texas, turning two winning entries from its Initiative 99 architecture competition into finished housing. Contestants had to design homes that could be built for $99,000 or less. The company announced the milestone on X on December 21, [&#8230;]",
+    "image": "https://3dprintingindustry.com/app/uploads/2026/12/6a1d6070a900a8cad1c91219_6a1d606d75309c6c8da445be_i99-01-360x240.jpg",
+    "source": "3D Printing Industry",
+    "published": "2026-12-30T16:05:23+00:00",
+    "url": "https://3dprintingindustry.com/news/icon-completes-four-3d-printed-homes-from-its-99000-housing-competition-290797/",
+    "forced_tags": [],
+    "title_en": "ICON Completes Four 3D Printed Homes From Its $99,000 Housing Competition",
+    "summary_bullets_en": [
+      "Construction technology company ICON built and furnished four 3D printed homes at Community First! Village in Austin, Texas.",
+      "The homes turn two winning entries from its Initiative 99 architecture competition into finished housing.",
+      "Contestants were required to design homes that could be built for $99,000 or less.",
+      "The company announced the milestone on X on December 21."
+    ],
+    "summary_bullets_cs": [
+      "Společnost ICON zabývající se stavebními technologiemi postavila a vybavila čtyři 3D tištěné domy v komunitě Community First! Village v texaském Austinu.",
+      "Domy vznikly podle dvou vítězných návrhů z architektonické soutěže Initiative 99.",
+      "Účastníci soutěže měli za úkol navrhnout domy, jejichž výstavba by stála 99 000 dolarů nebo méně.",
+      "Společnost tento milník oznámila na síti X dne 21. prosince."
+    ],
+    "tags": [
+      "Services",
+      "Construction",
+      "ICON"
+    ],
+    "region": "US"
+  },
+  {
+    "title": "Firestorm Labs 3D vytiskl a zalétal dva neznámé drony na letecké základně Edwards",
+    "summary": "Drone manufacturer Firestorm Labs has 3D printed, assembled and flown two aircraft it had never built before, using design files supplied without notice by the U.S. Air Force. The company produced the fixed-wing drone and quadcopter with xCell, its deployable manufacturing system, during a one-week event at Edwards Air Force Base in California. Both aircraft [&#8230;]",
+    "image": "https://3dprintingindustry.com/app/uploads/2026/12/1798018756260-360x240.jpeg",
+    "source": "3D Printing Industry",
+    "published": "2026-12-30T15:56:54+00:00",
+    "url": "https://3dprintingindustry.com/news/firestorm-labs-3d-prints-and-flies-two-unfamiliar-drones-at-edwards-air-force-base-290804/",
+    "forced_tags": [],
+    "title_en": "Firestorm Labs 3D Prints and Flies Two Unfamiliar Drones at Edwards Air Force Base",
+    "summary_bullets_en": [
+      "Firestorm Labs 3D printed, assembled, and flew two drones it had never built before.",
+      "The U.S. Air Force supplied the design files for the aircraft without prior notice.",
+      "The company produced both a fixed-wing drone and a quadcopter using its deployable xCell manufacturing system.",
+      "The production took place during a one-week event at Edwards Air Force Base in California."
+    ],
+    "summary_bullets_cs": [
+      "Společnost Firestorm Labs 3D vytiskla, sestavila a zalétala dva drony, které nikdy předtím nevyráběla.",
+      "Výroba proběhla na základě konstrukčních souborů dodaných bez předchozího upozornění americkým letectvem.",
+      "Firma vyrobila letoun s pevnými křídly a kvadrokoptéru pomocí svého nasaditelného výrobního systému xCell.",
+      "Celý proces se uskutečnil během týdenní akce na letecké základně Edwards v Kalifornii."
+    ],
+    "tags": [
+      "Hardware",
+      "Defense",
+      "Aerospace",
+      "Firestorm Labs"
+    ],
+    "region": "US"
+  },
+  {
+    "title": "Přehled roku podle 3D Printing Industry: září 2026",
+    "summary": "In September 2026, Japanese electronics group TDK agreed to buy metal 3D printing company Fabric8Labs for up to $400 million in cash. TDK’s venture arm had backed the San Diego company at the seed stage. The attraction for TDK was a way of making copper components that could help cool increasingly powerful computers in data [&#8230;]",
+    "image": "https://3dprintingindustry.com/app/uploads/2026/11/maxresdefault-360x240.jpg",
+    "source": "3D Printing Industry",
+    "published": "2026-12-30T15:28:11+00:00",
+    "url": "https://3dprintingindustry.com/news/3d-printing-industry-review-of-the-year-september-2026-290908/",
+    "forced_tags": [],
+    "title_en": "3D Printing Industry review of the year: September 2026",
+    "summary_bullets_en": [
+      "In September 2026, Japanese electronics group TDK agreed to acquire metal 3D printing company Fabric8Labs for up to $400 million in cash.",
+      "TDK’s venture arm had previously backed the San Diego-based company at the seed stage.",
+      "TDK was attracted by a method for making copper components that could help cool increasingly powerful computers."
+    ],
+    "summary_bullets_cs": [
+      "Japonská elektronická skupina TDK se v září 2026 dohodla na koupi společnosti Fabric8Labs, která se zabývá kovovým 3D tiskem, za až 400 milionů dolarů v hotovosti.",
+      "Riziková odnož TDK tuto společnost ze San Diega podpořila již v počáteční fázi.",
+      "Hlavním lákadlem pro TDK byla technologie výroby měděných součástek, které mohou pomoci chladit stále výkonnější počítače."
+    ],
+    "tags": [
+      "Hardware",
+      "Material",
+      "TDK",
+      "Fabric8Labs"
+    ],
+    "region": "WORLD"
+  },
+  {
+    "title": "Aditivní výroba a cirkulární ekonomika: Dlouhá cesta před námi",
+    "summary": "I think the most interesting economic story of this era involves how the expansion of virtual reality keeps hitting its head against a variety of physical ceilings. We&#8217;d digitized reality...",
+    "image": "https://3dprint.com/wp-content/uploads/2026/12/Greyhound-M2P-System.png",
+    "source": "3DPrint.com | Additive Manufacturing Business",
+    "published": "2026-12-30T14:00:30+00:00",
+    "url": "https://3dprint.com/338879/am-circular-economics-the-long-road-ahead/",
+    "forced_tags": [],
+    "title_en": "AM & Circular Economics: The Long Road Ahead",
+    "summary_bullets_en": [
+      "The article examines the relationship between additive manufacturing and circular economics.",
+      "It highlights the economic tension between the expansion of virtual reality and physical ceilings.",
+      "It notes that despite the digitization of reality, physical limitations remain a challenge ahead."
+    ],
+    "summary_bullets_cs": [
+      "Článek se zabývá vztahem mezi aditivní výrobou a cirkulární ekonomikou.",
+      "Poukazuje na ekonomické napětí mezi rozšiřováním virtuální reality a fyzickými limity.",
+      "Uvádí, že ačkoliv byla realita digitalizována, fyzická omezení představují na další cestě výzvu."
+    ],
+    "tags": [
+      "Additive Manufacturing",
+      "Circular Economics"
+    ],
+    "region": "WORLD"
+  },
+  {
+    "title": "Přehled novinek ze světa 3D tisku, 30. prosince 2026: odstraňování pryskyřice, díly plynových turbín a další",
+    "summary": "We&#8217;re starting with post-processing in today&#8217;s 3D Printing News Briefs, with a new patent for PostProcess Technologies. Then it&#8217;s on to ARIA funding for Instruct3D. Two Velo3D Sapphire XC printers...",
+    "image": "https://3dprint.com/wp-content/uploads/2026/12/PLM-403-SUB.jpg",
+    "source": "3DPrint.com | Additive Manufacturing Business",
+    "published": "2026-12-30T13:30:36+00:00",
+    "url": "https://3dprint.com/339528/3d-printing-news-briefs-12-30-2026/",
+    "forced_tags": [],
+    "title_en": "3D Printing News Briefs, December 30, 2026: Resin Removal, Gas Turbine Parts, & More",
+    "summary_bullets_en": [
+      "PostProcess Technologies received a new patent focused on post-processing and resin removal.",
+      "Instruct3D secured funding from ARIA.",
+      "The news briefs also cover two Velo3D Sapphire XC printers and gas turbine parts."
+    ],
+    "summary_bullets_cs": [
+      "Společnost PostProcess Technologies získala nový patent v oblasti dokončovacích prací a odstraňování pryskyřice.",
+      "Společnost Instruct3D obdržela financování od agentury ARIA.",
+      "Přehled zmiňuje také dvě 3D tiskárny Velo3D Sapphire XC a díly pro plynové turbíny."
+    ],
+    "tags": [
+      "Hardware",
+      "PostProcess Technologies",
+      "Instruct3D",
+      "Velo3D"
+    ],
+    "region": "WORLD"
+  },
+  {
+    "title": "Proboha, prosím, založte si tiskovou farmu",
+    "summary": "Please, please just start a print farm. Just pretty please? It won&#8217;t be expensive; all you have to do is buy 10 Prusa CORE One Ls or 10 Bambu P2S...",
+    "image": "https://3dprint.com/wp-content/uploads/2026/12/2-print-farm-rows-printers-1024x683.webp",
+    "source": "3DPrint.com | Additive Manufacturing Business",
+    "published": "2026-12-30T13:00:44+00:00",
+    "url": "https://3dprint.com/339518/for-the-love-of-god-please-start-a-print-farm/",
+    "forced_tags": [],
+    "title_en": "For the Love of God Please Start a Print Farm",
+    "summary_bullets_en": [
+      "The author urges readers to start a print farm.",
+      "Starting a farm is presented as inexpensive.",
+      "The suggested setup involves buying 10 Prusa CORE One L or 10 Bambu P2S printers."
+    ],
+    "summary_bullets_cs": [
+      "Autor naléhavě vyzývá čtenáře k založení tiskové farmy.",
+      "Založení farmy je v textu prezentováno jako finančně nenáročné.",
+      "Navrhované řešení spočívá v nákupu 10 tiskáren Prusa CORE One L nebo 10 Bambu P2S."
+    ],
+    "tags": [
+      "Hardware",
+      "Prusa",
+      "Bambu Lab"
+    ],
+    "region": "WORLD"
+  },
+  {
+    "title": "Přehled roku 3D Printing Industry: srpen 2026",
+    "summary": "On 19 August 2026, 3D Printing Industry reported that Hadrian had raised $1.37 billion in Series D equity at a valuation of $7.87 billion. Earlier in the month, Hadrian Automation had appeared alongside 24 other teams selected for a $10.5 million programme to qualify suppliers of metal 3D printed parts. Investors were prepared to finance [&#8230;]",
+    "image": "https://3dprintingindustry.com/app/uploads/2026/08/1786736372523.jpeg",
+    "source": "3D Printing Industry",
+    "published": "2026-12-30T11:30:00+00:00",
+    "url": "https://3dprintingindustry.com/news/3d-printing-industry-review-of-the-year-august-2026-290795/",
+    "forced_tags": [],
+    "title_en": "3D Printing Industry review of the year: August 2026",
+    "summary_bullets_en": [
+      "3D Printing Industry presents a review of additive manufacturing events for August 2026.",
+      "Hadrian raised $1.37 billion in Series D equity at a valuation of $7.87 billion.",
+      "Hadrian Automation was selected alongside 24 other teams for a $10.5 million programme to qualify suppliers of metal 3D printed parts."
+    ],
+    "summary_bullets_cs": [
+      "3D Printing Industry přináší přehled událostí v oboru aditivní výroby za srpen 2026.",
+      "Společnost Hadrian získala 1,37 miliardy dolarů v investičním kole série D při ocenění 7,87 miliardy dolarů.",
+      "Hadrian Automation byla vybrána mezi 25 týmů do programu v hodnotě 10,5 milionu dolarů na kvalifikaci dodavatelů kovových 3D tištěných dílů."
+    ],
+    "tags": [
+      "Services",
+      "Hadrian",
+      "Hadrian Automation",
+      "Metal 3D Printing",
+      "Investment"
+    ],
+    "region": "US"
+  },
+  {
     "title": "Genera podala ve Vídni návrh na bankrot, pohledávky věřitelů jsou splatné do 4. února",
     "summary": "Genera, an Austrian manufacturer of resin 3D printers, has entered bankruptcy proceedings after filing the application itself. The Vienna Commercial Court opened the case against GENERA PRINTER GmbH on December 21, 2026, according to a notice from creditor association KSV1870. The company developed digital light processing (DLP) equipment, which uses projected light to cure resin [&#8230;]",
     "image": "https://3dprintingindustry.com/app/uploads/2026/12/images-26-360x240.jpeg",
