@@ -1,5 +1,222 @@
 [
   {
+    "title": "Genera podala ve Vídni návrh na bankrot, pohledávky věřitelů jsou splatné do 4. února",
+    "summary": "Genera, an Austrian manufacturer of resin 3D printers, has entered bankruptcy proceedings after filing the application itself. The Vienna Commercial Court opened the case against GENERA PRINTER GmbH on December 21, 2026, according to a notice from creditor association KSV1870. The company developed digital light processing (DLP) equipment, which uses projected light to cure resin [&#8230;]",
+    "image": "https://3dprintingindustry.com/app/uploads/2026/12/images-26-360x240.jpeg",
+    "source": "3D Printing Industry",
+    "published": "2026-12-30T09:59:41+00:00",
+    "url": "https://3dprintingindustry.com/news/genera-files-for-bankruptcy-in-vienna-creditor-claims-due-february-4-290858/",
+    "forced_tags": [],
+    "title_en": "Genera Files for Bankruptcy in Vienna, Creditor Claims Due February 4",
+    "summary_bullets_en": [
+      "Austrian resin 3D printer manufacturer Genera has entered bankruptcy proceedings after filing the application itself.",
+      "The Vienna Commercial Court opened the case against GENERA PRINTER GmbH on December 21, 2026, according to creditor association KSV1870.",
+      "The company developed digital light processing (DLP) equipment that uses projected light to cure resin."
+    ],
+    "summary_bullets_cs": [
+      "Rakouský výrobce pryskyřičných 3D tiskáren Genera vstoupil na vlastní návrh do insolvenčního řízení.",
+      "Vídeňský obchodní soud zahájil řízení proti společnosti GENERA PRINTER GmbH 21. prosince 2026 podle oznámení sdružení věřitelů KSV1870.",
+      "Společnost vyvíjela zařízení s technologií DLP, která k vytvrzování pryskyřice využívá promítané světlo."
+    ],
+    "tags": [
+      "Hardware",
+      "Genera"
+    ],
+    "region": "AT"
+  },
+  {
+    "title": "Ruhrská univerzita snižuje spotřebu energie při 3D tisku oceli až o 60 %",
+    "summary": "Researchers at Germany’s Ruhr University Bochum have reported energy savings of up to 60% and raw material savings of up to 70% compared with conventional manufacturing by modifying steel alloys and optimizing additive manufacturing processes for the production of knives and surgical instruments. The results of the Resource Efficient Additive Manufacturing of Martensitic Cr-Steels (REACT) [&#8230;]",
+    "image": "https://3dprintingindustry.com/app/uploads/2026/12/3D-printed-steel-knife-blades-Photo-via-Ruhr-University-Bochum-360x240.jpg",
+    "source": "3D Printing Industry",
+    "published": "2026-12-30T09:39:38+00:00",
+    "url": "https://3dprintingindustry.com/news/ruhr-university-cuts-energy-use-in-steel-3d-printing-by-up-to-60-290859/",
+    "forced_tags": [],
+    "title_en": "Ruhr University cuts energy use in steel 3D printing by up to 60%",
+    "summary_bullets_en": [
+      "Researchers at Germany's Ruhr University Bochum achieved up to 60% energy savings in steel 3D printing.",
+      "Raw material consumption was reduced by up to 70% compared with conventional manufacturing.",
+      "The savings resulted from modifying steel alloys and optimizing additive manufacturing processes for knives and surgical instruments."
+    ],
+    "summary_bullets_cs": [
+      "Vědci z německé Ruhr University Bochum dosáhli při 3D tisku oceli úspory energie až o 60 %.",
+      "Oproti konvenční výrobě se podařilo snížit také spotřebu surovin až o 70 %.",
+      "Úspor bylo dosaženo úpravou slitin oceli a optimalizací procesů aditivní výroby pro nože a chirurgické nástroje."
+    ],
+    "tags": [
+      "Material",
+      "Ruhr University Bochum"
+    ],
+    "region": "DE"
+  },
+  {
+    "title": "ThinkMetal získal 723 000 dolarů na rozvoj kovového 3D tisku",
+    "summary": "Indian metal additive manufacturing company ThinkMetal has secured INR 67 million (US$723,000) in financing from India’s Technology Development Board (TDB), part of the Department of Science and Technology (DST), to advance its proprietary metal 3D printing technology toward commercial deployment. Announced on December 8, the agreement covers approximately half of the INR 134.1 million (US$1.45 [&#8230;]",
+    "image": "https://3dprintingindustry.com/app/uploads/2026/12/ThinkMetal-360x240.jpg",
+    "source": "3D Printing Industry",
+    "published": "2026-12-30T09:35:48+00:00",
+    "url": "https://3dprintingindustry.com/news/thinkmetal-secures-723000-to-advance-metal-3d-printing-290865/",
+    "forced_tags": [],
+    "title_en": "ThinkMetal secures $723,000 to advance metal 3D printing",
+    "summary_bullets_en": [
+      "Indian metal additive manufacturing company ThinkMetal secured INR 67 million (US$723,000) in financing.",
+      "The funding was provided by India’s Technology Development Board (TDB), part of the Department of Science and Technology (DST).",
+      "The financing will advance ThinkMetal's proprietary metal 3D printing technology toward commercial deployment.",
+      "Announced on December 8, the agreement covers approximately half of the INR 134.1 million total."
+    ],
+    "summary_bullets_cs": [
+      "Indická společnost ThinkMetal zabývající se aditivní výrobou kovů získala financování ve výši 67 milionů INR (723 000 USD).",
+      "Prostředky poskytla indická Rada pro technologický rozvoj (TDB), která spadá pod tamní ministerstvo vědy a technologií (DST).",
+      "Financování má posunout vlastní technologii kovového 3D tisku firmy směrem ke komerčnímu nasazení.",
+      "Dohoda oznámená 8. prosince pokrývá přibližně polovinu z celkové částky 134,1 milionu INR."
+    ],
+    "tags": [
+      "Metal 3D Printing",
+      "Additive Manufacturing",
+      "ThinkMetal",
+      "Funding"
+    ],
+    "region": "IN"
+  },
+  {
+    "title": "Model z Penn State předpovídá selhání kovových 3D tištěných dílů",
+    "summary": "Researchers at Pennsylvania State University (Penn State) have developed a computational model that predicts how internal defects affect the structural performance of complex metal 3D printed components. Validated using Ti-6Al-4V titanium alloy brackets, the model correctly predicted fracture locations in 16 of 17 experimentally tested samples. The research found that internal pores can have a [&#8230;]",
+    "image": "https://3dprintingindustry.com/app/uploads/2026/12/3D-printed-brackets-360x240.jpg",
+    "source": "3D Printing Industry",
+    "published": "2026-12-30T09:33:09+00:00",
+    "url": "https://3dprintingindustry.com/news/penn-state-model-predicts-metal-3d-printed-part-failure-290871/",
+    "forced_tags": [],
+    "title_en": "Penn State model predicts metal 3D printed part failure",
+    "summary_bullets_en": [
+      "Researchers at Pennsylvania State University developed a computational model to predict how internal defects affect the structural performance of complex metal 3D printed parts.",
+      "The model was validated using Ti-6Al-4V titanium alloy brackets.",
+      "It accurately predicted fracture locations in 16 out of 17 experimentally tested samples."
+    ],
+    "summary_bullets_cs": [
+      "Výzkumníci z Pennsylvania State University vyvinuli výpočetní model, který předpovídá vliv vnitřních vad na konstrukční vlastnosti složitých kovových 3D tištěných dílů.",
+      "Model byl ověřen na držácích z titanové slitiny Ti-6Al-4V.",
+      "V experimentálních testech správně předpověděl místa lomu u 16 ze 17 zkoumaných vzorků."
+    ],
+    "tags": [
+      "Software",
+      "Material",
+      "Penn State"
+    ],
+    "region": "US"
+  },
+  {
+    "title": "WashU bude zkoumat fyziku kovového 3D tisku na palubě ISS",
+    "summary": "Researchers at Washington University in St. Louis (WashU) have received approximately $800,000 from the National Science Foundation (NSF), according to the university, to investigate particle melting and mixing aboard the International Space Station (ISS). The findings could help address incomplete powder melting during directed energy deposition (DED), a source of defects in metal 3D printed [&#8230;]",
+    "image": "https://3dprintingindustry.com/app/uploads/2026/12/WashUISS-360x240.jpeg",
+    "source": "3D Printing Industry",
+    "published": "2026-12-30T09:22:45+00:00",
+    "url": "https://3dprintingindustry.com/news/washu-to-study-metal-3d-printing-physics-aboard-iss-290875/",
+    "forced_tags": [],
+    "title_en": "WashU to study metal 3D printing physics aboard ISS",
+    "summary_bullets_en": [
+      "Researchers at Washington University in St. Louis (WashU) received approximately $800,000 from the National Science Foundation (NSF).",
+      "The study will investigate particle melting and mixing aboard the International Space Station (ISS).",
+      "The findings could help address incomplete powder melting during directed energy deposition (DED), which causes defects in metal 3D prints."
+    ],
+    "summary_bullets_cs": [
+      "Vědci z Washington University v St. Louis (WashU) získali od National Science Foundation (NSF) grant ve výši přibližně 800 000 dolarů.",
+      "Projekt se zaměří na zkoumání tavení a míchání částic na palubě Mezinárodní vesmírné stanice (ISS).",
+      "Poznatky mají pomoci omezit neúplné tavení prášku při metodě DED, které bývá příčinou vad kovových výtisků."
+    ],
+    "tags": [
+      "Research",
+      "Metal",
+      "DED",
+      "WashU",
+      "NSF"
+    ],
+    "region": "US"
+  },
+  {
+    "title": "Mitsubishi Materials a Nippon Sanso ověří pracovní postup od binder jettingu po slinování",
+    "summary": "Japanese metals manufacturer Mitsubishi Materials and industrial gas supplier Nippon Sanso Corporation have signed an agreement to jointly validate an integrated metal binder jetting (BJT) manufacturing process, from 3D printing through sintering, to establish a new business. The collaboration will involve developing and evaluating prototype components, identifying customer requirements, and examining potential business models for [&#8230;]",
+    "image": "https://3dprintingindustry.com/app/uploads/2026/12/Mitsubishi-NipponSanso-360x240.jpg",
+    "source": "3D Printing Industry",
+    "published": "2026-12-30T09:17:17+00:00",
+    "url": "https://3dprintingindustry.com/news/mitsubishi-materials-and-nippon-sanso-to-validate-binder-jetting-through-sintering-workflow-290878/",
+    "forced_tags": [],
+    "title_en": "Mitsubishi Materials and Nippon Sanso to validate binder jetting through sintering workflow",
+    "summary_bullets_en": [
+      "Mitsubishi Materials and Nippon Sanso Corporation signed an agreement to jointly validate an integrated metal binder jetting (BJT) process.",
+      "The validation covers the entire manufacturing workflow from 3D printing through sintering.",
+      "The goal of the collaboration is to establish a new business by developing and evaluating prototype components.",
+      "Both companies will also identify customer requirements and examine potential business models."
+    ],
+    "summary_bullets_cs": [
+      "Společnosti Mitsubishi Materials a Nippon Sanso Corporation podepsaly dohodu o společném ověření integrovaného procesu kovového binder jettingu (BJT).",
+      "Ověření zahrnuje celý výrobní postup od 3D tisku až po slinování.",
+      "Cílem spolupráce je vybudovat nový byznys prostřednictvím vývoje a hodnocení prototypových dílů.",
+      "Obě firmy budou rovněž zjišťovat požadavky zákazníků a zkoumat možné obchodní modely."
+    ],
+    "tags": [
+      "Material",
+      "Services",
+      "Mitsubishi Materials",
+      "Nippon Sanso"
+    ],
+    "region": "JP"
+  },
+  {
+    "title": "LEAP tiskne tahovou komoru raketového motoru Serrano na tiskárně Nikon SLM Solutions",
+    "summary": "Colorado-based dual-use logistics company ⁠LEAP has partnered with German metal 3D printer manufacturer ⁠Nikon SLM Solutions to produce the thrust chamber of its Serrano rocket engine as a single component using the NXG 600E. According to the announcement, a single NXG 600E can meet the engine production requirements of 100 Bighorn launch vehicles annually. LEAP [&#8230;]",
+    "image": "https://3dprintingindustry.com/app/uploads/2026/12/pr-leap-space-360x240.jpg",
+    "source": "3D Printing Industry",
+    "published": "2026-12-30T09:07:07+00:00",
+    "url": "https://3dprintingindustry.com/news/leap-3d-prints-serrano-rocket-engine-thrust-chamber-with-nikon-slm-solutions-290881/",
+    "forced_tags": [],
+    "title_en": "LEAP 3D prints Serrano rocket engine thrust chamber with Nikon SLM Solutions",
+    "summary_bullets_en": [
+      "Colorado-based company LEAP partnered with German metal 3D printer manufacturer Nikon SLM Solutions.",
+      "They produced the thrust chamber of the Serrano rocket engine as a single component.",
+      "The component was manufactured using the NXG 600E metal 3D printer.",
+      "A single NXG 600E can meet the annual engine production requirements for 100 Bighorn launch vehicles."
+    ],
+    "summary_bullets_cs": [
+      "Společnost LEAP z Colorada navázala partnerství s německým výrobcem kovových 3D tiskáren Nikon SLM Solutions.",
+      "Společně vyrobily tahovou komoru raketového motoru Serrano jako jediný díl.",
+      "K výrobě byla použita kovová 3D tiskárna NXG 600E.",
+      "Jediný stroj NXG 600E dokáže pokrýt roční potřebu výroby motorů pro 100 nosných raket Bighorn."
+    ],
+    "tags": [
+      "Hardware",
+      "Aerospace",
+      "LEAP",
+      "Nikon SLM Solutions"
+    ],
+    "region": "US"
+  },
+  {
+    "title": "Výzkumníci z EPFL využívají samoopravné polymery k rekonfiguraci 3D tištěných struktur",
+    "summary": "Researchers at the École Polytechnique Fédérale de Lausanne (EPFL) have developed a method for modifying the mechanical properties of 3D printed structures after fabrication by using reversible chemical bonds to create and remove load-bearing connections. Developed by EPFL’s Laboratory for the Chemistry of Materials and Manufacturing (ALCHEMY), the approach combines architected materials with self-healing polymer [&#8230;]",
+    "image": "https://3dprintingindustry.com/app/uploads/2026/12/EPFL-3DMaterialShape-360x240.jpg",
+    "source": "3D Printing Industry",
+    "published": "2026-12-30T09:03:11+00:00",
+    "url": "https://3dprintingindustry.com/news/epfl-researchers-use-self-healing-polymers-to-reconfigure-3d-printed-structures-290884/",
+    "forced_tags": [],
+    "title_en": "EPFL researchers use self-healing polymers to reconfigure 3D printed structures",
+    "summary_bullets_en": [
+      "Researchers at EPFL have developed a method to modify the mechanical properties of 3D printed structures after fabrication.",
+      "The technique uses reversible chemical bonds to create and remove load-bearing connections.",
+      "Developed by EPFL’s Laboratory for the Chemistry of Materials and Manufacturing (ALCHEMY), the approach combines architected materials with self-healing polymers."
+    ],
+    "summary_bullets_cs": [
+      "Výzkumníci z École Polytechnique Fédérale de Lausanne (EPFL) vyvinuli metodu pro úpravu mechanických vlastností 3D tištěných struktur po jejich výrobě.",
+      "Postup využívá vratné chemické vazby k vytváření a odstraňování nosných spojů.",
+      "Přístup vyvinula laboratoř ALCHEMY na EPFL a kombinuje architektonické materiály se samoopravnými polymery."
+    ],
+    "tags": [
+      "Material",
+      "EPFL",
+      "ALCHEMY"
+    ],
+    "region": "CH"
+  },
+  {
     "title": "Časová kapsle AMS",
     "summary": "10TH ANNUAL ADDITIVE MANUFACTURING STRATEGIES AMS X &#124; February 23–25, 2027 New York City · Business Strategy &#38; Networking Secure your ticket before registration rates increase on February 5. REGISTER...",
     "image": "https://3dprint.com/wp-content/uploads/2026/12/20180122_120603-1024576.jpg",
