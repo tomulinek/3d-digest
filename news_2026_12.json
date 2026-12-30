@@ -1,5 +1,30 @@
 [
   {
+    "title": "EPFL proměňuje samoopravitelné polymery v konstrukční nástroj pro 3D tištěné struktury",
+    "summary": "A printed lattice structure typically keeps the same mechanical properties for its entire life. Researchers at EPFL&#8217;s ALCHEMY laboratory have shown how to modify these properties after fabrication. They use self-healing polymers to create or remove internal connections on demand.&#8230;",
+    "image": "https://www.3dnatives.com/en/wp-content/uploads/sites/2/2026/12/EPFL_cover-1-cover-version.jpg",
+    "source": "3Dnatives",
+    "published": "2026-12-30T18:47:50+00:00",
+    "url": "https://www.3dnatives.com/en/epfl-self-healing-polymers-30122026/",
+    "forced_tags": [],
+    "title_en": "EPFL Turns Self-Healing Polymers Into a Design Tool for 3D Printed Structures",
+    "summary_bullets_en": [
+      "A printed lattice structure typically retains the same mechanical properties throughout its entire life.",
+      "Researchers at EPFL's ALCHEMY laboratory have demonstrated how to modify these properties after fabrication.",
+      "They use self-healing polymers to create or remove internal connections on demand."
+    ],
+    "summary_bullets_cs": [
+      "Vytištěná mřížková struktura si obvykle zachovává stejné mechanické vlastnosti po celou dobu své životnosti.",
+      "Výzkumníci z laboratoře ALCHEMY na EPFL ukázali, jak tyto vlastnosti upravit i po dokončení výroby.",
+      "K vytváření nebo odstraňování vnitřních spojů na vyžádání využívají samoopravitelné polymery."
+    ],
+    "tags": [
+      "Material",
+      "EPFL"
+    ],
+    "region": "CH"
+  },
+  {
     "title": "AIRION upravil systém pro úlevu pilotů U-2 za dva týdny pomocí 3D tisku",
     "summary": "AIRION has used 3D printing to adapt an in-flight bladder relief system for U-2 pilots, returning a revised version to Beale Air Force Base, California, about two weeks after an initial two-day evaluation. Female pilots at the base are now assessing the equipment. The Advanced Inflight Relief Urination System (AIRUS) is being tailored to the [&#8230;]",
     "image": "https://3dprintingindustry.com/app/uploads/2026/12/260715-F-IE966-1525-360x240.jpg",
