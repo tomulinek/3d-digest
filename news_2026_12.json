@@ -1,5 +1,193 @@
 [
   {
+    "title": "Texas A&M proměňuje ztrátu niklu v nástroj pro 3D tisk nitinolu",
+    "summary": "Texas A&#38;M University researchers have 3D printed a single nitinol part that moves in stages, with each section responding at its own temperature. The team believes it is the first demonstration of stepwise actuation in a single graded nitinol part. The approach could simplify devices that now rely on several joined components. Possible applications include [&#8230;]",
+    "image": "https://3dprintingindustry.com/app/uploads/2026/12/1-s2.0-S2214860426002022-ga1_lrg-360x240.jpg",
+    "source": "3D Printing Industry",
+    "published": "2026-12-31T14:05:00+00:00",
+    "url": "https://3dprintingindustry.com/news/texas-am-turns-nickel-loss-into-a-tool-for-3d-printing-nitinol-290779/",
+    "forced_tags": [],
+    "title_en": "Texas A&M Turns Nickel Loss into a Tool for 3D Printing Nitinol",
+    "summary_bullets_en": [
+      "Texas A&M University researchers 3D printed a single nitinol part that moves in stages, with each section responding at its own temperature.",
+      "The team believes this is the first demonstration of stepwise actuation in a single graded nitinol part.",
+      "The approach could simplify devices that currently rely on several joined components."
+    ],
+    "summary_bullets_cs": [
+      "Výzkumníci z Texas A&M University vytiskli na 3D tiskárně jediný nitinolový díl, který se pohybuje po fázích podle teploty jednotlivých sekcí.",
+      "Tým se domnívá, že jde o první demonstraci stupňovitého pohybu u jediného gradientního nitinolového dílu.",
+      "Tento přístup by mohl zjednodušit zařízení, která dnes vyžadují spojení několika samostatných komponent."
+    ],
+    "tags": [
+      "Material",
+      "Texas A&M University"
+    ],
+    "region": "US"
+  },
+  {
+    "title": "Němečtí vědci snížili spotřebu betonu o více než 25 % pomocí 3D tisku z práškového lože",
+    "summary": "Germany&#8217;s Federal Institute for Materials Research and Testing (BAM) has built a pavilion from 3D printed concrete components to demonstrate a process that can use over 25% less material than solid parts. The structure stands on the institute&#8217;s own site and was presented on December 15, 2026. It is the demonstrator for SupLeichtAF, a joint [&#8230;]",
+    "image": "https://3dprintingindustry.com/app/uploads/2026/12/Unbenannt_-_14._Dezember_2026_um_10.43.41-360x240.jpg",
+    "source": "3D Printing Industry",
+    "published": "2026-12-31T13:50:00+00:00",
+    "url": "https://3dprintingindustry.com/news/german-researchers-cut-concrete-use-by-more-than-25-with-powder-bed-3d-printing-290776/",
+    "forced_tags": [],
+    "title_en": "German Researchers Cut Concrete Use by More Than 25% With Powder Bed 3D Printing",
+    "summary_bullets_en": [
+      "Germany’s Federal Institute for Materials Research and Testing (BAM) built a pavilion using 3D printed concrete components.",
+      "The powder bed 3D printing process reduces material usage by more than 25% compared to solid parts.",
+      "The structure is located on the institute’s own site and was presented on December 15, 2026.",
+      "It serves as a demonstrator for the joint SupLeichtAF project."
+    ],
+    "summary_bullets_cs": [
+      "Německý spolkový institut pro výzkum a zkoušení materiálů (BAM) postavil pavilon z 3D tištěných betonových dílů.",
+      "Použitý proces 3D tisku z práškového lože dokáže ušetřit přes 25 % materiálu oproti plným dílům.",
+      "Stavba stojí přímo v areálu institutu a byla představena 15. prosince 2026.",
+      "Pavilon slouží jako demonstrátor společného projektu SupLeichtAF."
+    ],
+    "tags": [
+      "Material",
+      "BAM",
+      "SupLeichtAF"
+    ],
+    "region": "DE"
+  },
+  {
+    "title": "Společnost 6K Inc. vstoupí na burzu prostřednictvím fúze SPAC v hodnotě 550 milionů dolarů na financování závodu na bateriové materiály v Tennessee",
+    "summary": "Advanced materials company 6K Inc. has signed a definitive agreement to merge with D. Boral Acquisition I Corp. (DBCA), a Nasdaq-listed special purpose acquisition company (SPAC). Announced on December 17, 2026, the deal assigns 6K an enterprise value of $550 million before the transaction. The combined business expects to trade on Nasdaq. Proceeds would support [&#8230;]",
+    "image": "https://3dprintingindustry.com/app/uploads/2026/12/6K-Energy-PlusCAM-site-e1681840863129-scaled-1-360x240.jpg",
+    "source": "3D Printing Industry",
+    "published": "2026-12-31T13:45:00+00:00",
+    "url": "https://3dprintingindustry.com/news/6k-inc-to-go-public-in-550m-spac-merger-to-fund-tennessee-battery-materials-plant-290659/",
+    "forced_tags": [],
+    "title_en": "6K Inc. to Go Public in $550M SPAC Merger to Fund Tennessee Battery Materials Plant",
+    "summary_bullets_en": [
+      "Advanced materials company 6K Inc. has signed a definitive agreement to merge with D. Boral Acquisition I Corp. (DBCA), a Nasdaq-listed SPAC.",
+      "Announced on December 17, 2026, the deal assigns 6K an enterprise value of $550 million before the transaction.",
+      "The combined business expects to trade on Nasdaq.",
+      "Proceeds from the merger are intended to support a battery materials plant in Tennessee."
+    ],
+    "summary_bullets_cs": [
+      "Společnost 6K Inc. zabývající se pokročilými materiály podepsala konečnou dohodu o fúzi se společností D. Boral Acquisition I Corp. (DBCA), která je kótována na burze Nasdaq jako SPAC.",
+      "Transakce oznámená 17. prosince 2026 oceňuje hodnotu podniku 6K před transakcí na 550 milionů dolarů.",
+      "Sloučená společnost očekává, že se její akcie budou obchodovat na burze Nasdaq.",
+      "Výnosy z fúze mají podpořit závod na bateriové materiály v Tennessee."
+    ],
+    "tags": [
+      "Material",
+      "6K Inc.",
+      "D. Boral Acquisition I Corp."
+    ],
+    "region": "US"
+  },
+  {
+    "title": "Autonomní válčení, 2. část: Vševojskový boj beze zbraní",
+    "summary": "Truly autonomous warfare, where in all theaters bot will battle bot, is quickly becoming a reality. In this series, we look at what may happen and what it means. Since...",
+    "image": "https://3dprint.com/wp-content/uploads/2026/10/warfare2.png",
+    "source": "3DPrint.com | Additive Manufacturing Business",
+    "published": "2026-12-31T13:30:01+00:00",
+    "url": "https://3dprint.com/335926/autonomous-warfare-part-2-combined-arms-without-arms/",
+    "forced_tags": [],
+    "title_en": "Autonomous Warfare Part 2: Combined Arms Without Arms",
+    "summary_bullets_en": [
+      "Truly autonomous warfare, where bots battle bots in all theaters, is quickly becoming a reality.",
+      "This second part of the series examines what may happen and what it means.",
+      "The article explores the concept of combined arms in the context of autonomous military systems."
+    ],
+    "summary_bullets_cs": [
+      "Plně autonomní válčení, při kterém budou na všech bojištích bojovat roboti proti robotům, se rychle stává realitou.",
+      "Druhá část série se zabývá tím, co může v této oblasti nastat a jaký to bude mít význam.",
+      "Článek se zaměřuje na koncept vševojskového boje v kontextu autonomních vojenských systémů."
+    ],
+    "tags": [
+      "Defense",
+      "Autonomous Systems",
+      "Military"
+    ],
+    "region": "WORLD"
+  },
+  {
+    "title": "Americké námořnictvo vyrobilo 3D tiskem mědiniklové tvarovky do 48 hodin pro opravu USS Gerald R. Ford",
+    "summary": "The U.S. Navy has used additive manufacturing (AM) to produce 18 copper-nickel (CuNi) fittings for repairs to the chilled water piping system on the aircraft carrier USS Gerald R. Ford (CVN 78). The Navy Additive Manufacturing Center of Excellence (AM CoE) 3D printed fittings within 48 hours of receiving the initial request, according to the [&#8230;]",
+    "image": "https://3dprintingindustry.com/app/uploads/2026/12/1000w_q95-1-360x240.jpg",
+    "source": "3D Printing Industry",
+    "published": "2026-12-31T13:30:00+00:00",
+    "url": "https://3dprintingindustry.com/news/u-s-navy-3d-prints-copper-nickel-fittings-within-48-hours-for-uss-gerald-r-ford-repair-290787/",
+    "forced_tags": [],
+    "title_en": "U.S. Navy 3D Prints Copper-Nickel Fittings Within 48 Hours for USS Gerald R. Ford Repair",
+    "summary_bullets_en": [
+      "The U.S. Navy used additive manufacturing to produce 18 copper-nickel (CuNi) fittings.",
+      "The parts are for repairs to the chilled water piping system on the aircraft carrier USS Gerald R. Ford (CVN 78).",
+      "The Navy Additive Manufacturing Center of Excellence (AM CoE) 3D printed the fittings within 48 hours of receiving the initial request."
+    ],
+    "summary_bullets_cs": [
+      "Americké námořnictvo využilo aditivní výrobu k produkci 18 mědiniklových (CuNi) tvarovek.",
+      "Díly slouží k opravě potrubního systému chlazené vody na letadlové lodi USS Gerald R. Ford (CVN 78).",
+      "Centrum excelence pro aditivní výrobu námořnictva (AM CoE) vytisklo tvarovky do 48 hodin od obdržení původního požadavku."
+    ],
+    "tags": [
+      "Material",
+      "Defense",
+      "U.S. Navy"
+    ],
+    "region": "US"
+  },
+  {
+    "title": "10 nejčtenějších článků na 3DPrint.com za rok 2026: Služby aditivní výroby, stolní 3D tisk a další",
+    "summary": "There were strong gains in desktop 3D printing and a military manufacturing surge in 2026, along with industrial growth, growth in production lines, growth in machine building, and much more....",
+    "image": "https://3dprint.com/wp-content/uploads/2026/06/System_EOS_M4_ONY_Front_w_noBG_web_169@2.37a91eea-1024x576.webp",
+    "source": "3DPrint.com | Additive Manufacturing Business",
+    "published": "2026-12-31T13:00:23+00:00",
+    "url": "https://3dprint.com/339022/top-10-3dprint-com-stories-of-2026/",
+    "forced_tags": [],
+    "title_en": "Top 10 3DPrint.com Stories of 2026: AM Services, Desktop 3D Printing, & More",
+    "summary_bullets_en": [
+      "Overview of the top 10 stories on 3DPrint.com in 2026.",
+      "Strong gains were seen in desktop 3D printing.",
+      "There was a surge in military manufacturing.",
+      "Growth occurred in industrial applications, production lines, and machine building."
+    ],
+    "summary_bullets_cs": [
+      "Přehled deseti nejčtenějších článků portálu 3DPrint.com za rok 2026.",
+      "Rok 2026 přinesl výrazný růst v oblasti stolního 3D tisku.",
+      "Zaznamenán byl také nárůst ve vojenské výrobě.",
+      "Růst se projevil i v průmyslu, na výrobních linkách a ve stavbě strojů."
+    ],
+    "tags": [
+      "Services",
+      "Hardware"
+    ],
+    "region": "WORLD"
+  },
+  {
+    "title": "Přehled roku 3D Printing Industry: říjen 2026",
+    "summary": "Farsoon Technologies planned to keep 480 of the 520 standard metal 3D printers it expected to build in the first year at its proposed new factory. As 3D Printing Industry reported in October 2026, the Chinese manufacturer wanted to use them to make parts for other companies. That left just 40 machines from the line [&#8230;]",
+    "image": "https://3dprintingindustry.com/app/uploads/2026/12/A-heatsink-made-using-Farsoon-metal-3D-printing.-Photo-by-Michael-Petch-360x240.jpg",
+    "source": "3D Printing Industry",
+    "published": "2026-12-31T11:30:00+00:00",
+    "url": "https://3dprintingindustry.com/news/3d-printing-industry-review-of-the-year-october-2026-290910/",
+    "forced_tags": [],
+    "title_en": "3D Printing Industry review of the year: October 2026",
+    "summary_bullets_en": [
+      "Farsoon Technologies planned to build 520 standard metal 3D printers in the first year at its proposed new factory.",
+      "The Chinese manufacturer intended to keep 480 of these machines for itself.",
+      "The retained printers were meant to be used to make parts for other companies.",
+      "This left just 40 machines from the production line."
+    ],
+    "summary_bullets_cs": [
+      "Společnost Farsoon Technologies plánovala v prvním roce provozu své navrhované nové továrny vyrobit 520 standardních kovových 3D tiskáren.",
+      "Čínský výrobce si chtěl ponechat 480 z těchto strojů pro vlastní potřebu.",
+      "Ponechané tiskárny měly sloužit k výrobě dílů pro jiné společnosti.",
+      "Z této výrobní linky tak zbývalo pouze 40 strojů."
+    ],
+    "tags": [
+      "Hardware",
+      "Services",
+      "Farsoon Technologies"
+    ],
+    "region": "CN"
+  },
+  {
     "title": "3D tištěná replika udržela transplantovaný zub moudrosti mimo ústa méně než 10 sekund",
     "summary": "A 30-year-old woman who lost a lower molar to decay has had it replaced with her own wisdom tooth, in a procedure planned around a 3D printed copy of that tooth. The case report, by Cristina C. Nistor of Carol Davila University of Medicine and Pharmacy in Bucharest, Romania, was published in Cureus. It states [&#8230;]",
     "image": "https://3dprintingindustry.com/app/uploads/2026/12/Captura-de-pantalla-2026-12-29-a-las-1.37.30-p.m-360x240.jpg",
