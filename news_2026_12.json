@@ -1,5 +1,114 @@
 [
   {
+    "title": "3D tištěná replika udržela transplantovaný zub moudrosti mimo ústa méně než 10 sekund",
+    "summary": "A 30-year-old woman who lost a lower molar to decay has had it replaced with her own wisdom tooth, in a procedure planned around a 3D printed copy of that tooth. The case report, by Cristina C. Nistor of Carol Davila University of Medicine and Pharmacy in Bucharest, Romania, was published in Cureus. It states [&#8230;]",
+    "image": "https://3dprintingindustry.com/app/uploads/2026/12/Captura-de-pantalla-2026-12-29-a-las-1.37.30-p.m-360x240.jpg",
+    "source": "3D Printing Industry",
+    "published": "2026-12-31T10:03:03+00:00",
+    "url": "https://3dprintingindustry.com/news/3d-printed-replica-keeps-transplanted-wisdom-tooth-out-of-the-mouth-for-under-10-seconds-290844/",
+    "forced_tags": [],
+    "title_en": "3D Printed Replica Keeps Transplanted Wisdom Tooth Out of the Mouth for Under 10 Seconds",
+    "summary_bullets_en": [
+      "A 30-year-old woman who lost a lower molar to decay had it replaced with her own wisdom tooth.",
+      "The procedure was planned around a 3D printed replica of the tooth, keeping the transplanted tooth out of the mouth for under 10 seconds.",
+      "The case report was authored by Cristina C. Nistor of Carol Davila University of Medicine and Pharmacy in Bucharest, Romania.",
+      "The case report was published in Cureus."
+    ],
+    "summary_bullets_cs": [
+      "30leté ženě, která přišla o dolní stoličku kvůli kazu, ji lékaři nahradili jejím vlastním zubem moudrosti.",
+      "Zákrok byl naplánován pomocí 3D tištěné kopie tohoto zubu, díky čemuž byl transplantovaný zub mimo ústa méně než 10 sekund.",
+      "Případovou studii vypracovala Cristina C. Nistor z Univerzity medicíny a farmacie Carola Davily v Bukurešti v Rumunsku.",
+      "Zpráva o případu byla publikována v odborném časopise Cureus."
+    ],
+    "tags": [
+      "Dental",
+      "Medical",
+      "Healthcare"
+    ],
+    "region": "RO"
+  },
+  {
+    "title": "Žabí robot plave bez motoru nebo baterií díky 3D tištěným svalům aktivovaným světlem",
+    "summary": "Soft robots could eventually assist with environmental monitoring and search and rescue in places that rigid machines struggle to access, but their artificial muscles must first suit the manufacturing process and move a body effectively. Researchers at Aarhus University in Denmark have examined both issues, using a small 3D printed frog that swims across the [&#8230;]",
+    "image": "https://3dprintingindustry.com/app/uploads/2026/12/csm_Cecile__Brigitte_and_frog_78a786b970-360x240.jpg",
+    "source": "3D Printing Industry",
+    "published": "2026-12-31T09:47:55+00:00",
+    "url": "https://3dprintingindustry.com/news/frog-robot-swims-without-motor-or-batteries-using-3d-printed-light-activated-muscles-290848/",
+    "forced_tags": [],
+    "title_en": "Frog Robot Swims Without Motor or Batteries Using 3D Printed Light-Activated Muscles",
+    "summary_bullets_en": [
+      "Soft robots could eventually assist with environmental monitoring and search and rescue in places that rigid machines struggle to access.",
+      "Their artificial muscles must first suit the manufacturing process and move a body effectively.",
+      "Researchers at Aarhus University in Denmark examined both issues using a small 3D printed frog robot that swims without a motor or batteries using light-activated muscles."
+    ],
+    "summary_bullets_cs": [
+      "Měkké roboty by mohly pomáhat při monitorování životního prostředí a při pátracích a záchranných akcích v místech těžko dostupných pro pevné stroje.",
+      "Umělé svaly těchto robotů musí nejprve vyhovovat výrobnímu procesu a dokázat efektivně pohybovat tělem.",
+      "Výzkumníci z Aarhuské univerzity v Dánsku oba tyto aspekty zkoumali na malém 3D tištěném žabím robotovi, který plave bez motoru a baterií díky svalům aktivovaným světlem."
+    ],
+    "tags": [
+      "Research",
+      "Soft Robotics",
+      "Aarhus University"
+    ],
+    "region": "DK"
+  },
+  {
+    "title": "Snapmaker Orca 2.5.0 Beta převádí texturované modely na vícebarevné 3D výtisky",
+    "summary": "3D printer manufacturer Snapmaker has published the beta of Snapmaker Orca 2.5.0, a test version of the slicing software it adapts for its U1 3D printer. Posted on GitHub on December 24, 2026, the release converts textured 3D files into multicolor models, previews mixed filament colors, and adds controls for material flow, supports, and high-flow [&#8230;]",
+    "image": "https://3dprintingindustry.com/app/uploads/2026/12/image-2-360x240.jpg",
+    "source": "3D Printing Industry",
+    "published": "2026-12-31T09:38:21+00:00",
+    "url": "https://3dprintingindustry.com/news/snapmaker-orca-2-5-0-beta-converts-textured-models-into-multicolor-3d-prints-290852/",
+    "forced_tags": [],
+    "title_en": "Snapmaker Orca 2.5.0 Beta Converts Textured Models into Multicolor 3D Prints",
+    "summary_bullets_en": [
+      "3D printer manufacturer Snapmaker has released the Snapmaker Orca 2.5.0 Beta slicing software on GitHub for its U1 3D printer.",
+      "The test version converts textured 3D files into multicolor models.",
+      "The release includes previews for mixed filament colors.",
+      "It also adds controls for material flow, supports, and high-flow settings."
+    ],
+    "summary_bullets_cs": [
+      "Výrobce 3D tiskáren Snapmaker zveřejnil na GitHubu testovací verzi sliceru Snapmaker Orca 2.5.0 Beta pro tiskárnu U1.",
+      "Nová verze převádí texturované 3D soubory na vícebarevné modely.",
+      "Software nově umožňuje zobrazit náhled míchaných barev tiskové struny.",
+      "Aktualizace přidává také ovládací prvky pro průtok materiálu, podpěry a vysokoprůtokové nastavení."
+    ],
+    "tags": [
+      "Software",
+      "Snapmaker"
+    ],
+    "region": "WORLD"
+  },
+  {
+    "title": "Velká Británie spouští program za 120 milionů liber na pomoc výrobcům keramiky se snížením spotřeby energie",
+    "summary": "The UK Department for Business, Innovation, Science and Trade has published applicant guidance for its Ceramics Industry Support Scheme. The £120 million program will co-fund new production equipment and research at ceramics manufacturers, an energy-intensive sector the government has placed at the center of its reindustrialization plan. Applications formally open in February 2027. Grant Structure [&#8230;]",
+    "image": "https://3dprintingindustry.com/app/uploads/2026/12/dep-of-business-innovation-science-and-trade-360x240.jpg",
+    "source": "3D Printing Industry",
+    "published": "2026-12-31T07:49:38+00:00",
+    "url": "https://3dprintingindustry.com/news/uk-launches-120m-scheme-to-help-ceramics-manufacturers-cut-energy-use-290369/",
+    "forced_tags": [],
+    "title_en": "UK Launches £120M Scheme to Help Ceramics Manufacturers Cut Energy Use",
+    "summary_bullets_en": [
+      "The UK Department for Business, Innovation, Science and Trade published applicant guidance for its Ceramics Industry Support Scheme.",
+      "The £120 million program will co-fund new production equipment and research at ceramics manufacturers.",
+      "The government has placed this energy-intensive sector at the center of its reindustrialization plan.",
+      "Applications formally open in February 2027."
+    ],
+    "summary_bullets_cs": [
+      "Britské ministerstvo pro obchod, inovace, vědu a obchod zveřejnilo pokyny pro žadatele v rámci programu Ceramics Industry Support Scheme.",
+      "Program v hodnotě 120 milionů liber bude spolufinancovat nové výrobní zařízení a výzkum u výrobců keramiky.",
+      "Vláda zařadila toto energeticky náročné odvětví do středu svého plánu reindustrializace.",
+      "Podávání žádostí se oficiálně otevírá v únoru 2027."
+    ],
+    "tags": [
+      "Material",
+      "Ceramics",
+      "Manufacturing"
+    ],
+    "region": "GB"
+  },
+  {
     "title": "„3D tisk není zločin“: David Tobin o tom, proč musí mít odvětví slovo v legislativě o zbraních",
     "summary": "When David Tobin learned that California lawmakers were about to hold a hearing on a bill to regulate 3D printers, he got in his car and drove about 600 kilometers to the state capital, Sacramento. &#8220;I have no political connections,&#8230;",
     "image": "https://www.3dnatives.com/en/wp-content/uploads/sites/2/2026/12/startup-of-the-year-1.jpg",
