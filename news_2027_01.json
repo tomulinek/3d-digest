@@ -1,5 +1,171 @@
 [
   {
+    "title": "Titomic dodá na Ukrajinu dalších 20 systémů pro studený nástřik určených k opravám",
+    "summary": "Australia-based provider of technology solutions for industrial-scale metal additive manufacturing Titomic will send another 20 cold spray systems to Ukraine in 2027 under a $2.2 million (AUD 3.35 million) order, nearly tripling the number it has supplied to the country. Its Dutch subsidiary, Titomic Europe, received the contract from a major U.S. aerospace and defense [&#8230;]",
+    "image": "https://3dprintingindustry.com/app/uploads/2026/12/T-Blog-Post-Image-TKF523-Rugged-360x240.jpg",
+    "source": "3D Printing Industry",
+    "published": "2027-01-01T13:56:47+00:00",
+    "url": "https://3dprintingindustry.com/news/titomic-to-supply-20-more-cold-spray-systems-for-repairs-in-ukraine-290700/",
+    "forced_tags": [],
+    "title_en": "Titomic to Supply 20 More Cold Spray Systems for Repairs in Ukraine",
+    "summary_bullets_en": [
+      "Australia-based Titomic will send 20 more cold spray systems to Ukraine in 2027.",
+      "The order is valued at $2.2 million (AUD 3.35 million).",
+      "The delivery will nearly triple the number of systems Titomic has supplied to Ukraine.",
+      "Its Dutch subsidiary, Titomic Europe, received the contract from a major U.S. aerospace and defense partner."
+    ],
+    "summary_bullets_cs": [
+      "Australská společnost Titomic dodá v roce 2027 na Ukrajinu dalších 20 systémů pro studený nástřik.",
+      "Hodnota zakázky činí 2,2 milionu USD (3,35 milionu AUD).",
+      "Počet systémů dodaných do této země se tím téměř ztrojnásobí.",
+      "Kontrakt získala nizozemská dceřiná společnost Titomic Europe od významného amerického partnera z oblasti letectví a obrany."
+    ],
+    "tags": [
+      "Hardware",
+      "Defense",
+      "Aerospace",
+      "Titomic"
+    ],
+    "region": "UA"
+  },
+  {
+    "title": "Inženýři z Northwestern University 3D tisknou samocitlivé umělé svaly v jednom kroku",
+    "summary": "Northwestern University engineers have developed a 3D printing method for artificial muscles that produces the soft shell and liquid electrode of each fiber in a single extrusion step. The study was published in the journal Device on December 15, 2026. The transparent, spaghetti-shaped fibers bend, stretch and contract when voltage is applied, and they can [&#8230;]",
+    "image": "https://3dprintingindustry.com/app/uploads/2026/12/Screenshot-2026-12-24-at-12.02.56-360x240.jpg",
+    "source": "3D Printing Industry",
+    "published": "2027-01-01T13:50:00+00:00",
+    "url": "https://3dprintingindustry.com/news/northwestern-engineers-3d-print-self-sensing-artificial-muscles-in-one-step-290758/",
+    "forced_tags": [],
+    "title_en": "Northwestern Engineers 3D Print Self-Sensing Artificial Muscles in One Step",
+    "summary_bullets_en": [
+      "Northwestern University engineers developed a 3D printing method for artificial muscles.",
+      "The method produces the soft shell and liquid electrode of each fiber in a single extrusion step.",
+      "The study was published in the journal Device on December 15, 2026.",
+      "The transparent, spaghetti-shaped fibers bend, stretch, and contract when voltage is applied."
+    ],
+    "summary_bullets_cs": [
+      "Inženýři z Northwestern University vyvinuli metodu 3D tisku umělých svalů.",
+      "Metoda vytváří měkký obal a tekutou elektrodu každého vlákna v jediném extruzním kroku.",
+      "Studie byla publikována v časopise Device dne 15. prosince 2026.",
+      "Průhledná vlákna ve tvaru špaget se při přivedení napětí ohýbají, natahují a smršťují."
+    ],
+    "tags": [
+      "Material",
+      "Research",
+      "Northwestern University"
+    ],
+    "region": "US"
+  },
+  {
+    "title": "Anthropic spouští Claude 3D Builds pro převod textových zadání na modely pro 3D tisk",
+    "summary": "AI research company Anthropic launched Claude 3D Builds, a beta tool that turns a written description, photo, sketch or CAD file into a 3D model ready for printing. It is open to subscribers on the company&#8217;s Claude Pro, Max and Ultra plans, and no CAD experience is required. The tool runs inside the Claude app [&#8230;]",
+    "image": "https://3dprintingindustry.com/app/uploads/2026/12/5f8e43799282d455ccef48b076d757967e30734d-360x240.jpg",
+    "source": "3D Printing Industry",
+    "published": "2027-01-01T13:40:00+00:00",
+    "url": "https://3dprintingindustry.com/news/anthropic-launches-claude-3d-builds-to-turn-text-prompts-into-3d-printable-models-290761/",
+    "forced_tags": [],
+    "title_en": "Anthropic Launches Claude 3D Builds to Turn Text Prompts into 3D Printable Models",
+    "summary_bullets_en": [
+      "AI research company Anthropic launched Claude 3D Builds, a beta tool for creating 3D printable models.",
+      "It converts written descriptions, photos, sketches, or CAD files into print-ready 3D models.",
+      "The tool is available to subscribers on the Claude Pro, Max, and Ultra plans.",
+      "No CAD experience is required, and it runs directly inside the Claude app."
+    ],
+    "summary_bullets_cs": [
+      "Společnost Anthropic uvedla beta verzi nástroje Claude 3D Builds, který převádí textový popis, fotografii, náčrt nebo CAD soubor na 3D model připravený k tisku.",
+      "Nástroj je dostupný předplatitelům tarifů Claude Pro, Max a Ultra.",
+      "Používání nevyžaduje žádné předchozí zkušenosti s CAD softwarem.",
+      "Funkce běží přímo uvnitř aplikace Claude."
+    ],
+    "tags": [
+      "Software",
+      "Anthropic"
+    ],
+    "region": "WORLD"
+  },
+  {
+    "title": "Výzkumníci z RIT mapují chování hydrogelů pro 3D biotisk kůže, protéz a orgánů",
+    "summary": "Researchers at the Rochester Institute of Technology (RIT) are testing how different hydrogel-based materials behave in 3D bioprinting. They want to build a reference dataset that future work on printed skin grafts, prosthetics and eventually human organ tissue can draw on. The team is led by Professor Ahasan Habib and includes graduate student Schuyler Mann. [&#8230;]",
+    "image": "https://3dprintingindustry.com/app/uploads/2026/12/1795552414712-360x240.jpeg",
+    "source": "3D Printing Industry",
+    "published": "2027-01-01T13:30:00+00:00",
+    "url": "https://3dprintingindustry.com/news/rit-researchers-map-bioink-performance-to-pave-the-way-for-3d-bioprinted-skin-prosthetics-and-organs-290522/",
+    "forced_tags": [],
+    "title_en": "RIT researchers map hydrogel performance to pave the way for 3D bioprinted skin, prosthetics and organs",
+    "summary_bullets_en": [
+      "Researchers at the Rochester Institute of Technology (RIT) are testing how different hydrogel-based materials behave in 3D bioprinting.",
+      "They aim to build a reference dataset for future research.",
+      "The data is intended to support work on 3D printed skin grafts, prosthetics, and eventually human organ tissue.",
+      "The team is led by Professor Ahasan Habib and includes graduate student Schuyler Mann."
+    ],
+    "summary_bullets_cs": [
+      "Výzkumníci z Rochester Institute of Technology (RIT) testují chování různých materiálů na bázi hydrogelů při 3D biotisku.",
+      "Cílem projektu je vytvořit referenční datovou sadu pro budoucí výzkum.",
+      "Získaná data mají pomoci při vývoji 3D tištěných kožních štěpů, protéz a výhledově i lidské orgánové tkáně.",
+      "Výzkumný tým vede profesor Ahasan Habib a jeho součástí je i postgraduální student Schuyler Mann."
+    ],
+    "tags": [
+      "Material",
+      "Bioprinting",
+      "RIT"
+    ],
+    "region": "US"
+  },
+  {
+    "title": "Bod zlomu aditivní výroby 2027, část 1: Bohatí na data, chudí na marže",
+    "summary": "If you use 3D printing internally in your company, use it to make intermediates, offer 3D printing as a service, or sell goods made (in part) with 3D printing, then...",
+    "image": "https://3dprint.com/wp-content/uploads/2024/11/IMG_6842-scaled.jpeg",
+    "source": "3DPrint.com | Additive Manufacturing Business",
+    "published": "2027-01-01T13:00:25+00:00",
+    "url": "https://3dprint.com/339521/additive-manufacturing-2027-inflection-point-part-1-data-rich-and-margin-poor/",
+    "forced_tags": [],
+    "title_en": "Additive Manufacturing 2027 Inflection Point Part 1: Data Rich and Margin Poor",
+    "summary_bullets_en": [
+      "The article examines the 2027 inflection point in additive manufacturing, focusing on being data-rich and margin-poor.",
+      "It addresses companies that use 3D printing internally or to produce intermediates.",
+      "It also applies to businesses offering 3D printing as a service or selling goods made at least partly with 3D printing."
+    ],
+    "summary_bullets_cs": [
+      "Článek se zabývá bodem zlomu v aditivní výrobě pro rok 2027, konkrétně tématem vysokého objemu dat a nízkých marží.",
+      "Zaměřuje se na firmy, které 3D tisk využívají interně nebo pro výrobu polotovarů.",
+      "Týká se také poskytovatelů 3D tisku jako služby a prodejců zboží vyrobeného alespoň zčásti pomocí 3D tisku."
+    ],
+    "tags": [
+      "Services",
+      "Additive Manufacturing",
+      "Business"
+    ],
+    "region": "WORLD"
+  },
+  {
+    "title": "Přehled roku 3D Printing Industry: listopad 2026",
+    "summary": "VulcanForms already ran 35 EOS M4 ONYX metal printers in Devens, Massachusetts, when it ordered another 200, together with ancillary equipment. Announced on 17 November, it was the largest single order in EOS’s history, according to the German manufacturer. Delivery would take the customer’s fleet of this model to 235. For a company that developed [&#8230;]",
+    "image": "https://3dprintingindustry.com/app/uploads/2026/12/The-view-from-the-Palace-of-Westminster.-Photo-by-Michael-Petch-360x240.jpg",
+    "source": "3D Printing Industry",
+    "published": "2027-01-01T11:30:00+00:00",
+    "url": "https://3dprintingindustry.com/news/3d-printing-industry-review-of-the-year-november-2026-290913/",
+    "forced_tags": [],
+    "title_en": "3D Printing Industry review of the year: November 2026",
+    "summary_bullets_en": [
+      "VulcanForms ordered 200 EOS M4 ONYX metal 3D printers along with ancillary equipment.",
+      "The order, announced on November 17, is the largest single order in EOS's history.",
+      "VulcanForms already operated 35 of these printers in Devens, Massachusetts.",
+      "Delivery will expand the company's fleet of the M4 ONYX model to 235 units."
+    ],
+    "summary_bullets_cs": [
+      "Společnost VulcanForms objednala 200 kovových 3D tiskáren EOS M4 ONYX spolu s doprovodným vybavením.",
+      "Objednávka oznámená 17. listopadu je největší jednotlivou zakázkou v historii německého výrobce EOS.",
+      "VulcanForms již v Devens v Massachusetts provozovala 35 těchto tiskáren.",
+      "Dodávka rozšíří flotilu tohoto modelu u zákazníka na 235 kusů."
+    ],
+    "tags": [
+      "Hardware",
+      "EOS",
+      "VulcanForms"
+    ],
+    "region": "US"
+  },
+  {
     "title": "ELEGOO uvede pryskyřičnou 3D tiskárnu Saturn 5 Ultra na veletrhu CES 2027",
     "summary": "Chinese 3D printer manufacturer ELEGOO will launch the Saturn 5 Ultra, its latest desktop resin system, on January 6 at CES 2027 in Las Vegas. The company&#8217;s first appearance at the show will also feature the Centauri X Ultra, its first tool-changing FDM machine, and a preview of an unannounced flagship model. The exhibition runs [&#8230;]",
     "image": "https://3dprintingindustry.com/app/uploads/2026/12/assets_MS2057669_000001_20261222041309EST_image_1-360x240.jpeg",
